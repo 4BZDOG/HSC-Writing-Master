@@ -41461,7 +41461,130 @@
               {
                 "id": "dp-ah-12-historical-personalities-egypt-hatshepsut-1-1",
                 "description": "The geography of Egypt and its neighbours",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0",
+                    "question": "Describe the main features of the geography of Egypt and its neighbours in the time of Hatshepsut.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes accurate and specific features of the geography of Egypt, linking the Nile and the deserts to its neighbours\n3 marks: Describes several relevant features of Egypt’s geography and names at least two neighbours\n2 marks: Describes some features of Egypt’s geography with limited detail\n1 mark: Makes a basic or general statement about Egypt’s geography",
+                    "keywords": [
+                      "geography",
+                      "Egypt",
+                      "neighbours",
+                      "Hatshepsut",
+                      "Nile",
+                      "desert",
+                      "Nubia"
+                    ],
+                    "markerNotes": [
+                      "Strong answers describe several features, such as the Nile flood, the deserts and the First Cataract, and say what each meant for life in Egypt.",
+                      "Neighbours are best placed by direction and by the kind of contact each involved, such as the Levant to the north-east and Nubia to the south.",
+                      "A short link to Hatshepsut’s reign, such as the sea route to Punt, turns a list of facts into a description of her world."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing general facts about the Nile without describing the features of the geography that the stem names.",
+                      "Placing Nubia to the north, or treating Punt as a known modern country without noting that its location is debated."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The main features of the geography of Egypt centred on the Nile, which flowed north through its valley and spread into a Delta before reaching the Mediterranean. Its annual flood left fertile silt, so the valley was the agricultural base of the kingdom in the time of Hatshepsut. Deserts on both sides gave Egypt natural protection from invasion, yet the river remained the main highway for travel. The First Cataract at Aswan marked the southern limit, with Nubia beyond it. Egypt’s neighbours also included the Levant to the north-east, and Punt, which the Red Sea gave access to, although its exact location is still debated.",
+                        "feedback": "Describes four linked features (the Nile flood, the Delta, the deserts and the cataract) and places the neighbours by route and direction, tied to Hatshepsut’s period. The caveat about Punt is accurate, which earns the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Two features of Egypt’s geography were the Nile, whose flood made the valley fertile, and the surrounding deserts, which protected it from invasion. Nubia lay to the south.",
+                        "feedback": "Describes two features with a brief detail each and names one neighbour, but does not link them to Hatshepsut’s world. This is the 2-mark band.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Egypt’s geography was dominated by the Nile.",
+                        "feedback": "Makes one relevant but general statement with no detail, which earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-n1",
+                    "question": "Evaluate the extent to which the geography of Egypt and its neighbours shaped the opportunities open to Hatshepsut as king.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “Egypt’s geography is often presented as a fixed foundation for its history: one river, bordered by deserts, that made the kingdom self-contained and stable. Yet the Nile was a route as much as a barrier, and the court dealt constantly with Nubia, the Levant and the Red Sea. Hatshepsut’s reign reflects the choices her officials made about trade and expeditions. Geography set limits, but it cannot by itself explain why the reign took the shape it did.”\n\nSupport your answer with reference to the following interpretation and other relevant sources.",
+                    "markingCriteria": "13-15 marks: Evaluates the stimulus and other sources with sustained judgement, weighing how far geography shaped the opportunities open to Hatshepsut against the role of royal choice, and reaches a supported conclusion\n10-12 marks: Evaluates the stimulus and other sources with sound judgement, qualifying the view that geography was decisive and using accurate evidence from the Nile, the neighbours and trade\n7-9 marks: Discusses the role of geography in Hatshepsut’s opportunities with relevant evidence, referring to the stimulus and at least one other source with some evaluation\n4-6 marks: Describes features of Egypt’s geography with basic links to Hatshepsut, and limited reference to the stimulus or other sources\n1-3 marks: Makes general or minimal statements about geography and Hatshepsut with little evidence or reference to the sources",
+                    "keywords": [
+                      "geography",
+                      "Egypt",
+                      "neighbours",
+                      "Hatshepsut",
+                      "opportunities",
+                      "Nile",
+                      "trade",
+                      "Punt"
+                    ],
+                    "markerNotes": [
+                      "Strong answers weigh geography both as a set of constraints and as a set of opportunities, then test the stimulus against evidence from the Red Sea, the Levant and Nubia.",
+                      "The best responses judge how far royal decisions, rather than the land alone, determined the reign, and say where historians disagree.",
+                      "Treat the Deir el-Bahari reliefs as royal self-presentation rather than a neutral record of the expedition."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the Nile and the deserts at length without evaluating how far they shaped the opportunities open to Hatshepsut.",
+                      "Accepting or rejecting the stimulus without weighing other sources, such as the reliefs at Deir el-Bahari.",
+                      "Stating that the location of Punt is known, when historians disagree about it."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-n1-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is right that Egypt’s geography set real limits on Hatshepsut as king, but it is too narrow in treating the land as the main explanation of her reign. The Nile, the deserts and the cataracts gave the kingdom a stable core, and that stability allowed long building and trade projects. Yet the same geography also opened opportunities, and the court’s choices about how to use them shaped the reign as much as the landscape did. This response agrees that geography framed her options, qualifies its role, and argues that royal decisions mattered most.\n\nThe geography of Egypt provided a secure foundation. The annual Nile flood deposited fertile silt along the valley and Delta, which supported a large agricultural workforce and surplus grain. Deserts on either side made invasion difficult, so a king could concentrate on the valley rather than on constant frontier defence. The First Cataract at Aswan marked a natural boundary with Nubia, which made the south a zone to be controlled rather than an open border. These features explain why Egypt is often described as a self-contained state, and why Hatshepsut could rely on an established administration when she took power.\n\nThe neighbours, however, were a source of opportunity as much as threat. The Red Sea gave access to Punt, and the Deir el-Bahari reliefs present the expedition as a royal achievement, showing ships that returned with incense and other goods. Historians disagree about where Punt lay, and about whether the expedition was mainly a trade venture or a display of royal prestige. Either way, the sea routes were available because of Egypt’s position, and the court chose to use them for trade and for display.\n\nHere the stimulus is most persuasive. Hatshepsut’s reign is generally described as having fewer recorded military campaigns than that of Thutmose III, who later campaigned in the Levant, including at Megiddo. If geography alone determined action, the scale of activity would have been broadly similar across reigns. The difference suggests that the priorities of each king, not only the land, decided which opportunities were pursued. Her building at Karnak and Deir el-Bahari, and her expeditions, were choices made within the same geography.\n\nThe evidence from Nubia and the Levant supports this reading. Egypt had conquered Nubia in the New Kingdom, and its gold was prized, but the record of Hatshepsut’s own military actions is thin compared with the later campaigns. Historians disagree about how far this reflects her policy and how far it reflects the uneven survival of evidence. A balanced account therefore treats geography as a constraint on what was possible, while the court’s decisions about trade and monuments determined what was actually done.\n\nOther sources qualify the stimulus further. The Deir el-Bahari reliefs were commissioned for Hatshepsut’s own temple, so they show the reign as the court wished it to be seen. The Punt scenes should be read as images of royal achievement rather than as a neutral account of distance or profit. Archaeological evidence and the wider record of trade help test these claims, and the balance of evidence suggests that the land and the court’s choices worked together rather than one determining the other.\n\nIn conclusion, Egypt’s geography shaped the opportunities open to Hatshepsut as king by providing a secure base, defensive deserts and sea routes for trade. The stimulus rightly rejects geography as a complete explanation, because the scale and purpose of her projects reflect royal decisions. The land set the limits of her reign, but the court determined how far those limits were tested.",
+                        "feedback": "Evaluates the stimulus against the Nile, the deserts, the neighbours and the reliefs, and weighs the case for geography against the evidence for royal choice. The conclusion is reasoned from that evidence, which is what the top band requires.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-n1-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus overstates the role of geography. The Nile, its flood and the surrounding deserts gave Egypt a stable base and set real limits on what a king could do. But the river was also a highway, and the court used routes from it to reach the Red Sea and the wider region. The reign is therefore better explained by the choices made within this geography than by geography alone. The land provided a secure foundation. The annual flood supported agriculture and a large workforce, and the deserts made invasion difficult, so a king could direct resources to building. Historians often describe Egypt as self-contained for these reasons, and Hatshepsut inherited a settled state whose stability gave her time to plan large projects. Other evidence qualifies this view. The Deir el-Bahari reliefs present the expedition to Punt as a royal achievement, and Hatshepsut commissioned them herself. Historians disagree about where Punt lay and whether the expedition was mainly a trade venture or a display of prestige. Her reign also had fewer recorded campaigns than that of Thutmose III, which suggests that policy, not geography, decided how far Egypt engaged its neighbours. The stimulus is therefore partly right. Geography framed the options, but the reign’s shape depended on the court’s decisions about trade, expeditions and monuments, and the sources show those decisions clearly.",
+                        "feedback": "Qualifies the stimulus with specific evidence from the reliefs and the campaign record, and identifies where historians disagree. The judgement is sound but the link between the geography and the royal decisions could be developed further for the top band.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Egypt’s geography provided a stable base for Hatshepsut’s reign. The Nile flood supported agriculture, and the deserts gave protection from invasion, so a king could plan building and trade. The Red Sea gave access to Punt, and the expedition shown in the Deir el-Bahari reliefs reflects this. However, the stimulus overstates the role of geography. Royal decisions about expeditions, monuments and trade determined how the opportunities were used, and historians disagree about how far the reliefs show what actually happened. For example, the record of military campaigns is thinner than under Thutmose III, which suggests choices were involved rather than the landscape alone. Geography was a constraint, but not the whole explanation.",
+                        "feedback": "Explains the geographic base and the Punt link, and makes a qualified judgement that the stimulus overstates geography. The evaluation is brief and the evidence is not weighed against other sources, so this is the 5-mark band.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-1-1-n0-n1-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Nile flood made Egypt’s valley fertile, and the deserts gave protection from invasion. This stability helped Hatshepsut plan her building programs and expeditions, although the land alone did not decide her choices.",
+                        "feedback": "Names two geographic points and links them to Hatshepsut in a sentence, but gives no evaluation of the stimulus. This is the 2-mark band.",
+                        "band": 2
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-ah-12-historical-personalities-egypt-hatshepsut-1-2",
@@ -41530,6 +41653,128 @@
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2024-13a-n1",
+                    "question": "Explain the religious role of the Egyptian king as the link between the gods and the people.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the religious role of the Egyptian king with accurate and specific detail, linking his duties to the political authority that rested on them\n3 marks: Explains the religious role of the Egyptian king with relevant detail, including maat or temple rituals\n2 marks: Explains some aspect of the king’s religious role with limited detail\n1 mark: Makes a basic or general statement about the king’s religious role",
+                    "keywords": [
+                      "religious",
+                      "role",
+                      "king",
+                      "Egyptian",
+                      "gods",
+                      "maat",
+                      "temple"
+                    ],
+                    "markerNotes": [
+                      "Strong answers explain why the king’s religious duties mattered, such as maintaining maat or carrying out temple rituals, rather than only listing titles.",
+                      "The best responses connect the religious role to political authority, which is the point of the dot point’s political and religious wording.",
+                      "A reply that only names the son of Ra as a title is a basic statement."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the king’s titles without explaining what the religious role achieved.",
+                      "Assuming the king personally performed every ritual."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2024-13a-n1-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Egyptian king’s religious role rested on the idea that he was the living link between the gods and the people. As the son of Ra, he was expected to maintain maat, the order that held the world together against chaos. In principle he carried out the central rituals and presented offerings in temples, so that the gods would sustain the Nile flood and the fertility of the land. Because the king was the figure expected to perform these rites, his religious role was also the basis of his political authority.",
+                        "feedback": "Explains the religious role through maat, ritual and temple duties, and links it to political authority, which is the stem’s full demand. The qualifier in principle shows awareness of what the king personally did, which earns the full 4 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2024-13a-n1-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The king was the son of Ra and the link between the gods and the people. He maintained maat by making offerings in the temples.",
+                        "feedback": "Explains the religious role with two accurate points, but with limited detail and no link to political authority. This is the 2-mark band.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2024-13a-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The king had a religious role as the son of Ra.",
+                        "feedback": "Makes one basic statement with no explanation, which earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2024-13a-n2",
+                    "question": "Discuss how far the political and religious roles of the Egyptian king and queen constrained Hatshepsut’s claim to rule.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “The king’s power was rooted in religion. He stood between the gods and the people and maintained maat, the order that held the world together. A queen’s role was usually defined through him: a Great Royal Wife gained status from her place in his household, and a royal woman could hold the office of God’s Wife of Amun, but that office was religious rather than an independent political power. Hatshepsut’s claim to rule therefore had to rest on a religious foundation, not only on her royal birth.”\n\nSupport your answer with reference to the following interpretation and other relevant sources.",
+                    "markingCriteria": "13-15 marks: Discusses the political and religious roles of the king and queen with sustained analysis, testing the stimulus against the evidence for Hatshepsut’s claim and reaching a supported conclusion about the constraint\n10-12 marks: Discusses the roles with sound analysis, qualifying the view that religion constrained Hatshepsut, using accurate evidence from the Deir el-Bahari reliefs and other sources\n7-9 marks: Discusses the political and religious roles with relevant evidence, referring to the stimulus and at least one other source with some evaluation\n4-6 marks: Describes the king’s religious role with basic links to Hatshepsut, and limited reference to the stimulus\n1-3 marks: Makes general or minimal statements about the king and queen with little evidence or reference to the sources",
+                    "keywords": [
+                      "political",
+                      "religious",
+                      "roles",
+                      "king",
+                      "queen",
+                      "Egyptian",
+                      "Hatshepsut"
+                    ],
+                    "markerNotes": [
+                      "Strong answers test the stimulus against the political and religious roles of the queen as well as the king, rather than only discussing the king.",
+                      "The best responses weigh the constraint of religious legitimacy against the opportunities it gave a royal woman, and say where historians disagree.",
+                      "Hatshepsut’s Divine Birth reliefs are self-presenting, so credit answers that treat them as evidence of her case rather than as neutral fact."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the queen as having no political role, without testing the stimulus against the evidence for her office.",
+                      "Describing the king’s religious duties in general without linking them to Hatshepsut’s claim to rule.",
+                      "Taking God’s Wife of Amun as proof of real political power without noting the debate about its influence."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2024-13a-n2-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is right that the Egyptian king’s power rested on religion, but it is too narrow in treating the queen’s position as wholly dependent on his. The political and religious roles of the king were closely connected, and the evidence from Hatshepsut’s reign shows that a royal woman could use religious office to build a claim to rule. The stimulus is strongest in showing how religion constrained her, and weakest in suggesting that queens had no route to independent influence. This response argues that the roles constrained Hatshepsut, but also gave her room to act.\n\nThe king’s religious role was the basis of his political authority. As the son of Ra, he maintained maat and carried out the rituals that sustained the gods and the land. This gave kingship a sacred character that legitimised the state, and it meant that political decisions could be presented as religious duties. In this sense the stimulus is correct that the king’s position was rooted in religion, and any claim to rule had to be expressed in religious terms.\n\nThe queen’s position was more complicated. A Great Royal Wife held a high formal status, and royal women could hold priestly office, including God’s Wife of Amun, which carried ritual duties and its own land and income. Historians disagree about whether this office was largely symbolic or gave women real political power. The stimulus takes the more restrictive view. The evidence supports the idea that such roles depended on the king’s favour, although it does not show that they were without influence.\n\nHatshepsut’s case tests this framework. She was the daughter of a king and a Great Royal Wife, and she married Thutmose II, so her royal status came through the family. When she became king, her claim had to be presented in religious terms, which is why the Divine Birth reliefs at Deir el-Bahari present Amun as her divine father. This supports the stimulus, because a religious foundation was necessary rather than optional. However, Hatshepsut commissioned those reliefs herself, so they show how she wanted her claim understood, not neutral facts about her birth.\n\nThe argument that religion constrained her is persuasive but incomplete. Her religious standing gave her a route to power that was not closed to women. Her regency for Thutmose III, and her later assumption of the full royal titulary, show that the constraint could become an opportunity. Historians debate how far she needed a religious justification to overcome opposition, and whether officials and priests, rather than religion alone, supported her.\n\nLater evidence also qualifies the view. After Hatshepsut’s death, some of her images were defaced, and historians debate whether this reflected political opposition, the end of her reign or a wider rejection of a female king. Such evidence suggests that her roles were contested even after her reign. Overall, the stimulus is right to link the roles to religion, but the case shows that religion was both a limit and a tool for those who held power.\n\nIn conclusion, the political and religious roles of the Egyptian king and queen constrained Hatshepsut’s claim to rule by requiring it to rest on divine approval and royal descent. Yet the same roles gave her a religious office and royal means to act. The stimulus is persuasive on the constraint and too narrow on the opportunity, because it underestimates how a royal woman could use religious office to become king.",
+                        "feedback": "Tests the stimulus against both the king’s and the queen’s roles, and weighs the Divine Birth reliefs as self-presentation. The judgement about constraint and opportunity is reasoned throughout, which meets the top band.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2024-13a-n2-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. The king’s power did rest on religion, and a queen’s position was usually defined through him. Yet the evidence from Hatshepsut’s reign shows that religious office could give a royal woman real influence. Her standing as a Great Royal Wife and her ties to the temples gave her a claim that the court could recognise, so religion constrained her but also created an opportunity. The king’s religious role was the basis of his authority. As the son of Ra, he maintained maat and carried out rituals that sustained the gods and the land. Any royal woman who wished to rule had to answer this framework, and Hatshepsut’s Divine Birth reliefs at Deir el-Bahari show that she did so by presenting Amun as her divine father. The stimulus underestimates the opportunity. Historians disagree about whether God’s Wife of Amun gave real political power or mainly ritual status. Some argue that religious offices gave royal women land and income, which could be turned into influence. Others see the office as largely symbolic. The stimulus takes the more restrictive view, and the evidence supports a middle position. The reliefs also need careful handling. Hatshepsut commissioned them herself, so they show how she wanted her claim understood rather than neutral facts about her birth. Her regency for Thutmose III and her later assumption of the full royal titulary suggest that religious justification helped her overcome opposition, but it did not, on its own, secure her position. In conclusion, the political and religious roles of the king and queen constrained Hatshepsut, but they also gave her a sacred basis for rule. The stimulus is persuasive on the constraint and too narrow on the opportunity.",
+                        "feedback": "Accepts the constraint, qualifies the opportunity with the debate over God’s Wife of Amun, and treats the reliefs as self-presentation. The argument is sound, but the political opportunity could be given more specific evidence.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2024-13a-n2-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The king’s religious role was the basis of his political authority, because he maintained maat and carried out the rituals that sustained the gods and the land. A queen’s position was usually defined through the king. Hatshepsut, however, used her religious standing to build a claim to rule. The Divine Birth reliefs at Deir el-Bahari present Amun as her divine father, which shows that her claim needed a religious foundation. The stimulus is therefore right that religion constrained her. But her regency and later titles show that religious justification could also become an opportunity, so the constraint was not total. Historians debate how much power God’s Wife of Amun gave a royal woman. The reliefs are best weighed as a royal presentation of her case, not a neutral record.",
+                        "feedback": "Explains the king’s religious role and applies it to Hatshepsut's claim, with a qualified judgement about constraint. The stimulus is used but other sources are only briefly referred to, so this is the 5-mark band.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2024-13a-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The king’s power rested on religion, as he maintained maat for the gods. Hatshepsut used religious images, such as the Divine Birth reliefs, to support her claim to rule.",
+                        "feedback": "Makes two points, one about the king and one about Hatshepsut, but does not weigh the stimulus. This is the 2-mark band.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               }
@@ -41542,7 +41787,129 @@
               {
                 "id": "dp-ah-12-historical-personalities-egypt-hatshepsut-2-1",
                 "description": "Family background",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0",
+                    "question": "Outline the family background of Hatshepsut, including her parents.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Outlines the family background of Hatshepsut with accurate and specific detail on her parents and royal connections\n3 marks: Outlines several relevant points about Hatshepsut’s family background, naming her parents and one other relative\n2 marks: Outlines some points about Hatshepsut’s family background with limited detail\n1 mark: Makes a basic or general statement about Hatshepsut’s family background",
+                    "keywords": [
+                      "family",
+                      "background",
+                      "Hatshepsut",
+                      "parents",
+                      "Thutmose I",
+                      "Ahmose",
+                      "royal"
+                    ],
+                    "markerNotes": [
+                      "Strong answers name Hatshepsut’s parents and a further royal relative, such as Thutmose II, and say why each connection mattered for her claim.",
+                      "Outline asks for the main points in order, so a short sequence from parents to the marriage with Thutmose II is enough.",
+                      "Accuracy about who was whose son or daughter is the key discriminator between bands."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling Thutmose III the son or brother of Hatshepsut, when he was the son of Thutmose II by a secondary wife.",
+                      "Listing names without explaining how each person relates to Hatshepsut."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Hatshepsut’s parents were Thutmose I and Queen Ahmose, who held the position of Great Royal Wife. Her family background therefore placed her at the centre of the Eighteenth Dynasty royal line, and her royal birth was the basis of her later claim to rule. Her half-brother Thutmose II was the son of Thutmose I by a secondary wife, so both were royal children of the same father. Historians note that her royal descent through her mother was an important part of the family’s prestige, although the details of earlier generations are debated.",
+                        "feedback": "Outlines the parents with accurate detail, then places the family background within the royal line and names a half-brother with the correct relationship. The debate about earlier generations shows awareness of the limits of the evidence, which earns the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hatshepsut was the daughter of Thutmose I and Queen Ahmose, a Great Royal Wife. She also had a half-brother, Thutmose II, who was the son of Thutmose I by a secondary wife.",
+                        "feedback": "Outlines the parents and one relative with accurate relationships, but without further detail or explanation. This is the 2-mark band.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hatshepsut was the daughter of the pharaoh Thutmose I.",
+                        "feedback": "Makes one accurate statement with no further detail, which earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-n1",
+                    "question": "Assess the significance of Hatshepsut’s family background in shaping her claim to rule.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “Hatshepsut is often explained through her royal birth. She was the daughter of a king and of a Great Royal Wife, and this ancestry seems to have been her main claim. Yet birth alone did not make a woman king in Egypt. Her marriage to her half-brother and her later regency gave her position a practical basis, while her family background supplied the language that justified it. The question is whether ancestry explains her rise or merely decorated a rise driven by other factors.”\n\nSupport your answer with reference to the following interpretation and other relevant sources.",
+                    "markingCriteria": "13-15 marks: Assesses the significance of Hatshepsut’s family background with sustained judgement, weighing ancestry against marriage, regency and religious justification, and reaches a supported conclusion about the stimulus\n10-12 marks: Assesses the significance of the family background with sound judgement, qualifying the stimulus using accurate evidence from the Divine Birth reliefs and other sources\n7-9 marks: Discusses the family background and Hatshepsut’s claim with relevant evidence, referring to the stimulus and at least one other source with some judgement\n4-6 marks: Describes Hatshepsut’s family background with basic links to her claim, and limited reference to the stimulus\n1-3 marks: Makes general or minimal statements about her family background with little evidence or reference to the sources",
+                    "keywords": [
+                      "family",
+                      "background",
+                      "Hatshepsut",
+                      "claim",
+                      "royal",
+                      "Thutmose I"
+                    ],
+                    "markerNotes": [
+                      "Strong answers show that ancestry was necessary for the claim but test whether it was sufficient, using marriage, regency and succession as comparisons.",
+                      "The best responses judge the stimulus’s view that ancestry was a justification rather than a cause, and explain what would count as evidence for each side.",
+                      "Treat the Divine Birth reliefs as Hatshepsut’s own presentation of her birth, not as neutral proof of it."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the family background in detail without assessing its significance for her claim to rule.",
+                      "Stating that birth alone made Hatshepsut king, without considering the regency, the marriage or the succession.",
+                      "Presenting the Divine Birth reliefs as a neutral record of her birth."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-n1-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is right that Hatshepsut’s royal birth mattered, but it is too narrow in treating birth as the main explanation of her rise. Her family background gave her a claim that could be used, yet it was the way that claim was combined with marriage, regency and religious justification that made it effective. This response agrees on the significance of ancestry, qualifies the view that it was sufficient alone, and concludes that her family background was necessary but not decisive.\n\nHer family background was significant because of her parents. She was the daughter of Thutmose I and of Queen Ahmose, a Great Royal Wife, so her claim was rooted in the royal line. Royal descent through the principal wife was an important source of legitimacy, and the stimulus is correct that this ancestry supplied the language in which her rule could be justified. Her half-brother Thutmose II, the son of Thutmose I by a secondary wife, also belonged to the same royal family, so the succession turned on choices made within one family.\n\nBirth alone, however, did not make her king. Thutmose II had a son by a secondary wife, Thutmose III, who was still a child when his father died. Hatshepsut’s regency and later kingship therefore depended on circumstance as well as ancestry. Her marriage to Thutmose II had already tied her closely to the throne, and her daughter Neferure strengthened her standing within the court. Historians debate whether she planned to rule from the start or moved into the role when the succession gave her the opportunity.\n\nThe Divine Birth reliefs at Deir el-Bahari show that her family background was given a religious meaning. They present Amun as her divine father, which turned an ordinary royal birth into a sacred one and supported her claim on the religious foundation the stimulus describes. Because Hatshepsut commissioned these reliefs, they are self-presenting sources. They reveal what she wanted her birth to mean, not necessarily how her contemporaries judged her claim.\n\nOther evidence suggests that ancestry was not the sole basis of her power. Historians debate who her supporters were, and the use of royal titles and images shows an active effort to reshape how her birth was understood. Some historians argue that ancestry worked more as a justification than as a cause, and that alliances mattered more. This view is plausible, because family background could be cited in many ways, but it still needed allies to be effective.\n\nThe sources for the wider royal family are fragmentary, so it is hard to measure how her claim compared with rivals. This uncertainty limits any firm conclusion. A cautious historian would therefore treat the family background as a real advantage that was necessary to her rise without being sufficient on its own.\n\nIn conclusion, Hatshepsut’s family background was significant because it gave her a royal claim, linked her to Thutmose I and her mother, and provided the basis for religious justification. The stimulus rightly highlights this, but it underestimates the role of marriage, regency and alliances. Her claim to rule was built from ancestry and circumstance together, and her family background was the foundation on which her later choices rested.",
+                        "feedback": "Assesses the family background against marriage, regency and alliances, and reaches a reasoned conclusion about the stimulus. The Divine Birth reliefs are treated as self-presentation, which meets the top band.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-n1-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is largely right that ancestry mattered, but it overstates the case. Hatshepsut was the daughter of Thutmose I and Queen Ahmose, and her royal birth gave her a claim that could be presented in religious terms. Birth alone, however, did not make her king. Thutmose II had a son, Thutmose III, by a secondary wife, and this son was a child when his father died. Hatshepsut’s rise depended on her regency, her marriage and the circumstances of the succession as well as on her ancestry. The Divine Birth reliefs at Deir el-Bahari show that her birth was given a sacred meaning, with Amun presented as her divine father. Because she commissioned the reliefs, they reveal how she wanted her background understood rather than how her contemporaries judged it. Historians also debate the role of officials and the Amun priesthood. Some argue that they were essential supporters, while others see ancestry as a justification that could be used flexibly. The evidence for the wider royal family is fragmentary, which limits how far any comparison with rivals can be made. In conclusion, the family background was a real advantage and a necessary foundation for her rise, but it was not sufficient alone. The stimulus is persuasive on its significance and too narrow on the role of circumstance and alliances.",
+                        "feedback": "Judges the stimulus with reference to the regency, the succession and the reliefs, and identifies the debate about supporters. The judgement is sound, but the comparison with rivals could be pressed harder for the top band.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Hatshepsut’s family background was significant because she was the daughter of Thutmose I and Queen Ahmose, a Great Royal Wife. This royal birth gave her a claim that could be justified in religious terms, as the Divine Birth reliefs show. The stimulus is therefore right that ancestry mattered. However, birth alone did not make her king. Her marriage to Thutmose II, her regency for Thutmose III and the circumstances of the succession also shaped her rise. Historians also note that the reliefs were commissioned by Hatshepsut herself, so they present her own view of her claim rather than a neutral record.",
+                        "feedback": "Assesses the significance of ancestry and identifies one limit of the stimulus with a brief reason. The evaluation rests on the stimulus alone, so this is the 5-mark band.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-2-1-n0-n1-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hatshepsut was the daughter of Thutmose I, so her birth gave her a claim.",
+                        "feedback": "Identifies the family background and gives one basic reason for its significance, without assessing the stimulus. This is the 2-mark band.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-ah-12-historical-personalities-egypt-hatshepsut-2-2",
@@ -41609,6 +41976,128 @@
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2020-13a-n1",
+                    "question": "Clarify the nature of the marriage between Hatshepsut and Thutmose II.",
+                    "verb": "CLARIFY",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Clarifies the nature of the marriage with accurate and specific detail on the family relationship and its royal purpose\n3 marks: Clarifies the marriage with relevant detail on the family relationship and at least one outcome\n2 marks: Clarifies some aspects of the marriage with limited detail\n1 mark: Makes a basic or general comment about the marriage",
+                    "keywords": [
+                      "marriage",
+                      "Thutmose II",
+                      "Hatshepsut",
+                      "nature",
+                      "half-brother",
+                      "royal",
+                      "Neferure"
+                    ],
+                    "markerNotes": [
+                      "Strong answers make clear that the marriage was within the royal family and explain what this did for royal descent, not just that the two were married.",
+                      "Clarify asks for a restatement in plain words, so state the relationship clearly before adding detail about the daughter or the succession.",
+                      "Top answers separate what is known, such as the relationship and the daughter, from what historians debate, such as Hatshepsut’s role as a consort."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling Thutmose II her full brother or her son, which misstates the relationship.",
+                      "Stating that the marriage was simply a personal union without linking it to royal descent."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2020-13a-n1-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The nature of the marriage between Hatshepsut and Thutmose II was a union between half-siblings, since both were children of Thutmose I, and it kept royal descent within one family. As Great Royal Wife, Hatshepsut held the principal position among the king’s wives, which gave her a formal place in royal ceremony. The marriage produced a daughter, Neferure. Thutmose II also had a son, Thutmose III, by a secondary wife, and that son’s position became central to Hatshepsut’s later regency. Historians debate how active Hatshepsut was as a consort during her husband’s reign, because the sources say little about her role at that time.",
+                        "feedback": "Clarifies the half-sibling relationship and its royal purpose, then adds a clear outcome and the debate about the consort’s role. The qualification about sources is what lifts this to the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13a-n1-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The marriage was between half-siblings, as both were children of Thutmose I. It produced a daughter, Neferure, and kept royal descent within one family.",
+                        "feedback": "Clarifies the relationship and one outcome with limited explanation. This is the 2-mark band.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13a-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hatshepsut married her half-brother, Thutmose II.",
+                        "feedback": "Makes one basic comment with no explanation, which earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2020-13a-n2",
+                    "question": "Justify the view that Hatshepsut’s marriage to Thutmose II was the foundation of her political power.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “The marriage to Thutmose II is usually treated as a dynastic formality, a union between half-siblings that kept the royal line intact. But a consort who had a daughter, and who later acted as regent, had more room to act than the formality suggests. Hatshepsut’s political power may therefore owe more to the marriage than to her royal birth alone. Still, the sources say little about her in the years before Thutmose II died, so any account of her power during the marriage is an inference.”\n\nSupport your answer with reference to the following interpretation and other relevant sources.",
+                    "markingCriteria": "13-15 marks: Justifies or qualifies the view with sustained reasoning, weighing the marriage against royal birth, regency and religious framing, and reaches a supported conclusion about the stimulus\n10-12 marks: Justifies the view with sound reasoning, testing the stimulus against accurate evidence from the sources and qualifying its claim about the marriage\n7-9 marks: Discusses the marriage and Hatshepsut’s political power with relevant evidence, referring to the stimulus and at least one other source with some judgement\n4-6 marks: Describes the marriage with basic links to Hatshepsut’s power, and limited reference to the stimulus\n1-3 marks: Makes general or minimal statements about the marriage with little evidence or reference to the sources",
+                    "keywords": [
+                      "marriage",
+                      "Thutmose II",
+                      "Hatshepsut",
+                      "political",
+                      "power",
+                      "royal",
+                      "Neferure"
+                    ],
+                    "markerNotes": [
+                      "Strong answers take a position on whether the marriage was the foundation of power, then test that position against royal birth, the regency and the monuments.",
+                      "The best responses note that the sources say little about the marriage itself, and treat any claim about power during it as inference.",
+                      "Credit answers that recognise that later monuments were produced by Hatshepsut’s own court and shape the picture of her power."
+                    ],
+                    "commonStudentErrors": [
+                      "Justifying the marriage as the foundation of power without evidence of her role during it.",
+                      "Treating the marriage as a formality with no effect on political power, without testing the stimulus.",
+                      "Confusing Thutmose II with Thutmose III when discussing the regency."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2020-13a-n2-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is right that the marriage to Thutmose II was more than a formality, but it overstates the case if it treats the marriage as the sole foundation of Hatshepsut’s political power. The marriage tied her to the royal line and gave her a formal position, yet her power rested on several linked factors: her royal birth, her role at court, her regency and the religious framing of her rule. This response agrees that the marriage mattered, qualifies its weight, and argues that it was one foundation among several.\n\nThe marriage was a dynastic union between half-siblings, both children of Thutmose I. Such marriages could reinforce royal descent, keeping the line within one family. As Great Royal Wife, Hatshepsut held the principal position among the king’s wives, which gave her a place in royal ceremony and in the household of the king. This is the ground on which the stimulus rests, and the evidence supports it: the marriage was a structural element of royal legitimacy.\n\nThe marriage also produced a daughter, Neferure, and the stimulus suggests that a consort with a child had more room to act than the formality implies. Thutmose II had a son by a secondary wife, Thutmose III, who was a child at his father’s death. This made the regency a practical opening for Hatshepsut’s political power. Her marriage therefore connected dynastic status to the opportunity to govern, although the link between them is debated.\n\nThe sources say little about Hatshepsut during the years of the marriage itself, so any claim about her political power at that time is an inference. Some historians argue that she was an active partner who shaped court affairs. Others argue that her influence grew mainly after Thutmose II’s death, when her regency gave her a public role. The evidence favours a cautious view: the marriage was a platform, but the exercise of power came later and depended on circumstances.\n\nOther sources qualify the stimulus. Monuments from her reign, including the Deir el-Bahari reliefs, present her royal birth and divine sanction as the basis of her rule, not the marriage alone. This suggests that the court chose to emphasise descent and religion. The marriage was useful as a link in that claim, yet the monuments appear to give more emphasis to her later kingship than to her years as a consort.\n\nThe limits of the evidence matter. Because the record of the marriage is thin, historians rely on later monuments, which were produced by Hatshepsut’s own court. Their picture of the marriage is therefore shaped by the purpose of the monuments. A reader should not treat the marriage as the sole foundation of her power simply because the later record is more detailed about her kingship.\n\nIn conclusion, the marriage to Thutmose II was a foundation of Hatshepsut’s political power, because it linked her to royal descent, gave her a formal role and placed her close to the regency. The stimulus is right to stress its importance, but it is too narrow in treating the marriage as the foundation on its own. Her power also depended on her royal birth, her court relations and the religious framing of her rule.",
+                        "feedback": "Justifies a qualified version of the stimulus, weighing the marriage against the regency, the monuments and the limits of the evidence. The conclusion follows from the reasoning, which meets the top band.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13a-n2-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. The marriage to Thutmose II was a dynastic union between half-siblings, and it kept royal descent within one family. As Great Royal Wife, Hatshepsut held a formal position that could be used in court and ceremony, so the marriage was more than a formality. However, the marriage was one foundation among several. Her royal birth as the daughter of Thutmose I and Queen Ahmose gave her a claim, and her later regency and kingship depended on the succession of a child, Thutmose III. The sources say little about her political role during her husband’s reign, so any claim about her power at that time is an inference. Historians debate how active she was as a consort. Some argue that she shaped court affairs, while others argue that her power grew mainly after Thutmose II died. The Deir el-Bahari reliefs, which present her royal birth and divine sanction, suggest that the court emphasised descent and religion rather than the marriage. Evidence from later monuments must be read with care, because they were produced by Hatshepsut’s own court. Their detail about her kingship makes the later years look more important than the marriage, which may distort the record. In conclusion, the marriage was a real platform for Hatshepsut’s political power, but the stimulus is too narrow in treating it as the foundation on its own.",
+                        "feedback": "Qualifies the stimulus by setting the marriage against royal birth, the regency and the reliefs, and identifies the limits of the sources. The reasoning is sound, though the link between the marriage and her political acts could be developed further.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13a-n2-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The marriage to Thutmose II was a dynastic union between half-siblings, and it gave Hatshepsut a formal position as Great Royal Wife. It also produced a daughter, Neferure, and linked her to the royal line. The stimulus is right that the marriage mattered. However, the marriage alone does not explain her political power. Her royal birth, her regency for Thutmose III and the religious framing of her rule were also important. The sources say little about her role during the marriage, so historians rely on later monuments, which present her power in a particular way.",
+                        "feedback": "Justifies the stimulus in part, with a brief reason that the marriage alone does not explain her power. The evidence is limited and the stimulus is not tested in depth, so this is the 5-mark band.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13a-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The marriage was a union between half-siblings, both children of Thutmose I. It gave Hatshepsut a formal position as Great Royal Wife.",
+                        "feedback": "Describes the marriage and one formal outcome, but does not justify a view about political power. This is the 2-mark band.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
@@ -41801,6 +42290,127 @@
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2025-13a-n2",
+                    "question": "Explain how Hatshepsut’s devotion to Amun was expressed in her religious policy.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains Hatshepsut’s devotion to Amun and its place in her religious policy with accurate and specific evidence\n3 marks: Explains how devotion to Amun formed part of Hatshepsut’s religious policy, with relevant evidence\n2 marks: Identifies some links between Hatshepsut and Amun with limited explanation\n1 mark: Makes a basic statement about Hatshepsut and Amun",
+                    "keywords": [
+                      "religious",
+                      "policy",
+                      "devotion",
+                      "Amun",
+                      "cults",
+                      "Hatshepsut",
+                      "Karnak"
+                    ],
+                    "markerNotes": [
+                      "Strong answers explain how devotion to Amun was expressed through building and the god’s status, not only that Hatshepsut worshipped Amun.",
+                      "A good response links devotion to Amun with the purpose of the policy, such as legitimacy, and notes the other cults that formed part of it.",
+                      "Use specific evidence, such as the Karnak monuments or the Divine Birth reliefs, and state what each shows."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the cult of Amun in general without linking it to Hatshepsut’s own policy.",
+                      "Treating devotion to Amun and the promotion of other cults as contradictory, without explaining the policy as a whole."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2025-13a-n2-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Hatshepsut’s devotion to Amun was expressed through building at Karnak, where she erected obelisks and monuments to the god of Thebes. Her religious policy presented her rule as approved by Amun, whose standing had risen with the empire. The Divine Birth reliefs at Deir el-Bahari present Amun as her divine father,. Her devotion to Amun was also part of a wider policy that included other cults, such as those of Hathor and Anubis at her temple. Historians note that the Amun cult was one of the wealthiest institutions in Egypt, so the policy carried political as well as religious meaning.",
+                        "feedback": "Explains devotion to Amun through Karnak, the Divine Birth reliefs and the wider policy of other cults, and identifies the political meaning. The evidence is specific and linked to the stem, which earns the full 4 marks.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13a-n2-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hatshepsut showed devotion to Amun by building at Karnak, the god’s great temple. Her religious policy also gave Amun a leading place in the state.",
+                        "feedback": "Identifies two links between Hatshepsut and Amun, with limited explanation of the policy. This is the 2-mark band.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13a-n2-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hatshepsut built monuments to Amun at Karnak.",
+                        "feedback": "Makes one basic statement with no explanation, which earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2025-13a-n3",
+                    "question": "Critically analyse the extent to which Hatshepsut’s religious policy, including her devotion to Amun, reflected a concern for her own legitimacy.",
+                    "verb": "CRITICALLY ANALYSE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “Hatshepsut’s religious policy is often read as devotion to Amun, the god of Karnak, whose priests formed one of the most powerful religious institutions in Egypt. Yet she also restored or promoted the cults of other deities, including Hathor and Anubis, and some scholars see this as a deliberate balancing of religious interests. On this view, her piety was a political instrument, used to secure support from different groups rather than to express a single personal faith. The evidence for her inner beliefs is limited, so the claim remains an inference.”\n\nSupport your answer with reference to the following interpretation and other relevant sources.",
+                    "markingCriteria": "13-15 marks: Critically analyses the religious policy with sustained judgement, weighing devotion to Amun and the other cults against the claim about legitimacy, and reaches a supported conclusion\n10-12 marks: Critically analyses the policy with sound judgement, qualifying the stimulus using accurate evidence from Karnak, Deir el-Bahari and other sources\n7-9 marks: Discusses the religious policy and legitimacy with relevant evidence, referring to the stimulus and at least one other source with some judgement\n4-6 marks: Describes Hatshepsut’s devotion to Amun and other cults with basic links to legitimacy, and limited reference to the stimulus\n1-3 marks: Makes general or minimal statements about her religious policy with little evidence or reference to the sources",
+                    "keywords": [
+                      "religious",
+                      "policy",
+                      "devotion",
+                      "Amun",
+                      "cults",
+                      "Hatshepsut",
+                      "legitimacy"
+                    ],
+                    "markerNotes": [
+                      "Strong answers test the stimulus’s claim that piety was political against the evidence for devotion, the other cults and the limits of the record.",
+                      "The best responses distinguish between what the monuments show about policy and what can be inferred about belief.",
+                      "Credit answers that recognise the record was produced largely by Hatshepsut’s own court, and weigh that against the defacement of her images after her death."
+                    ],
+                    "commonStudentErrors": [
+                      "Accepting or rejecting the stimulus without testing it against the monuments.",
+                      "Assuming that the promotion of other cults shows Hatshepsut’s faith was weak, without considering the policy as a whole.",
+                      "Stating as fact that Hatshepsut’s inner beliefs can be known."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2025-13a-n3-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is right that Hatshepsut’s religious policy was closely tied to her legitimacy, but it is too narrow in treating devotion to Amun as a political tool alone. Her policy combined a visible devotion to the chief god with the promotion of other cults, and the balance between them is the key to judging the stimulus. This response agrees that legitimacy was central, qualifies the claim that the policy was purely strategic, and concludes that the policy reflected both religious conviction and political purpose.\n\nDevotion to Amun was the most visible part of the policy. Amun was the chief god of Thebes, whose status rose in the New Kingdom. Hatshepsut’s works at Karnak, including obelisks and monuments dedicated to the god, tied her rule closely to his temple. The Divine Birth reliefs at Deir el-Bahari go further, presenting Amun as her divine father. This made her legitimacy rest on a religious claim that the court could present to officials and the public.\n\nThe promotion of other cults, however, complicates the picture. At Deir el-Bahari, shrines honoured Hathor and Anubis. Some historians read this as a deliberate balancing of religious interests, which could bring support from different groups. Others argue that the cults reflected personal or regional concerns. The evidence does not settle the question.\n\nThe stimulus is most persuasive when it links religious policy to legitimacy. A woman in a king’s role needed religious support to justify her kingship. Divine sanction, through Amun and the cults of other gods, gave her a claim that did not rest on her sex or royal birth alone. The policy therefore served as a strategic tool, even if it also expressed the piety of the court. The difficulty is that the surviving record does not separate belief from strategy.\n\nOther sources qualify this. The surviving record is mostly made by Hatshepsut’s own court, so it shows the policy as the court wished it to be seen. Historians cannot be sure how much the priesthood of Amun shaped the program, or whether the religious policy was planned from the start of her reign. Later defacement of some of her images, which many historians link to the period after her death, shows that religious legitimacy could be contested.\n\nModern historians also disagree about whether devotion and political purpose can be separated. Some see personal piety as the basis of the policy, while others argue that the question cannot be answered from the evidence. The stimulus is therefore right to stress the political dimension, but a more cautious view allows that both belief and legitimacy may have mattered.\n\nIn conclusion, Hatshepsut’s religious policy did reflect a concern for her legitimacy. Devotion to Amun tied her rule to the chief god, while the promotion of other cults broadened the support she could claim. The stimulus overstates the case if it treats religion as purely political, because the record cannot separate belief from strategy. The policy is best understood as a combined effort to justify a royal woman’s kingship.",
+                        "feedback": "Critically analyses the stimulus against Karnak, the Divine Birth reliefs, the other cults and the limits of the record, and reaches a reasoned conclusion on legitimacy. The top band is earned by the careful separation of belief from strategy.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13a-n3-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. Hatshepsut’s religious policy was closely linked to legitimacy, and her devotion to Amun tied her rule to the chief god. Her works at Karnak and the Divine Birth reliefs present Amun as the source of her authority. However, the stimulus underestimates the promotion of other cults. At Deir el-Bahari, shrines honoured Hathor and Anubis, which suggests a policy that was broader than devotion to one god. Some historians read this as a deliberate balancing of religious interests, which could bring support from different groups. Others see the cults as reflecting personal or regional concerns. The evidence does not settle the question. The monuments were largely produced by Hatshepsut’s own court, so they show the policy as the court wished it to be seen. The stimulus is also right to stress that a woman in a king’s role needed religious support. Divine sanction gave her a claim that did not rest on her sex or royal birth alone. Yet the record cannot separate belief from strategy, and the stimulus is therefore an inference rather than a conclusion. In conclusion, the policy reflected a concern for legitimacy, but the stimulus overstates the case if it treats religion as purely political.",
+                        "feedback": "Weighs the stimulus against Karnak, the reliefs and the other cults, and notes the limits of a record produced by the court. The judgement is sound, but the case for belief as well as strategy could be given more weight.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13a-n3-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Hatshepsut’s devotion to Amun is shown by her works at Karnak and by the Divine Birth reliefs at Deir el-Bahari, which present Amun as her divine father. Her policy also promoted other cults, such as those of Hathor and Anubis. The stimulus is right that legitimacy mattered, because a woman in a king’s role needed religious support. However, the stimulus assumes that devotion was political and cannot be known. Historians debate whether the cults show a deliberate balance or personal concerns, so the question remains open.",
+                        "feedback": "Describes the devotion and the other cults and makes a qualified judgement about legitimacy. The stimulus is applied only briefly and the wider evidence is not weighed, so this is the 5-mark band.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13a-n3-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Hatshepsut showed devotion to Amun at Karnak and in the Divine Birth reliefs. Her policy also included other gods.",
+                        "feedback": "Identifies two features of the policy without judging the stimulus. This is the 2-mark band.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -42242,6 +42852,126 @@
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2025-13c-n1",
+                    "question": "Describe how Hatshepsut’s royal image changed over the course of her reign.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes accurate and specific changes in Hatshepsut’s titles and royal image over time, and links them to her claim to kingship\n3 marks: Describes changes in Hatshepsut’s titles and royal image with relevant detail on at least two stages\n2 marks: Describes some changes in Hatshepsut’s royal image with limited detail\n1 mark: Makes a basic statement about Hatshepsut’s royal image",
+                    "keywords": [
+                      "titles",
+                      "changes",
+                      "royal",
+                      "image",
+                      "Hatshepsut",
+                      "time"
+                    ],
+                    "markerNotes": [
+                      "Strong answers show a clear sequence, from images in female forms to images in male regalia, and link the change to her claim to kingship.",
+                      "Good responses name at least one title, such as the throne name Maatkare, and say what it signalled.",
+                      "Top answers note the debate over whether the changes were planned or gradual, rather than presenting them as settled fact."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Hatshepsut was always shown as a man, which ignores the feminine forms.",
+                      "Stating that the change was a simple, documented decision, when historians disagree about its timing and motive."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2025-13c-n1-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Hatshepsut’s royal image changed over time. Some monuments show her with feminine forms. After she claimed kingship, she adopted the full royal titulary, including the throne name Maatkare, and was shown in the nemes headcloth and kilt of a king. Her titles and images therefore moved from the identity of a queen towards that of a king. Historians debate whether the shift was planned from the start or responded to the political needs of her reign, so the changes are best read as evidence of presentation.",
+                        "feedback": "Describes the sequence from female to male forms and the titles that accompanied it, and links the change to her claim to kingship. The debate about planning shows the qualification that earns the full 4 marks.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13c-n1-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Some of her images show female forms, while others show her in the king’s regalia. Her titles also changed as she claimed the full royal titles of a king.",
+                        "feedback": "Describes two changes, one in image and one in titles, with limited detail. This is the 2-mark band.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13c-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Hatshepsut was shown in male regalia.",
+                        "feedback": "Makes one basic statement about the royal image, which earns 1 mark.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2025-13c-n2",
+                    "question": "Evaluate the view that the changes to Hatshepsut’s titles and royal image were a deliberate program to legitimise her rule.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: “Hatshepsut’s titles and images are often treated as a record of a changing identity, moving from a queen’s forms to those of a king. A more useful reading sees the changes as a deliberate program of royal self-presentation. Each new title or depiction gave her rule a fuller claim to the throne, and male regalia made her kingship visible to officials and the gods. Yet the sources are uneven, and the timing of the changes is contested, so any firm account of her motives must remain provisional.”\n\nSupport your answer with reference to the following interpretation and other relevant sources.",
+                    "markingCriteria": "13-15 marks: Evaluates the stimulus and other sources with sustained judgement, weighing the case for a deliberate program against the evidence on timing and motive, and reaches a supported conclusion\n10-12 marks: Evaluates the stimulus and other sources with sound judgement, qualifying the view using accurate evidence from the reliefs, titles and later defacement\n7-9 marks: Discusses the changes to titles and royal image with relevant evidence, referring to the stimulus and at least one other source with some evaluation\n4-6 marks: Describes changes in titles and royal image with basic links to legitimacy, and limited reference to the stimulus\n1-3 marks: Makes general or minimal statements about the titles and image with little evidence or reference to the sources",
+                    "keywords": [
+                      "titles",
+                      "changes",
+                      "royal",
+                      "image",
+                      "Hatshepsut",
+                      "legitimise",
+                      "program"
+                    ],
+                    "markerNotes": [
+                      "Strong answers separate the purpose of the changes, which is often accepted, from their timing and motive, which are disputed.",
+                      "The best responses use the titles and the regalia as evidence, and weigh them against the uneven survival of monuments.",
+                      "Credit answers that consider the later defacement of images as evidence about how fragile the program was."
+                    ],
+                    "commonStudentErrors": [
+                      "Accepting the stimulus that the changes were a single planned program without considering the evidence on timing.",
+                      "Treating the titles and images as a complete record of Hatshepsut’s identity, rather than as royal presentation.",
+                      "Describing the changes without evaluating whether they were deliberate."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-06",
+                      "AH-12-04"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2025-13c-n2-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The stimulus is largely right that the changes to Hatshepsut’s titles and royal image formed a program to legitimise her rule, but it is too confident about the timing and motives. The evidence shows a clear shift from female forms to those of a king, and the new titles gave her rule a fuller claim. Yet the record is uneven, and historians disagree about whether the changes were planned from the start or adjusted over time. This response agrees on the purpose, qualifies the certainty, and concludes that the changes were both deliberate and responsive.\n\nThe titles show the change most clearly. As king, Hatshepsut adopted the full royal titulary, including a throne name, Maatkare. Some depictions show her with female forms, while some of her statues and reliefs show her in male regalia. These changes allowed her kingship to be read in the visual terms that Egyptians associated with a ruler, and they made that kingship visible to officials, the gods and the public.\n\nSeveral sources support the reading of a deliberate program. The Deir el-Bahari reliefs, commissioned by Hatshepsut, linked her image to divine authority. Her monuments at Karnak and her temple at Deir el-Bahari present the same message across different sites. Such consistency suggests that the court was managing how she was seen, rather than recording a personal change of identity.\n\nThe stimulus is less convincing on timing. The surviving record does not show a single moment when the image changed, and historians debate whether the shift was gradual, tied to her acquisition of full kingship, or adjusted over time to suit political needs. Some monuments retain feminine forms, which suggests that the changes were not uniform. A deliberate program is therefore possible, but it is not established as a single plan from the start of her rule.\n\nEvidence from after her death qualifies the picture. Many of Hatshepsut’s images were defaced or removed, and historians often link this to Thutmose III, although the extent and timing are debated. If the changes were a program to legitimise her rule, then its reversal shows how fragile that legitimacy was. Others argue that the damage reflects later political or religious motives rather than a personal rejection of a female king.\n\nModern interpretations add another layer. Some historians read the male image as a strategic response to the difficulty of a female ruler, while others warn against projecting modern ideas about gender onto ancient kingship. The stimulus’s claim that the image was a record of identity is therefore disputed. The safest reading is that the titles and images were a form of royal communication, shaped by the needs of the court.\n\nIn conclusion, the changes to Hatshepsut’s titles and royal image were best understood as a program to legitimise her rule, carried out through a clear shift from female to male forms and through full royal titles. The stimulus is right about purpose, but too confident about timing and motive. The evidence supports a combination of deliberate presentation and adjustment, which means the program was real but not a single fixed plan.",
+                        "feedback": "Evaluates the stimulus on purpose, timing and motive, using the titles, the reliefs and the later defacement. The qualified conclusion is reasoned from that evidence, which meets the top band.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13c-n2-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "answer": "The stimulus is partly right. The changes to Hatshepsut’s titles and royal image do suggest a program to legitimise her rule, since she adopted the full royal titulary and was shown in male regalia. Her titles, including the throne name Maatkare, gave her kingship a fuller claim, and the images made it visible to officials and the gods. However, the stimulus is too confident about timing. Some depictions show female forms, and historians debate whether the shift was gradual or adjusted over time. The Deir el-Bahari reliefs, which show her divine conception and birth, support the view that the court managed her image. Yet the surviving record is uneven, and not every monument follows the same pattern. Later defacement of many images, which historians often link to Thutmose III, suggests that the legitimacy she built was fragile. Some historians argue that the damage reflects later political motives rather than a personal rejection of a female king. Modern interpretations also differ. Some read the male image as a strategic response, while others warn against projecting modern ideas about gender onto ancient kingship. In conclusion, the stimulus is right about purpose, but its claim about timing and motive needs qualification.",
+                        "feedback": "Evaluates the purpose of the changes against the evidence on timing and the later defacement, and identifies the modern debate. The judgement is sound, though the argument for a deliberate plan could be sharpened.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13c-n2-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Hatshepsut’s titles and royal image changed as she claimed kingship, moving from female forms to male regalia. The full royal titles, including Maatkare, gave her rule a fuller claim. The stimulus is right that the changes had a purpose, because they made her kingship visible. However, the stimulus is less convincing on timing, since historians debate whether the changes were gradual or planned from the start. The later defacement of her images suggests the legitimacy was contested.",
+                        "feedback": "Describes the changes and makes a qualified judgement about the stimulus on purpose and timing. The evaluation is brief and the evidence is only partly weighed, so this is the 5-mark band.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2025-13c-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The titles and images changed as Hatshepsut claimed kingship. Some of her images show male regalia.",
+                        "feedback": "Describes the change with basic detail and does not evaluate the stimulus. This is the 2-mark band.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -42307,13 +43037,254 @@
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2026-13a-n1",
+                    "question": "Explain how Hatshepsut’s ties to the Amun priesthood strengthened her claim to rule.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains accurately how Hatshepsut’s ties to the Amun priesthood, such as the Divine Birth reliefs or her title God’s Wife of Amun, strengthened her claim to rule\n3 marks: Explains how the Amun priesthood supported Hatshepsut’s claim, with a sound example\n2 marks: Describes a link between Hatshepsut and Amun, with limited explanation of its effect on her rule\n1 mark: Makes a general statement about Hatshepsut and the god Amun",
+                    "keywords": [
+                      "Amun priesthood",
+                      "Hatshepsut",
+                      "Amun",
+                      "legitimacy",
+                      "God’s Wife of Amun",
+                      "Divine Birth reliefs"
+                    ],
+                    "markerNotes": [
+                      "The top answer ties a specific link to the priesthood, such as the Divine Birth reliefs at Deir el-Bahari or the title God’s Wife of Amun, to the legitimacy it gave Hatshepsut.",
+                      "It explains why religious support mattered for a woman ruling as king, rather than only naming the god or the title."
+                    ],
+                    "commonStudentErrors": [
+                      "Naming Amun as Hatshepsut’s god without saying what the priesthood did for her claim.",
+                      "Describing Hatshepsut’s building at Karnak without linking it to the support of the priests."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-04"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2026-13a-n1-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "feedback": "Each point is tied to the question: the divine birth claim, the title and the building all show how the priesthood strengthened her claim to rule.",
+                        "answer": "Hatshepsut tied her rule to Amun, whose priesthood served the temple at Karnak. In the Divine Birth reliefs at Deir el-Bahari, Amun takes the form of Thutmose I and visits Queen Ahmose, presenting Hatshepsut as the god’s child and so as a rightful king. Her title God’s Wife of Amun, held by royal women before her, gave her a recognised religious role. Her building work at Karnak, including the red quartzite chapel, showed the priests that she honoured the god. This support gave her religious legitimacy, which mattered because she ruled as a woman. Her ties to the Amun priesthood gave the claim religious legitimacy.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2026-13a-n1-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Names the divine father claim and the title, but does not explain how the priesthood’s support strengthened her claim to rule.",
+                        "answer": "Hatshepsut claimed that Amun was her divine father and held the title God’s Wife of Amun. This gave her some support from the priests at Karnak.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2026-13a-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "feedback": "A general statement with no example or explanation of the priesthood.",
+                        "answer": "Hatshepsut was connected to the god Amun.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2026-13a-n2",
+                    "question": "Assess the extent to which Hatshepsut’s relationships with the Amun priesthood, nobles and officials, including Senenmut, strengthened her rule. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "ASSESS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: 'Hatshepsut governed less through the priests of Amun than through men she placed around her. Senenmut oversaw building work and tutored her daughter Neferure, and officials such as the High Priest of Amun were tied to her household. Her claim still rested on Amun, whose Great Temple at Karnak she added to. Reliefs present her as the god’s child and a legitimate ruler, so priests, nobles and officials were partners in one religious project rather than rival centres of power.'\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Evaluates the stimulus and other sources with a sustained, well-supported judgement on how far the relationships strengthened Hatshepsut’s rule, weighing the evidence for partnership against self-presentation\n10-12 marks: Assesses the stimulus and other sources with detailed reasoning on the religious and court relationships, with an informed judgement on the degree of partnership\n7-9 marks: Explains the relationships with the Amun priesthood, nobles and officials, with some judgement and reference to the stimulus and other sources\n4-6 marks: Describes relevant relationships with the Amun priesthood or officials, with limited reference to the stimulus\n1-3 marks: Makes a general statement about Hatshepsut or the priesthood, with minimal reference to the sources",
+                    "keywords": [
+                      "Amun priesthood",
+                      "nobles and officials",
+                      "Senenmut",
+                      "Hatshepsut",
+                      "Amun",
+                      "Karnak",
+                      "legitimacy"
+                    ],
+                    "markerNotes": [
+                      "The top band weighs the stimulus’s picture of partnership against the self-presentation in Senenmut’s tomb and the priests’ own record, and reaches a qualified judgement.",
+                      "Strong answers separate religious legitimacy, which the Divine Birth reliefs and Karnak building clearly support, from the harder question of how much real influence officials and priests had."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing Senenmut’s roles without saying what they meant for Hatshepsut’s rule or legitimacy.",
+                      "Treating Senenmut’s tomb or statues as a neutral record of his power rather than self-presentation by an official.",
+                      "Accepting the stimulus’s claim of one partnership without testing it against the evidence."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-04",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2026-13a-n2-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "feedback": "Weighs the stimulus against the self-presentation in the sources and reaches a qualified judgement on how far the partnership was real.",
+                        "answer": "Hatshepsut’s relationships with the Amun priesthood, nobles and officials were central to her rule, but the stimulus overstates how far they formed one partnership. The strongest case for the interpretation lies in the religious claim. In the Divine Birth reliefs at Deir el-Bahari, Amun takes the form of Thutmose I to visit Queen Ahmose, and the god’s role in her birth made the priesthood a natural ally. Her title God’s Wife of Amun gave her a religious role in the cult, and her building at Karnak, including the red quartzite chapel for the god’s barque, showed the priests that she honoured the god to whom their temples were dedicated. The divine birth scenes were meant to give her legitimacy, which mattered for a woman ruling as king.\n\nThe stimulus is right that Hatshepsut relied on men she had placed in her service. Senenmut, who is often linked with the building works and with the tutoring of her daughter Neferure, is the clearest example. His tomb presents him as a figure of great trust, and his titles link him to the royal household and to the works that expressed her ideology. The stimulus describes this as a partnership, but the evidence for his influence is largely self-presentation by Senenmut himself. An official’s tomb shows what he wanted the king and the afterlife to see, not an independent record of how power was shared.\n\nThe claim that officials and priests formed one religious project needs qualification. The High Priest of Amun is an important figure in her reign, and her Karnak building honoured the god he served. Yet the surviving record does not show that the priesthood had an independent voice that could limit the king. Earlier scholars held that she could only have seized, not inherited, power, which makes the priests’ role in her accession harder to judge. Had the priests been rivals, the record would probably show more of it, and the absence of clear opposition is itself a reason for caution about the rivalry that the stimulus rejects.\n\nOther evidence qualifies the picture. The temple reliefs place the king at the centre of the Birth and Punt scenes, which points to a relationship in which nobles served the crown rather than shared it. The later erasure of her images under Thutmose III, although its motive and date are debated, suggests that some circles were not united behind her after her death. Historians cannot be sure how far her support in her own lifetime reflected loyalty, patronage or simple necessity.\n\nOverall, the relationships with the Amun priesthood, nobles and officials strengthened Hatshepsut’s rule, most clearly in religious legitimacy and in the building programme that gave her ideology material form. The stimulus is persuasive about the cooperative character of her court, and it is right to reject a simple picture of a king opposed by her priests. But it underplays the limits of the evidence. Senenmut’s prominence rests largely on monuments he commissioned for himself, and the priesthood’s attitude can be reconstructed only in part. On balance the relationships were a strong source of support, though the degree of partnership cannot be measured with confidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2026-13a-n2-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "feedback": "Explains the religious and court relationships with a clear judgement, though the testing of the stimulus is less developed than in the top answer.",
+                        "answer": "Hatshepsut’s ties to the Amun priesthood gave her rule religious legitimacy. In the Divine Birth reliefs at Deir el-Bahari, Amun is shown as her divine father, and her title God’s Wife of Amun gave her a role in the god’s cult. Her building at Karnak honoured Amun, which helped secure the support of the priests and mattered for a woman ruling as king. Those links are the strongest part of the stimulus’s case, and the building programme is the clearest material evidence of them.\n\nHer relationships with nobles and officials were also important. Senenmut is often linked with the building works and with the tutoring of Neferure, which shows that she relied on trusted men. His tomb, however, was self-presentation by an official, so they show how he wished to be seen rather than the balance of power at court. The evidence for a real partnership between the king and her officials is thinner than the stimulus suggests, and the sources were produced under her authority, which limits what they can tell us about independent influence.\n\nThe stimulus argues that priests, nobles and officials formed one religious project. That is persuasive on the surface, since the king stood at the centre of every ritual and the court appears cooperative. Earlier scholars held that she could only have seized, not inherited, power, so the priesthood’s backing is hard to judge from the record alone. The erasure of her images after her death suggests that not all circles stayed loyal, which qualifies the picture of unity.\n\nOn balance, the relationships strengthened Hatshepsut’s rule, most clearly in religious legitimacy and in the building programme. The stimulus is right about the cooperative character of her court, but it understates the limits of the evidence and the chance that the alliance was less secure than it looks.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2026-13a-n2-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "feedback": "Describes the relationships with some explanation and a brief link to the stimulus, but does not weigh the evidence in depth.",
+                        "answer": "Hatshepsut’s links with the Amun priesthood helped her rule. In the Divine Birth reliefs at Deir el-Bahari, Amun presents her as his child, and her title God’s Wife of Amun connected her to the god’s cult. Senenmut was an important official who worked on her building programme, and her nobles and officials supported her. The stimulus describes these relationships as a partnership, which is plausible. However, the sources were produced by the court, so it is hard to judge how equal the partnership really was. The evidence shows what the relationships gave Hatshepsut, but it says little about what the priests or officials wanted in return, and this limits how far the stimulus can be supported by the surviving evidence alone.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2026-13a-n2-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Names the groups and gives a general claim, but does not explain how or why the relationships mattered, so it sits in the 1-3 band.",
+                        "answer": "Hatshepsut had good relations with the priests of Amun and with officials such as Senenmut. These relationships helped her to rule Egypt, and the stimulus describes them as a partnership, but the answer does not test that claim.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
                   }
                 ]
               },
               {
                 "id": "dp-ah-12-historical-personalities-egypt-hatshepsut-3-6",
                 "description": "Relationship with Thutmose III, co-regency and later defacement of Hatshepsut’s monuments",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0",
+                    "question": "Clarify the relationship between Hatshepsut and Thutmose III during the co-regency.",
+                    "verb": "CLARIFY",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Clarifies accurately that Thutmose III was Hatshepsut’s stepson, that she governed as regent while he was a child, and that the two later shared kingship as co-rulers\n3 marks: Clarifies the co-regency with a sound link between Hatshepsut and Thutmose III\n2 marks: Identifies Thutmose III and Hatshepsut as linked by family or rule, with limited explanation of the co-regency\n1 mark: Makes a general statement about Thutmose III or Hatshepsut’s rule",
+                    "keywords": [
+                      "Thutmose III",
+                      "co-regency",
+                      "Hatshepsut",
+                      "stepson",
+                      "regent",
+                      "Thutmose II"
+                    ],
+                    "markerNotes": [
+                      "The top answer states the family link, the regency after Thutmose II’s death and the later shared kingship, and it puts them in order.",
+                      "A row 2 answer names the two rulers but does not explain how the co-regency changed their relationship."
+                    ],
+                    "commonStudentErrors": [
+                      "Calling Thutmose III Hatshepsut’s son, rather than the son of Thutmose II by a secondary wife.",
+                      "Describing Hatshepsut’s reign as a single period, without separating her regency from her later rule as king."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "feedback": "Accurate and ordered: the family link, the regency and the shared kingship are each stated, and the answer stays on the relationship.",
+                        "answer": "Thutmose III was the son of Thutmose II by a secondary wife, which made him Hatshepsut’s stepson. When Thutmose II died, the heir was a child, so Hatshepsut acted as regent and governed in his name. Around 1473 BCE she took full kingly titles and was shown as co-ruler, so the two shared the kingship. Thutmose III is often depicted in a junior position beside her during the co-regency, and the Met calls him her junior partner for the first part of his reign, which the artwork makes visible.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Names the family link and the regency, but gives no sense of how the co-regency changed the relationship.",
+                        "answer": "Thutmose III was Hatshepsut’s stepson. She ruled as regent for him while he was young. She later shared the kingship with him as co-ruler, from around 1473 BCE.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "feedback": "A general statement with no dates, roles or relationship detail.",
+                        "answer": "They were family and both ruled Egypt.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-n1",
+                    "question": "Discuss how far the later defacement of Hatshepsut’s monuments reveals the nature of her co-regency with Thutmose III. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: 'Thutmose III’s treatment of Hatshepsut’s monuments is often read as one act of revenge. The evidence is less tidy. Her names were cut out of some monuments, but many of her statues survived, and the erasure was uneven across sites. Chiselling is hard to date precisely, and some damage may come long after her death. The erasure shows that her memory was contested, but it cannot by itself prove a plan by Thutmose III to destroy her.'\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Evaluates the stimulus and other sources with a sustained judgement on how far the defacement reveals the co-regency and the relationship with Thutmose III, weighing the debates about motive and date\n10-12 marks: Assesses the stimulus and other sources with detailed reasoning on the co-regency and the selective erasure, with an informed judgement on motive\n7-9 marks: Explains the co-regency and the defacement of monuments, with some judgement and reference to the stimulus and other sources\n4-6 marks: Describes the co-regency or instances of defacement, with limited link to the relationship\n1-3 marks: Makes a general statement about Thutmose III or the monuments, with minimal reference to sources",
+                    "keywords": [
+                      "defacement",
+                      "monuments",
+                      "Hatshepsut",
+                      "Thutmose III",
+                      "co-regency",
+                      "erasure",
+                      "Deir el-Bahari"
+                    ],
+                    "markerNotes": [
+                      "The top band treats the erasure as evidence of contested memory and tests the stimulus’s caution about dating against the uneven survival of statues and the Met’s account of the destruction.",
+                      "Strong answers separate the evidence for the co-regency from the debated motive, and they do not present the date or the purpose of the damage as settled."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating that Thutmose III destroyed all of Hatshepsut’s monuments, when the damage was uneven and many statues survived.",
+                      "Treating the erasure as the only evidence of the relationship, and ignoring the co-regency that preceded it.",
+                      "Presenting the motive for the defacement as a proven fact rather than a debated interpretation."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-03",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-n1-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "feedback": "Tests the stimulus’s caution against the evidence for the co-regency and the uneven erasure, and reaches a qualified view on the motive.",
+                        "answer": "The defacement of Hatshepsut’s monuments reveals something about her relationship with Thutmose III, but the stimulus is right that a single act of revenge is too tidy a reading. The co-regency had a clear shape. Thutmose III was the son of Thutmose II by a secondary wife, so he was Hatshepsut’s stepson. When Thutmose II died, the heir was a child, and Hatshepsut governed as regent in his name. Around 1473 BCE she took full kingly titles and the two shared the kingship as co-rulers. The Met calls Thutmose III her junior partner for the first part of his reign, which suggests that she kept precedence during the co-regency, although the convention may exaggerate the gap in real power.\n\nThe defacement is evidence of contested memory. Her names were cut out of some monuments, and her images were damaged in places, including at Deir el-Bahari. Yet the damage was uneven, and many of her statues were left in place. This pattern argues against a single campaign that removed her from the record. The surviving evidence points to selective erasure, which could reflect a wish to restore a sole kingship for Thutmose III, a judgement about the legitimacy of her claim, or local responses after her death. Each explanation fits part of the evidence, which is why the motive remains open.\n\nThe stimulus says that the chiselling cannot be dated precisely. That is a fair point. The dating of individual cuts remains uncertain, and some damage may come long after the reign. This matters because a campaign immediately after her death would suggest a rival who wanted her memory erased, while later damage might reflect changing ideas about kingship or simple neglect. The record cannot settle which explanation is correct, so the stimulus is right to warn against a simple story. Its own conclusion, that the erasure cannot by itself prove a plan, is stronger than the evidence needs, because the uneven pattern does point towards deliberate choices.\n\nOther sources add to this picture. The Met records that Thutmose III ordered the destruction of her statuary and depictions for unknown reasons, which suggests that her place in the official record was contested in the years after her reign. The contrast between erased names and surviving statues points to a choice about the public image of kingship rather than a total destruction of her reign. Her own monuments also show the king placed beside her in her programme, so the record of the co-regency was shaped by her as well as by her successor.\n\nOverall, the defacement reveals a relationship whose memory was contested, but not a single hostile act. The stimulus is persuasive that the erasure was selective, and it is right to question the claim that Thutmose III planned to destroy her. Its weakness is that it understates the political meaning of the damage: even if the timing is uncertain, the removal of her names shows that her claim to rule was not accepted by everyone who inherited her monuments. On balance, the monuments show a contested co-regency, though the motive and date remain uncertain.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-n1-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "feedback": "Uses the co-regency and the erasure to reach a judgement, with a clear test of the stimulus, though the other sources are used less fully than in the top answer.",
+                        "answer": "Thutmose III was Hatshepsut’s stepson, and the co-regency shaped their relationship. When Thutmose II died, the heir was a child, so Hatshepsut governed as regent. Around 1473 BCE she took full kingly titles and was shown as co-ruler with him. The Met calls him her junior partner for the first part of his reign, which suggests that she kept precedence during the co-regency, although the convention may exaggerate the real gap in power.\n\nThe defacement of her monuments reveals contested memory. Her names were cut out of some monuments, and some images at Deir el-Bahari were damaged, including her figure and its inscription. Yet many of her statues survived in relatively good condition, with their faces virtually intact, and the damage was uneven. This pattern argues against a single campaign that erased her from the record. It is more consistent with selective erasure, which could reflect a wish to restore a sole kingship, a judgement about the legitimacy of her claim, or local decisions after her death. Each explanation fits part of the evidence.\n\nThe stimulus is right that the dating of the chiselling is uncertain. Some damage may come long after the reign, and a campaign right after her death would point to a different relationship from later damage. The record cannot settle which explanation is correct, and the motive is debated among those who study the period.\n\nThe Met notes that older accounts saw Thutmose III as correcting the record, and that recent scholarship has revised that story. On balance, the defacement reveals a contested co-regency, but not a single hostile act. The stimulus is persuasive that the erasure was selective, though it underplays the political meaning of the names that were removed and the fact that her claim to rule was not accepted by everyone who inherited her monuments.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "feedback": "Describes the co-regency and the erasure with some comment on the stimulus, but the judgement on motive is brief.",
+                        "answer": "Thutmose III was Hatshepsut’s stepson, and she was regent while he was young. Around 1473 BCE she became co-ruler with him. Her monuments were damaged after her death, and some of her names were cut out. At Deir el-Bahari her figure and its inscription were hacked out, according to the temple’s own documentation. The stimulus says this was a single act of revenge, but the damage is uneven and hard to date, and many of her statues survived in relatively good condition, with their faces virtually intact. The stimulus is right to warn against a simple reading of the evidence. So the defacement shows a contested memory of the co-regency, though the motive is unclear and the evidence cannot decide between revenge, questions of legitimacy and later neglect.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-personalities-egypt-hatshepsut-3-6-n0-n1-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "States a relationship and one instance of defacement without explaining what the erasure shows about the co-regency.",
+                        "answer": "Thutmose III was Hatshepsut’s stepson, and she ruled for him as regent. Some of her names were later cut out of monuments, which shows that her memory was disputed after her death.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               }
             ]
           },
@@ -42518,6 +43489,122 @@
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2021-13b-n3",
+                    "question": "Outline the impact of Hatshepsut’s building programme on Egyptian temples.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Outlines accurately the main building projects of Hatshepsut and their impact on temples, with a specific example such as Deir el-Bahari or Karnak\n3 marks: Outlines two building projects with a sound link to their impact on temples\n2 marks: Identifies a building project of Hatshepsut, with limited explanation of its impact\n1 mark: Makes a general statement about Hatshepsut’s buildings",
+                    "keywords": [
+                      "building programme",
+                      "Hatshepsut",
+                      "temples",
+                      "Deir el-Bahari",
+                      "Karnak"
+                    ],
+                    "markerNotes": [
+                      "The top answer names specific projects, such as the terraced temple at Deir el-Bahari and the Karnak chapels, and says what each did for temple design.",
+                      "Impact is the consequence for temples, so an answer that only lists buildings stays in the lower rows."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing buildings without saying what they changed in Egyptian temples.",
+                      "Claiming that Hatshepsut’s temples were copied by every later king, which the evidence does not show."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2021-13b-n3-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "feedback": "Names specific projects and states the impact on temple design, with a hedged note on how far later kings followed her.",
+                        "answer": "Hatshepsut’s building programme left a lasting mark on Egyptian temples. At Deir el-Bahari she built a terraced mortuary temple with colonnades, which some historians see as a model for later royal temples in the Theban area. At Karnak she commissioned new chapels and obelisks in honour of Amun, including the red quartzite chapel. Her programme also reached smaller sanctuaries, including the rock-cut shrine at Speos Artemidos. Historians debate how much these works shaped later kings, but they show her commitment to temple building across the Theban region and beyond. The impact of this programme is visible in the temples she commissioned.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13b-n3-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Names one project and gives a general effect, but does not explain the impact on temples.",
+                        "answer": "Hatshepsut built a temple at Deir el-Bahari and some work at Karnak, including chapels and obelisks for Amun. These changed how temples looked in the Theban area.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13b-n3-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "feedback": "A general statement about her buildings, with no example and no impact.",
+                        "answer": "Hatshepsut built many buildings in Egypt.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2021-13b-n4",
+                    "question": "Evaluate the influence of Hatshepsut’s building programme and the Punt expedition on Egypt after her reign. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: 'Hatshepsut’s influence is usually measured by her monuments, yet its reach was narrower than they suggest. Her building at Deir el-Bahari and her work at Karnak gave later kings models to follow, and Thutmose III also built at Karnak. The expedition to Punt brought myrrh and other luxury goods to the court, but it did not establish a lasting trade network. The lasting legacy lies in royal architecture rather than in Egypt’s wider economy.'\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Evaluates the stimulus and other sources with a sustained, well-supported judgement on the influence of the building programme and the Punt expedition, separating lasting architectural models from trade effects\n10-12 marks: Assesses the stimulus and other sources with detailed reasoning on the building programme and the Punt expedition, with an informed judgement on their reach\n7-9 marks: Explains the influence of the building programme or the Punt expedition, with some judgement and reference to the stimulus\n4-6 marks: Describes features of the building programme or the Punt expedition, with limited link to influence\n1-3 marks: Makes a general statement about Hatshepsut’s influence, with minimal reference to sources",
+                    "keywords": [
+                      "building programme",
+                      "Punt expedition",
+                      "Hatshepsut",
+                      "Karnak",
+                      "Thutmose III"
+                    ],
+                    "markerNotes": [
+                      "The top band separates the lasting architectural legacy, which the sources support well, from the trade effects of the Punt voyage, which are harder to show.",
+                      "Strong answers test the stimulus’s claim about narrow reach against the continued building at Karnak and against the limits of the Punt evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the Punt expedition as evidence of a large trade network, rather than one recorded voyage for luxury goods.",
+                      "Measuring influence only by how many buildings she commissioned, without judging what they changed.",
+                      "Stating that the location of Punt is known, when it is debated."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-03",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2021-13b-n4-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "feedback": "Separates the architectural legacy from the trade claim, and weighs the stimulus against the continued building at Karnak with a qualified judgement.",
+                        "answer": "The stimulus argues that Hatshepsut’s influence was narrower than her monuments suggest, and that claim is partly persuasive. Her building programme left a lasting imprint on the architecture of royal temples. Deir el-Bahari, with its terraces and colonnades, was a striking design, and her work at Karnak, including the red quartzite chapel and obelisks, gave the precincts of Amun a new form. Thutmose III also built at Karnak, which shows that the temple landscape she helped shape was not abandoned. On architecture, the historian’s point about the reach of her influence is too cautious, because later kings worked within the same temple precincts she had developed.\n\nThe impact of the Punt expedition is harder to judge. The reliefs at Deir el-Bahari record the voyage, including myrrh trees and the figure of Ati, wife of Parehu, and they show that luxury trade was part of her image of prosperity. Yet a single recorded expedition is a thin basis for a lasting trade network. The stimulus is right to doubt that the voyage changed Egypt’s wider economy. The location of Punt is itself debated, which limits what can be said about the route, the partners and the scale of the exchange. Even so, the reliefs show that goods from Punt were valued at court, and that was part of the image she wanted to project.\n\nOther sources complicate the picture. The reliefs present Hatshepsut as the king who secured divine favour, and the later royal temple tradition drew on the same kind of religious claims, so her influence on the ideology of kingship was real. At the same time, the damage to her images after her death suggests that her influence was contested. Influence measured in buildings is easier to trace than influence measured in attitudes, and the evidence for the second is limited, so a historian has to be careful about claims of lasting change in how kingship was understood.\n\nThe evaluation depends on what counts as influence. If it means the models she left for later royal architecture, her building programme had a clear effect, and the historian is too cautious. If it means changes to Egypt’s economy or foreign relations, the case is weaker, because the surviving record shows prestige goods rather than sustained exchange. Her reign also left a second, more ambiguous legacy in the erasure of her images, which shows that her influence was not simply accepted by those who followed her.\n\nOverall, the influence of Hatshepsut’s building programme was real and lasting in royal temple design, but the Punt expedition had a narrower impact. The stimulus is persuasive about the limits of the trade evidence. It is weaker in underplaying how her building helped define the settings of later royal temples. On balance, her influence was strongest in building and religious ideology, and it was contested after her death, so the legacy is real but uneven.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13b-n4-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "feedback": "Assesses the architectural and trade claims with a clear judgement, though the other sources are used less fully than in the top answer.",
+                        "answer": "Hatshepsut’s building programme had a lasting influence on royal temples. Deir el-Bahari, with its terraces and colonnades, and her work at Karnak gave later kings forms and settings to follow in the Theban area. The Met notes that her temple inspired the design of two related buildings, and its influence culminated in the Ramesseum and Medinet Habu. Thutmose III also built at Karnak, which suggests that the temple landscape she shaped stayed in use, so the stimulus is right that her monuments shaped the royal temple landscape. Her impact on architecture is the strongest part of her legacy, and it is the part the stimulus underrates.\n\nThe Punt expedition is less clear. The reliefs record the voyage, including myrrh trees and the figure of Ati, wife of Parehu, but a single expedition shown in a temple is a thin basis for a lasting trade network. The stimulus is persuasive that the voyage did not change Egypt’s economy, and the surviving record shows prestige goods rather than sustained exchange. The location of Punt is debated, which makes the scale and partners of the exchange hard to judge.\n\nThe historian’s claim that her influence was narrow depends on what influence means. If it means models for later architecture, the case for her influence is strong. If it means trade or foreign relations, the evidence is weaker. Her images were also damaged after her death, which shows that her legacy was contested as well as lasting, and that later rulers did not simply accept her reign as a model.\n\nOverall, her building programme had a real and lasting influence on royal temples, while the Punt expedition had a narrower effect. The stimulus is right about the trade evidence but underplays the architectural legacy, so the impact was uneven and depends on the kind of influence being measured.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13b-n4-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "feedback": "Describes the building programme and the Punt expedition with some comment on influence, but the evaluation is brief.",
+                        "answer": "Hatshepsut built a major temple at Deir el-Bahari and worked at Karnak, and Thutmose III also built at Karnak. The Punt expedition brought myrrh to the court and is shown in the reliefs, so it was a visible part of her image of prosperity, as the reliefs at Deir el-Bahari show. The stimulus says her influence was narrow. That is partly right, because one expedition did not create a lasting trade network, and her influence on the wider economy is harder to show from the evidence available. However, her temples appear to have shaped royal architecture, which is a form of influence the stimulus underplays. A careful answer would weigh each claim separately rather than accept or reject the stimulus as a whole.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13b-n4-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Names two features of her reign without explaining how they influenced Egypt after her death.",
+                        "answer": "Hatshepsut built at Deir el-Bahari and sent an expedition to Punt. The expedition is shown in the reliefs there, and both are linked to her influence.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               },
@@ -42710,6 +43797,125 @@
                     "hscQuestionNumber": "13(b)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut",
+                    "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2020-13c-n3",
+                    "question": "Describe how Hatshepsut was portrayed in ancient royal images.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes accurately the features of Hatshepsut’s royal images, such as male regalia and the false beard, and what each suggests about kingship\n3 marks: Describes the features of ancient images of Hatshepsut with a sound link to kingship\n2 marks: Identifies an image of Hatshepsut, with limited description of its features\n1 mark: Makes a general statement about how Hatshepsut was shown",
+                    "keywords": [
+                      "royal images",
+                      "Hatshepsut",
+                      "false beard",
+                      "royal regalia",
+                      "statues",
+                      "Deir el-Bahari"
+                    ],
+                    "markerNotes": [
+                      "The top answer describes visible features, such as the false beard, the nemes headcloth and the kilt, and says what each signals about kingship.",
+                      "A describe answer needs features rather than a general claim that Hatshepsut was shown as a king."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying that Hatshepsut dressed as a man, without describing the regalia or what it signalled.",
+                      "Naming a statue without describing any feature of it."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2020-13c-n3-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "feedback": "Describes several named features and links each to kingship, which meets the top row.",
+                        "answer": "Hatshepsut’s royal images often follow the conventions of kingship. Many of her statues show her wearing the nemes headcloth and the false beard that marked a king, while some keep feminine features, which suggests that the image expressed kingship rather than a portrait. On devotional statues she wears the king’s kilt, and some reliefs were re-carved to look more like a man. Because the images vary, historians have read them as a deliberate balance between royal convention and her identity. These images were designed to present her as a legitimate king, so the regalia matters more than any single detail of her face.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13c-n3-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Names one feature of an image and gives a brief meaning, with no further description.",
+                        "answer": "Hatshepsut is shown with a false beard in statues. This was a sign of kingship. The beard was the traditional one worn by a male pharaoh.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13c-n3-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "feedback": "A general statement with no image or feature named.",
+                        "answer": "Hatshepsut was portrayed in royal art.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2020-13c-n4",
+                    "question": "Justify the view that modern images of Hatshepsut reflect modern concerns more than the ancient evidence. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "JUSTIFY",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: 'Modern accounts of Hatshepsut have often presented her as a usurper who seized power, and her false beard is read through that lens. Such readings say more about the writer than about the ancient court. Egyptian royal art treated the king as an office rather than a person, and Hatshepsut’s statues and reliefs follow that convention. The modern label “female pharaoh” borrows a category that sits awkwardly with the ancient sources, and it hides how far her images repeat older royal forms.'\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Justifies a sustained, reasoned position on the view that modern images reflect modern concerns, weighing the stimulus against ancient images and other sources\n10-12 marks: Justifies an informed position with detailed use of the stimulus and ancient images, showing where the evidence supports or qualifies the view\n7-9 marks: Explains the modern images and the ancient evidence, with some justification and reference to the stimulus\n4-6 marks: Describes ancient images or modern interpretations, with limited link to the view\n1-3 marks: Makes a general statement about Hatshepsut’s images, with minimal reference to sources",
+                    "keywords": [
+                      "modern images",
+                      "interpretations",
+                      "ancient images",
+                      "royal regalia",
+                      "Hatshepsut",
+                      "false beard",
+                      "female pharaoh"
+                    ],
+                    "markerNotes": [
+                      "The top band separates the modern labels that the ancient evidence does not support from those that draw on the regalia and building record.",
+                      "Strong answers recognise that the ancient images were not neutral either, since the erasure after death was itself an ancient reinterpretation."
+                    ],
+                    "commonStudentErrors": [
+                      "Arguing that the ancient images are unrelated to modern interpretations, without testing the stimulus’s claim.",
+                      "Presenting the “female pharaoh” label as an ancient term.",
+                      "Describing the regalia without deciding whether it supports or undermines the modern view."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-04",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2020-13c-n4-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "feedback": "Justifies a qualified view by separating the modern labels from the ancient regalia, and notes that the ancient images were not neutral either.",
+                        "answer": "The stimulus makes a strong case that modern images and interpretations of Hatshepsut owe a great deal to modern concerns. The “female pharaoh” label, and the usurper image, show how modern readers have projected their own debates about gender and power onto her. Earlier scholars held that she could only have seized power, and the ancient evidence presents kingship as an office rather than a personal identity. In that sense, the historian’s claim that modern images say more about the writer than about the ancient court is well supported, and it is a sound starting point for judging the question.\n\nThe ancient evidence supports that claim in part. Her statues and reliefs use the conventions of the king: the nemes headcloth, the false beard and the kilt. Many depictions combine royal regalia with features that identify a woman, so the images did not simply hide her sex. At Deir el-Bahari they also present her as the god’s child, in forms that the male language of kingship required. The Divine Birth scenes were meant to confirm her as a divine and therefore legitimate ruler (Met), so the regalia and the birth story worked together. The historian is right that the regalia belong to kingship, and that her titles were written in the feminine form, such as Daughter of Re. Her name, which the Met translates as ‘foremost among noblewomen’, points the same way, and one of her statues has a distinctly feminine air.\n\nThe stimulus, however, underplays the ancient side of the story. The erasure of her names and images after her death was itself an ancient reinterpretation of her reign, and it shows that her image was contested in antiquity. Ancient images were therefore not neutral. Modern historians who read the damage as revenge are also reading ancient evidence through modern ideas about rivalry and inheritance. The gap between ancient and modern readings is real, but it is not the same as a gap between ancient evidence and modern invention, because some modern readings follow ancient disputes.\n\nThe justification also depends on which modern images are in view. Some readings draw on the regalia and the building record, and the evidence can support them. The usurper reading depends more heavily on later assumptions about legitimacy. The evidence supports the regalia-based readings more readily than the usurper reading, so the historian’s claim needs qualification rather than full acceptance.\n\nOverall, the view is justified for the modern label and for the usurper image, which owe much to later assumptions. It is less secure for the claim that the ancient sources are unrelated to modern images. The stimulus is persuasive about the gap between ancient royal conventions and modern categories, but it underplays the ancient contest over her memory. On balance, modern images reflect modern concerns more than the ancient evidence alone, though the ancient evidence is not neutral and helps explain the debate.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13c-n4-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "feedback": "Justifies a position on the modern labels with clear use of the stimulus and the regalia, though the ancient contest over her memory is not developed.",
+                        "answer": "The stimulus makes a strong case that modern images and interpretations of Hatshepsut reflect modern concerns. The “female pharaoh” label and the usurper image show how modern readers have projected debates about gender and power onto her. The historian is right that these labels say more about the writer than about the court, and her ancient titles were written in the feminine form.\n\nThe ancient evidence supports part of this view. Her statues and reliefs use the conventions of kingship, including the nemes headcloth, the false beard and the kilt. Many depictions combine royal regalia with features that identify a woman, so the images did not simply hide her sex. Her titles were written in the feminine form, and the regalia she wore was the regalia shared by kings. The modern emphasis on her sex therefore rests on assumptions the evidence does not require. Her name, meaning ‘foremost among noblewomen’, shows that her sex was part of how she was named.\n\nThe stimulus underplays the ancient side, however. The erasure of her images after her death was an ancient reinterpretation of her reign, so ancient images were not neutral. Modern readers who treat the damage as revenge are also relying on modern ideas about rivalry and inheritance, which the evidence does not settle. The ancient contest over her memory is therefore part of the story, and it is a reason to be careful about calling any image simply ancient or simply modern.\n\nOn balance, the modern labels owe much to modern concerns, especially the usurper image, which depends on later assumptions. The ancient evidence is not neutral, but it is not the source of these labels either. The view is justified in its strongest form for the “female pharaoh” label, and it needs qualification for the wider claim that ancient images tell us nothing about the reign.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13c-n4-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "feedback": "Describes the regalia and the modern labels with a brief link to the view, but does not justify the claim in depth.",
+                        "answer": "Hatshepsut’s statues wear the false beard and the nemes headcloth, which were signs of kingship. Modern accounts call her a female pharaoh or a usurper. The usurper reading held that she could only have seized power, rather than inheriting it. The stimulus argues that these labels say more about the writer than about the ancient court, and the regalia does support that view because it follows royal conventions. However, some ancient images also show features of a woman, so the evidence is more mixed than the stimulus suggests. Her titles were written in the feminine form, such as Daughter of Re. A careful answer therefore weighs the regalia, the feminine features and the modern labels separately before deciding how far the view is justified.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2020-13c-n4-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Names a feature of the images and a modern label, with no reasoning about the view.",
+                        "answer": "Hatshepsut is shown with a false beard in statues. Some modern writers call her a female pharaoh, while her titles were written in the feminine form.",
+                        "band": 2
+                      }
+                    ],
                     "bandCeiling": 6
                   }
                 ]
@@ -42907,6 +44113,124 @@
                     "hscQuestionNumber": "13(a)",
                     "hscSection": "Section III — Personalities in their Times",
                     "hscText": "Option A: Egypt – Hatshepsut"
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2021-13a-n3",
+                    "question": "Clarify the value and limitations of royal monumental inscriptions as evidence for Hatshepsut’s reign.",
+                    "verb": "CLARIFY",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Clarifies accurately the value of royal monumental inscriptions as evidence for Hatshepsut’s reign, and at least one limitation, with a specific example\n3 marks: Clarifies the value and one limitation of royal inscriptions, with a sound example\n2 marks: Identifies a feature of royal inscriptions, with limited comment on value or limitations\n1 mark: Makes a general statement about inscriptions as evidence",
+                    "keywords": [
+                      "royal monumental inscriptions",
+                      "value",
+                      "limitations",
+                      "Hatshepsut",
+                      "evidence",
+                      "reign"
+                    ],
+                    "markerNotes": [
+                      "The top answer states what the inscriptions reveal about royal ideology and gives one specific limit, such as their idealised character.",
+                      "The stronger answer names a source, such as the Deir el-Bahari texts, rather than discussing inscriptions in general."
+                    ],
+                    "commonStudentErrors": [
+                      "Stating that inscriptions are reliable because they were carved, without considering who commissioned them.",
+                      "Giving the value of the inscriptions without any limitation."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-07"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2021-13a-n3-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "feedback": "Names the value and the limitation with a specific example, which is the full-mark standard.",
+                        "answer": "Royal monumental inscriptions are valuable because they record what Hatshepsut wanted her reign to mean. The Deir el-Bahari texts and scenes, for example, describe her divine birth, which tells historians about royal ideology and the claims she made. They also give titles that help historians place her in the royal line. Their limitation is that they were composed to present an idealised king. They rarely record disputes, and later damage to them means that the surviving evidence of her reign is partial. The value of these inscriptions lies in their official voice, but their limits must be kept in mind.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13a-n3-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Identifies a feature of the inscriptions and a general use, with no limitation and little detail.",
+                        "answer": "Royal inscriptions name Hatshepsut as king, with her titles in the feminine form. They are useful for historians. Their value lies in the official voice they give.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13a-n3-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "feedback": "A general statement that does not address value or limitations.",
+                        "answer": "Inscriptions are a type of ancient source.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-ah-hsc-2021-13a-n4",
+                    "question": "Critically analyse the value and limitations of the Deir el-Bahari reliefs as evidence for Hatshepsut’s reign. Support your answer with reference to the following interpretation and other relevant sources.",
+                    "verb": "CRITICALLY ANALYSE",
+                    "totalMarks": 15,
+                    "scenario": "Hypothetical: A historian writes: 'The reliefs of Deir el-Bahari are the richest surviving record of Hatshepsut’s reign, showing her divine birth and the expedition to Punt in fine detail. Their value lies in what they show about how the court wanted her to be seen. They are not a neutral account of events. Scenes were designed to present a ruler whose claim rested on the gods, and they appear to omit the disputes that shaped her regency. A reader must therefore use them to study royal ideology rather than to reconstruct a sequence of events.'\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "13-15 marks: Analyses critically the value and limitations of the Deir el-Bahari reliefs, evaluating the stimulus and other sources to reach a sustained, well-supported conclusion\n10-12 marks: Analyses critically the reliefs with detailed reasoning on their value and limitations, with informed use of the stimulus and other sources\n7-9 marks: Analyses the value and limitations of the reliefs, with some judgement and reference to the stimulus\n4-6 marks: Describes the reliefs and their content, with limited comment on value or limitations\n1-3 marks: Makes a general statement about the reliefs, with minimal reference to sources",
+                    "keywords": [
+                      "Deir el-Bahari",
+                      "reliefs",
+                      "value",
+                      "limitations",
+                      "Hatshepsut",
+                      "royal ideology",
+                      "Punt"
+                    ],
+                    "markerNotes": [
+                      "The top band separates what the reliefs show about royal ideology from what they cannot show about events, motives or trade, and tests the stimulus against other sources.",
+                      "Strong answers use other sources, such as the building records and surviving statues, to check where the reliefs are partial."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the Punt scenes as a neutral record of trade, rather than a celebration of a voyage.",
+                      "Describing the Divine Birth scenes without noting that they are theological narrative rather than biography.",
+                      "Presenting the damage to the reliefs as proof of one motive, when its date and cause are debated."
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-05",
+                      "AH-12-06"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-hsc-2021-13a-n4-s1",
+                        "source": "AI",
+                        "mark": 15,
+                        "feedback": "Separates the ideological value of the reliefs from their limits on events and trade, and tests the stimulus against other evidence.",
+                        "answer": "The Deir el-Bahari reliefs are among the richest sources for Hatshepsut’s reign, and the stimulus is right that their value lies mainly in what they reveal about royal ideology. The reliefs record the expedition to Punt, with its myrrh trees and the figure of Ati, wife of Parehu, and they present her divine birth in detail. Those scenes are valuable for showing how the court wanted her to be seen, and they form a major surviving royal programme. Historians can use them to study the religious and public claims that supported her rule, and that is their most secure use.\n\nTheir limitations are equally clear. The reliefs were designed to present an idealised king whose claim rested on the gods, so they show a message rather than a neutral chronology. The Divine Birth scenes show Amun visiting Queen Ahmose and Khnum escorting the pregnant Ahmose, which is theological narrative rather than biography. The reliefs also appear to omit the disputes of her regency, and no private voice survives to correct them. A historian who reads the Punt scenes as a record of trade would overstate what they show, because they celebrate a voyage without measuring its economic effect.\n\nThe surviving reliefs are also partial. Damage to her images, including some erasure at Deir el-Bahari, means that the record now lacks parts of the programme, and it is not always clear what was lost. Scholars debate how far the damage reflects the reign of her successor, Thutmose III, or later hostility. A historian therefore needs to treat the reliefs as one part of the evidence, not as a complete account. The reliefs cannot tell us when or why the erasure happened, and they cannot confirm that the regency was calm, so claims about those matters must come from elsewhere.\n\nOther sources help to test the reliefs. Building records and inscriptions from Karnak show her public works, which can be checked against the temple scenes, although they too are royal and partial. The surviving statues and king lists add further perspective, but they come from the same official culture, so they cannot serve as an independent check on the message. The strongest use of the reliefs comes from comparing them with monuments produced for different purposes, such as building accounts, and noting where they disagree.\n\nOverall, the Deir el-Bahari reliefs are valuable for royal ideology and for the public image of Hatshepsut’s rule, but they are limited as a source for events, motives or trade. The stimulus is persuasive about their ideological character, and it is right to warn against treating them as neutral. Its weakness is that it underplays how much the damage matters, since the survival of the reliefs is itself the result of later choices. On balance, the reliefs are indispensable for studying Hatshepsut’s self-presentation, but they need to be read against other evidence and with caution about what they cannot show.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13a-n4-s2",
+                        "source": "AI",
+                        "mark": 10,
+                        "feedback": "Analyses the value and limits of the reliefs with informed use of the stimulus, though the other sources are used less fully than in the top answer.",
+                        "answer": "The Deir el-Bahari reliefs are valuable for understanding royal ideology. They record the expedition to Punt and show her divine birth, so they reveal how the court wanted her to be seen. The stimulus is right that they are a major surviving programme and that their meaning lies in the claims they make about her rule, which is a more secure use than reconstructing events.\n\nTheir limitations are clear. The scenes present an idealised king whose authority rested on the gods, so they show a message rather than a neutral chronology. The Divine Birth scenes are theological narrative rather than biography, and the Punt scenes celebrate a voyage without measuring its economic effect. The Birth Colonnade and the Punt Colonnade stood on either side of the ramp to the third level. The reliefs also appear to omit the disputes of her regency, and no private voice survives to correct them.\n\nThe reliefs are also partial. Damage to her images means that parts of the programme are lost, and it is debated whether the damage came from her successor or later hostility. The Met notes that Thutmose III ordered, for unknown reasons, the destruction of her statuary and depictions, so the motive itself is uncertain. Documentation from the temple project records that blocks from the Punt scenes were stolen, and some were never recovered. The reliefs cannot tell us when or why this happened, so they need to be read against other evidence, such as building records from Karnak, which are royal but serve a different purpose.\n\nOverall, the reliefs are valuable for royal ideology and limited as a source for events, motives or trade. The stimulus is persuasive about their ideological character, but it underplays how much the damage matters, because the survival of the reliefs is itself the result of later choices.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13a-n4-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "feedback": "Describes the reliefs and their content with some comment on value and a brief link to the stimulus, but limitations are only briefly addressed.",
+                        "answer": "The reliefs at Deir el-Bahari show the expedition to Punt and Hatshepsut’s divine birth. They are valuable because they show how her rule was presented, and the stimulus is right that they are not a neutral account of events, since the scenes present an idealised king. However, the reliefs are damaged in places, and the stimulus does not discuss how this affects what historians can learn from them. Other sources, such as building records and inscriptions from Karnak, help to test the scenes, although they too are royal. This means the value and the limitations need to be weighed together. Some blocks from the Punt scenes were stolen and never recovered, which further limits what survives. The Birth Colonnade and the Punt Colonnade stood on either side of the ramp.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-hsc-2021-13a-n4-s4",
+                        "source": "AI",
+                        "mark": 2,
+                        "feedback": "Describes a scene without commenting on value or limitations.",
+                        "answer": "The reliefs at Deir el-Bahari show the expedition to Punt and Hatshepsut’s divine birth. They are on the walls of a temple that she built, so they are a source for her reign.",
+                        "band": 2
+                      }
+                    ]
                   }
                 ]
               }

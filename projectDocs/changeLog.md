@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Ancient History: Hatshepsut questions)
+
+- **Added (questions, DATA_VERSION 2.161.0).** The 11 Hatshepsut dot points (Historical personalities) that had no visible question now each have a 4-mark revision question and a 15-mark source-based extended response. Before merge, 121 claims were read against opened web pages. Unconfirmed claims were removed, hedged or made general, and 23 changed.
+- **Not yet covered.** Akhenaten, Xerxes, Qin Shi Huangdi, Pericles, Alexander, Julius Caesar, Agrippina, the periods, Rome and the case studies.
+
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 7)
 
 - **Checked (DATA_VERSION 2.160.0).** Forty 4-mark Year 12 questions from #758 across National studies (Indonesia, Iran, Japan, Soviet Union, United States) and Peace and conflict (Vietnam, Cambodia and Laos) were checked against web pages, and unconfirmed details were corrected or removed.
