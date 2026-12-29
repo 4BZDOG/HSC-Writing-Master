@@ -463,6 +463,116 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "3",
                     "hscSection": "Section I — Module A: Texts and Human Experiences (30 marks), Part A (15 marks)"
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p11-n3",
+                    "question": "Evaluate how the writer's use of dramatic irony and figurative language shapes the audience's response to one key moment in the text.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. The sample answers use Shakespeare's Macbeth and Harper Lee's To Kill a Mockingbird. Any other text you have studied is equally acceptable. _AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Evaluates with sustained precision how dramatic irony and figurative language shape the audience response, judging how far the effect depends on the gap between character knowledge and audience knowledge\n13-16 marks: Evaluates detailed links between dramatic irony, figurative language and audience response, with sound judgement about the strength of each feature\n9-12 marks: Discusses how dramatic irony and figurative language shape audience response, with some evaluation and relevant reference to the text\n5-8 marks: Identifies dramatic irony and figurative language in the text, with some basic comment on their effect on the audience\n1-4 marks: Makes minimal reference to dramatic irony or figurative language, with basic or descriptive comment on the text",
+                    "keywords": [
+                      "dramatic irony",
+                      "figurative language",
+                      "audience response",
+                      "key moment",
+                      "textual evidence",
+                      "sensory imagery"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01",
+                      "EEA-12-02"
+                    ],
+                    "markerNotes": [
+                      "Strong answers evaluate the effect of the gap between what characters know and what the audience knows, rather than only naming dramatic irony",
+                      "Figurative language is most convincing when it is linked to the irony, such as sweet air and nesting birds in a place where a murder is planned",
+                      "Evaluation requires a judgement about how far the effect depends on the audience's prior knowledge of the plot"
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the plot of the key moment without showing how the irony changes the audience response",
+                      "Naming figurative devices such as imagery or simile without explaining what they suggest about trust or danger",
+                      "Treating dramatic irony as one fixed effect rather than testing its strength in the scene and across the play"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p11-n3-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "In Shakespeare's Macbeth, dramatic irony and figurative language work together to shape the audience response to the arrival of King Duncan at Macbeth's castle in Act 1, Scene 6. This is the key moment examined here. The audience has already seen Lady Macbeth plan the king's murder, so the strength of the scene lies in the gap between what the characters believe and what the audience knows. The strength of that gap depends on the sensory imagery of the scene and on the audience's prior knowledge of the plot. Dramatic irony is created because the audience knows what the characters do not. Duncan praises the pleasant setting of the castle and trusts his hosts completely. Lady Macbeth, who is planning the murder, greets him as a loyal and gracious hostess. Every courteous line therefore carries a second meaning, and the audience response shifts from admiration of the characters to fear for Duncan. The irony is intensified because Duncan's trust is presented as a virtue. The audience sees the king's goodness and his vulnerability at the same time. The audience also knows that Duncan's kinship and his gratitude make Macbeth's betrayal more serious. Shakespeare therefore makes the welcome feel like a trap, and this feeling grows with each courteous line. The figurative language of the scene deepens this irony. Duncan says that the air of the castle is sweet and pleasing to the senses. Banquo notices that a martlet, a small bird, has built its nests on the outer walls because the air there smells pleasant. Images of nesting and sweet air suggest safety, continuity and welcome. Yet the audience knows that this place of welcome will become the site of a murder, so the gentle imagery turns sinister. The effect is that trust itself appears fragile. Later, the figurative language becomes more explicit. After the murder, Macbeth doubts that the whole ocean could wash the blood from his hands. The image makes the crime seem permanent, so the audience responds with horror at the scale of his guilt. The imagery also suggests a natural order. A nest is built to protect the young, so the image implies that the castle should be a safe home. When the audience later recalls this scene, the contrast is sharper, because the home has become a place of death. The power of the moment is brief but strong. Duncan speaks only a few lines of praise, yet the audience hears those lines with knowledge of the plot, so the effect does not depend on length alone. The writer relies on the audience to supply the meaning that the characters cannot see. The power of the moment is, however, dependent on the audience's knowledge. A viewer who has not seen Lady Macbeth's plan might find Duncan's praise simply pleasant, and the imagery would then read as conventional courtesy. This suggests that the irony is produced by the structure of the whole play, not by the words of this scene alone. Shakespeare also extends the irony across the play. In Act 5, Scene 1, Lady Macbeth sleepwalks and rubs her hands as though washing them. The audience recalls the welcome of Act 1 and sees how far the murder has reached into her mind. The response changes from suspense to pity, and the earlier irony becomes a measure of her decline. In conclusion, dramatic irony and figurative language shape the audience response to Duncan's arrival with great force. The irony separates what the characters trust from what the audience knows, and the sensory imagery turns comfort into threat. The audience is made complicit, because it knows what will happen and cannot prevent it. The moment is most effective when it is read as part of the whole play, where its effects return in Lady Macbeth's sleepwalking scene. Textual evidence from the wider play confirms that Shakespeare builds this response deliberately rather than leaving it to chance.",
+                        "feedback": "This answer evaluates rather than simply identifies the effects, and it judges how far the irony depends on the audience's prior knowledge. The figurative language is tied directly to the irony, so the sweet air and nesting bird read as false reassurance. The answer also extends the analysis across the play, which strengthens the evaluation.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p11-n3-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "In Harper Lee's To Kill a Mockingbird, Atticus Finch's closing address to the jury at Tom Robinson's trial is a key moment for the reader. The writer uses persuasive features and dramatic irony to shape how the reader responds to the verdict. Atticus speaks calmly and logically. He reminds the jury that Tom's crippled left arm makes the accusation difficult to believe, and he asks them to judge the case on the evidence rather than on prejudice. The reader admires his reasoning, and this response is strengthened because the reader already knows Tom is innocent. The dramatic irony is created partly by the narration. Scout, the child narrator, watches the trial from the balcony and does not fully follow the legal arguments. Her limited understanding allows the reader to see more than she does. When the jury returns a guilty verdict, the reader is not surprised, but the response becomes one of anger and sadness. The irony is that the jury has heard the same evidence as the reader yet still refuses to act on it. Atticus's persuasive features include a direct address to the jury as gentlemen and a plain, honest style. His language makes his argument seem sincere, which makes the reader trust him and makes the outcome more painful. Readers who have seen him teach his children to consider other people's points of view will recognise these values in his closing words. However, the speech is less effective than it appears, because the narrative makes clear that the community's prejudice is stronger than any argument. This suggests that persuasion depends on the audience's willingness to listen. The writer's purpose is not only to persuade the jury but also to persuade the reader that the law can fail. The verdict therefore tests whether argument can outweigh prejudice. The response is therefore emotional as well as intellectual. Overall, the persuasive features of the speech and the irony of the narration shape a strong response, although the evaluation depends on how far the reader accepts Atticus's values.",
+                        "feedback": "This answer discusses dramatic irony and persuasive features in a second text with relevant reference to the narration, and it offers some evaluation of Atticus's effectiveness. It explains the response less precisely than the full-mark answer and does not test the strength of the effect across the text. The figurative language is largely absent, which limits the answer to the middle band.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p11-n3-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In Macbeth, Duncan arrives at Macbeth's castle and praises its pleasant setting. The audience knows that Macbeth and Lady Macbeth plan to murder him there, so this is dramatic irony. The audience feels worried for Duncan because he trusts his hosts. The writer also uses figurative language to make the scene vivid. Duncan says the air of the castle is sweet, and a bird is nesting on the walls. These images suggest welcome and safety, so they create a contrast with the murder that will follow. This contrast makes the audience feel some tension and sympathy. This worry is the main effect of the scene, although the response comes mostly from the plot rather than from the language.",
+                        "feedback": "This answer identifies dramatic irony and figurative language in the welcome scene and makes a basic link to audience tension. It states that the response comes mostly from the plot, which is a conclusion but is not developed or supported with analysis of the language. The answer stays at the lower end of the band because the comment on effect is basic.",
+                        "band": 3
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p11-n4",
+                    "question": "Explain how the figurative language and dramatic irony in the stimulus create a sense of danger.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "Original stimulus, written for this question: \"The harbour was a mirror that morning. The ferries seemed to hang in the sky. Nobody on the wharf noticed the grey cloud building behind the headland, because everyone was busy praising the weather.\"",
+                    "markingCriteria": "5 marks: Explains with detailed precision how figurative language and dramatic irony create a sense of danger in the stimulus\n4 marks: Explains clearly how figurative language and dramatic irony shape the reader response, with relevant reference to the stimulus\n3 marks: Explains some features of figurative language or dramatic irony and their effect on the reader\n2 marks: Identifies a feature of figurative language or dramatic irony, with basic comment on its effect\n1 mark: Makes minimal reference to a feature of the stimulus, with basic or descriptive comment",
+                    "keywords": [
+                      "dramatic irony",
+                      "figurative language",
+                      "sense of danger",
+                      "reader response",
+                      "unease and suspense"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01"
+                    ],
+                    "markerNotes": [
+                      "Strong answers name one or two features and explain how each creates the sense of danger, not only that the stimulus is ominous",
+                      "The gap between what the reader sees and what the people on the wharf notice is the dramatic irony that must be explained",
+                      "Reference to the stimulus should use the figurative comparison in its own terms, such as the harbour as a mirror"
+                    ],
+                    "commonStudentErrors": [
+                      "Labelling a feature such as a comparison without explaining what it makes the reader feel",
+                      "Saying the stimulus is scary or tense without pointing to any words that create the effect",
+                      "Describing what happens in the stimulus rather than how the writer creates the reader response"
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p11-n4-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The writer uses figurative language to make the harbour seem calm and perfect. The harbour is a mirror, and the ferries seem to hang in the sky. These images create a peaceful picture that the reader trusts. Dramatic irony then works against this calm. The reader can see the grey cloud behind the headland, but the people on the wharf do not notice it. This gap between what the reader knows and what the characters understand creates a sense of danger, because the reader wants to warn them. The final detail, that everyone is busy praising the weather, is ironic because it shows the people are distracted. Together, the figurative language and dramatic irony shape a response of growing unease and suspense.",
+                        "feedback": "This answer explains two features and links each to the sense of danger. The dramatic irony is explained through the gap between what the reader sees and what the characters notice. The final detail is used well to show the characters are distracted.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p11-n4-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The harbour is described as a mirror, which is a figure of speech that makes it seem calm. The reader can see a cloud that the people on the wharf do not notice. This shows some dramatic irony, because the characters do not know about the danger. The reader may feel worried for them, so there is some sense of danger.",
+                        "feedback": "This answer identifies a feature of figurative language and a clear example of dramatic irony. The explanation of the effect on the reader is brief and general, so the answer reaches the middle band rather than the top.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p11-n4-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The writer says the harbour is like a mirror. This is a comparison. The cloud is grey. The people are busy with the weather.",
+                        "feedback": "This answer refers to the stimulus with minimal explanation. It identifies a comparison but does not say what it makes the reader feel.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -543,6 +653,116 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "5",
                     "hscSection": "Section I – Module A (continued), Part B (15 marks)"
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p15-n1",
+                    "question": "Compose a critical essay for the journal that responds to this comment by interpreting how the ending of your chosen text shapes the reader's final view of a key character.",
+                    "verb": "COMPOSE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. Examples include Shakespeare's Macbeth, Shelley's Frankenstein, Orwell's Animal Farm and Brontë's Jane Eyre. Other studied texts are equally acceptable.\n\nOriginal stimulus: a comment from a reader in a student literary journal, saying that the ending tells the reader what to think about a key character, so the reader does not need to think for themselves.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Explains skilfully how the ending of the chosen text shapes the reader's final view of a key character, supported by sustained and perceptive textual evidence\n13-16 marks: Explains how the ending shapes the reader's final view of a key character, supported by detailed and well-selected textual evidence\n9-12 marks: Describes how the ending affects the reader's view of a key character, supported by some relevant textual evidence\n5-8 marks: Identifies features of the ending, with limited reference to a key character\n1-4 marks: Identifies a basic idea about the text, with minimal textual evidence",
+                    "keywords": [
+                      "textual evidence",
+                      "critical essay",
+                      "final view",
+                      "key character",
+                      "closing scenes",
+                      "reader response"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01",
+                      "EEA-12-05"
+                    ],
+                    "markerNotes": [
+                      "Credit any clear interpretation of the ending, provided the chosen text supports it. There is no single correct reading.",
+                      "Reward textual evidence that is explained and linked to the interpretation, not simply placed in the response.",
+                      "A response that argues the ending both settles and unsettles the reader's view should be assessed on how well each claim is tested against the text."
+                    ],
+                    "commonStudentErrors": [
+                      "Retells what happens at the end without interpreting how it shapes the reader's view.",
+                      "Makes claims about the character without textual evidence from the chosen text.",
+                      "Treats the ending as the only source of meaning and ignores earlier parts of the text."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p15-n1-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "In this critical essay, I respond to the view that the ending of a text decides what the reader must think. In Shakespeare's Macbeth, the closing scenes do guide the reader towards a clear judgement of the key character, but they also leave his fate open to a more complicated response. The ending settles the political question, yet it reopens the personal one.\n\nThe final scenes make Macbeth's defeat certain. Macduff, driven by grief for his murdered family, enters with Macbeth's head, and Malcolm turns the moment into a public restoration of order by inviting the nobles to his crowning at Scone. The reader's first impression is therefore of a tyrant whose violence has been answered by justice. This reading rests on textual evidence from the closing lines, where Malcolm thanks his nobles and speaks of the work still to be done. The speed of this resolution matters, because the play has spent so long showing the disorder that Macbeth creates. A reader who has watched the court fall apart may be relieved by the restoration, and this relief shapes the first impression of the key character as an enemy who has been removed.\n\nYet Shakespeare complicates this view through Macbeth's own words before the final fight. Having learned that Macduff was not born in the usual way, Macbeth loses the certainty that the witches' promises gave him. He does not beg for mercy. Instead, he refuses to kneel before Malcolm and be mocked by the crowd, and he chooses to fight to the end. This gives him a final, stubborn dignity. The reader sees a man who has become monstrous yet still refuses to be made small, so the final view of the key character becomes harder to settle.\n\nThe imagery of the play supports this double response. Throughout the play, blood and washing link Macbeth's guilt to a stain that cannot be removed. The final scenes return to this idea in the head that Macduff displays as proof that the tyranny has ended. For a reader who remembers Lady Macbeth's sleepwalking and her failed attempt to wash the blood from her hands, the image also shows that the cost of ambition has been paid by the whole nation. Shakespeare therefore offers a settled ending for the state and an unsettled ending for the conscience.\n\nA second interpretation becomes possible when the ending is read against the play's earlier choices. Macbeth's despairing speech in Act 5, in which he describes life as a meaningless performance, shows that he has already lost faith in the meaning of his own deeds. By the last scene he has lost hope but not the will to act. The final fight can therefore be read as a last assertion of identity rather than a simple moral lesson. A reader may judge this as heroic defiance, or as the last act of a man with no other way to resist. The text does not force one answer, and this openness is what keeps the ending alive after the final line.\n\nSome readers argue that the ending makes the moral lesson too clear. Malcolm's orderly speeches do present a neat and reassuring world. However, the play's language is too violent and too full of doubt to let that neatness stand alone. The reader is left asking what the country has lost, and whether any new king can escape the cycle of murder that Macbeth began. The ending gives a judgement about Macbeth, but it does not give a complete answer to what Macbeth was. A reader who has followed his decline from a brave soldier to a paranoid king is left to weigh the two images against each other, and this act of weighing is itself a form of response that the text invites.\n\nIn conclusion, the closing scenes of Macbeth shape the reader's final view of the key character by combining a political verdict with a personal ambiguity. The restored order makes Macbeth's downfall just, while his defiant last fight makes it tragic. The reader therefore closes the play with a clear sense of the tyrant's defeat and a more uneasy sense of the man who refused to yield. This mix is the most lasting effect of the ending on the reader response.",
+                        "feedback": "The response makes a sustained argument that the ending both settles and unsettles the reader's view of the key character. Each claim is supported by integrated textual evidence and linked to the reader's final response.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p15-n1-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "In Frankenstein, Mary Shelley's ending affects the reader's final view of the key character, Victor Frankenstein, and of the creature. Victor dies on Walton's ship, and the creature appears beside his body. The creature expresses grief and remorse, which makes the reader see him differently. Earlier in the novel, the reader has seen him as violent, but now he appears as a lonely being who has been rejected by his creator. This suggests that Victor's ambition has caused suffering for both of them.\n\nShelley also ends with the creature planning to end his own life on a funeral pile in the north. This choice presents the creature as a tragic figure who accepts his guilt. The reader can feel pity for him, although he has killed several people. Walton's crew also turn back, which suggests that the pursuit of knowledge without limits is dangerous. The reader's view of Victor is therefore shaped by the consequences of his choices. The reader is also made to feel that Victor's death is not the end of the conflict, because the creature's plan keeps the story moving past the death of its main human character. This makes the ending feel unfinished in a way that stays with the reader after the last page.\n\nThe ending is effective because it leaves the reader with sympathy for the creature and a warning about Victor's ambition. The framing letters from Walton also make the ending feel distant and reflective, as if the story is being reported after the event rather than experienced directly. Walton's own position matters here too, because he is a man who has been persuaded to give up his goal, and this makes the reader consider how easily ambition can be turned back or pushed on.\n\nHowever, this essay could show more detail about the words and images used in the final scene. The creature's language would support this interpretation more directly, and the essay would be stronger if it returned to particular moments rather than summarising what happens. Without these details, the claims about the reader's view remain general.",
+                        "feedback": "The response interprets the ending and its effect on the reader, with some relevant evidence. The link between the words of the final scene and the interpretation is not developed.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p15-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In Animal Farm, George Orwell ends the novel with the pigs playing cards with the farmers. The animals look through the window and cannot tell the pigs from the men. This shows the reader that the revolution has failed. The pigs have become like the humans they once opposed. Napoleon is the key character here, and his change is clear. The reader sees that the ending is bleak and that the animals have lost their hope. The farm has come to resemble the one the animals overthrew at the start, and this makes the reader feel angry about what has happened to the farm. The animals have worked hard for the revolution, so the reader feels that their work has been wasted by the leaders they trusted.",
+                        "feedback": "The response identifies events at the end and a basic effect on the reader. The evidence is limited and the claims about the character are not developed.",
+                        "band": 2
+                      }
+                    ],
+                    "bandCeiling": 5
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p15-n2",
+                    "question": "Explain how the student could develop this idea into a stronger interpretation. Use one example from a text you have studied.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "Original stimulus: a student's reading journal entry saying that the weather in the first chapter matches the main character's mood, and that the writer wants the reader to feel sad.",
+                    "markingCriteria": "5 marks: Explains clearly how the idea can be developed into a stronger interpretation, using a well-chosen example from the text as textual evidence\n4 marks: Explains how the idea can be developed into an interpretation, using a relevant example from the text\n3 marks: Describes how the idea can be developed, with some reference to an example from the text\n2 marks: Identifies a basic step in developing the idea, with limited reference to the text\n1 mark: Identifies a relevant point about the idea",
+                    "keywords": [
+                      "stronger interpretation",
+                      "textual evidence",
+                      "first chapter",
+                      "main character",
+                      "one example"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01",
+                      "EEA-12-04"
+                    ],
+                    "markerNotes": [
+                      "Credit any sensible way of developing the idea, such as naming a detail, stating a claim and supporting it with an example.",
+                      "The example should come from a text the student has studied and should be linked to the claim."
+                    ],
+                    "commonStudentErrors": [
+                      "Repeats the student's idea without developing it into an interpretation.",
+                      "Gives an example with no explanation of how it supports the claim."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p15-n2-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The student can develop this idea by asking why the writer links the weather to the main character. First, the student should name a specific detail, such as the cold, wet day that keeps Jane indoors in the first chapter of Jane Eyre. Second, the student should explain what the detail does: the weather makes her confinement feel heavier. The student can then state a clear claim, for example that the writer shows Jane as lonely and unwanted in her family. Finally, one example from the text should support the claim, such as Jane sitting alone in the window seat, away from the Reed children. This is textual evidence that turns a simple feeling into a stronger interpretation, because the student now has a reason that another reader could test against the text.",
+                        "feedback": "Clear steps show how the idea can be developed, and one specific example supports the claim.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p15-n2-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The student could say that the weather shows how Jane feels in the first chapter. The student should mention the cold, wet day and say that Jane cannot go outside. The student could then add one example, such as Jane sitting in the window seat. This helps show a sad mood, but the explanation of why the writer does this is brief.",
+                        "feedback": "A relevant detail and an example are given, but the link to the interpretation is only briefly explained.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p15-n2-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The student could look at the weather in the first chapter. It is cold and wet.",
+                        "feedback": "A relevant detail is named, but there is no interpretation and no example from a text.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -643,6 +863,117 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "1",
                     "hscSection": "Section I — Module B: Language, Identity and Culture (20 marks)"
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p21-n1",
+                    "question": "Assess how the author represents a character's cultural background. Consider how this background shapes the way other people see and treat the character, and how the reader is led to respond. In your response, make detailed reference to your text.",
+                    "verb": "ASSESS",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. For example, Harper Lee's To Kill a Mockingbird. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Assesses skilfully how the author represents a character's cultural background; Demonstrates detailed textual knowledge and uses examples in a discerning way; Skilfully organises and expresses ideas using language appropriate to audience, purpose and form\n13-16 marks: Assesses effectively how the author represents a character's cultural background; Demonstrates detailed textual knowledge and uses examples in an effective way; Effectively organises and expresses ideas using language appropriate to audience, purpose and form\n9-12 marks: Assesses how the author represents a character's cultural background; Demonstrates sound textual knowledge and uses examples from the text in a competent way; Adequately organises and expresses ideas using language appropriate to audience, purpose and form\n5-8 marks: Describes how the author represents a character's cultural background; Demonstrates some textual knowledge and provides some examples from the text; Attempts to organise and express ideas\n1-4 marks: Provides relevant information about the text; Demonstrates limited textual knowledge; Demonstrates limited ability to organise and express ideas",
+                    "keywords": [
+                      "cultural perspectives",
+                      "cultural background",
+                      "narrative perspective",
+                      "social hierarchy",
+                      "textual evidence",
+                      "community judgement",
+                      "racial identity",
+                      "reader response"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01",
+                      "EEA-12-02"
+                    ],
+                    "markerNotes": [
+                      "A strong answer traces how the author represents a character's cultural background through the way other people see and treat that character, rather than retelling the trial in order.",
+                      "The effect of the child narrator's perspective and of the reader response should be assessed, so the answer shows the gap between what the town believes and what the text shows.",
+                      "Detailed textual knowledge means using precise examples, such as the courtroom balcony and the crippled arm, and explaining how each one shapes the representation."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the trial in order without explaining how the author represents Tom's cultural background.",
+                      "Treating the town's attitudes as the author's own views, rather than showing how the text critiques them.",
+                      "Making general claims about racism in the 1930s without linking them to the text's own events and language."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p21-n1-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "In To Kill a Mockingbird, Harper Lee represents a character's cultural background as the main force that shapes how other people see and treat him. The clearest example is Tom Robinson, a Black man accused of attacking Mayella Ewell in Maycomb, Alabama, during the 1930s. The town's view of Tom is set by his race long before any evidence is examined. Lee presents this through Scout, the child narrator, whose retrospective voice lets the reader see both the child's confusion and the adult's understanding. In this way, the narrative perspective exposes an unfair social order that the town accepts as normal.\n\nThe social hierarchy of Maycomb is established early, and it explains the treatment of Tom. The Finch family holds a respected place in white society, while the Ewells live on the edge of town near the dump and are looked down on by their own neighbours. Yet the text shows that the Ewells' poverty and low reputation do not place them below Tom in the eyes of the court. Tom's cultural background puts him at the bottom of the hierarchy, whatever his character or actions. The cultural perspectives of the town therefore define who he is before he is judged, and the reader is shown that identity in Maycomb is assigned by group rather than earned by the individual.\n\nLee also uses the courtroom to show how racial identity controls who is seen as credible. Black spectators must sit in the balcony, and Scout notices this arrangement without understanding it. The seating makes the community's division visible, and the reader can see that the separation is a form of exclusion. This setting prepares the reader for the trial, where Tom's race becomes more important than the physical evidence that Atticus presents.\n\nThe trial's central evidence shows this clearly. Atticus argues that Tom's left arm is crippled, so Tom could not have caused the injuries Mayella described, yet the jury convicts him. The text does not allow the reader to treat the verdict as a fair result. Instead, the verdict reveals that community judgement has overridden the facts. Atticus's argument therefore becomes a way of showing how identity can be used to deny justice, and the reader is led to question the town rather than the accused.\n\nThe representation of the Ewells adds another layer. Mayella is a white woman who is isolated and poor, and her race gives her a status that Tom can never hold in the courtroom. Bob Ewell's pride depends on keeping Tom in a lower place, and his anger after the trial shows how fragile his own standing is. Lee shows that the cultural perspectives of the town shape even characters who appear to be powerful. Identity is not fixed by race alone. It is shaped by a community's codes, which reward some people and punish others regardless of their behaviour.\n\nTextual evidence is also important in shaping the reader response. The reader is led to sympathise with Tom and to feel anger towards the jury, but the text does not state this judgement directly. Scout's gradual recognition of the unfairness allows the reader to see the injustice before she fully understands it. When Tom is killed while trying to escape from prison, the reader is left with the consequences of a community that refused to see him as an individual. The ending reinforces the idea that cultural background, when used as a judgement, can destroy a person's life.\n\nIn conclusion, Lee represents a character's cultural background by combining a child's narrative perspective with the adult's understanding of Maycomb's social hierarchy. The reader is led to recognise the injustice that the community accepts and to question the identities the town assigns to people. Through Tom Robinson, the novel shows that cultural perspectives are never neutral. They decide who is believed, who is protected and who is left without a voice.",
+                        "feedback": "Assesses how the town's judgement of Tom is shaped by his background, with precise examples from the courtroom, the balcony and the trial evidence. The response links the child narrator's perspective and the reader response to the wider representation of identity, and it sustains the discussion across the whole answer.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p21-n1-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "Harper Lee represents a character's cultural background through the treatment of Tom Robinson in To Kill a Mockingbird. Tom is a Black man who is accused of attacking Mayella Ewell, a white woman, in Maycomb. The town's view of him is shaped by his race before any evidence is heard. Lee presents this through Scout, who tells the story as an adult looking back on her childhood.\n\nThe courtroom shows the social hierarchy of Maycomb clearly. Black spectators must sit in the balcony, and this seating shows where the community places them. Scout notices the arrangement but does not understand it at first. The reader can see that the separation is unfair even though Scout accepts it as normal for a time.\n\nThe Ewells are poor white people who live near the town dump. Their reputation is low among other white families, yet the jury still believes Mayella over Tom. This suggests that the cultural perspectives of the town matter more than the Ewells' own position. Tom's background makes him an easy target for accusation, and the jury returns a guilty verdict. Atticus treats Tom as an individual while the town does not, and this contrast is part of the story's message.\n\nAtticus argues that Tom's left arm is crippled, so he could not have beaten Mayella in the way she described. The argument uses evidence from the trial, but the jury does not accept it. The reader sees that the facts are ignored because of the community's attitudes to race. Mayella's own situation also matters, because she is isolated at home and has little standing among the town's white families. This makes her accusation easier for the town to believe, and it shows that the story treats identity as something shaped by a whole community rather than by one person.\n\nLee also shows the cost of this judgement. Tom is killed while trying to escape from prison. This ending shows that a character's cultural background can decide the outcome of his life, and the reader is left to consider the injustice of this.",
+                        "feedback": "Explains how Tom's background shapes the town's judgement and uses some relevant examples from the text. The discussion of the narrative perspective and the reader response is brief, and the link to the wider representation of identity is less developed than in a fuller answer.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p21-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In To Kill a Mockingbird, Tom Robinson is treated differently because he is Black. The text shows this in the courtroom, where Black people sit in the balcony. Scout sees the seating but does not understand it. Atticus argues that Tom's left arm is crippled, but the jury still finds him guilty. This shows that the town's views about race are important in the story. The reader can see that Tom is not treated fairly and that the town judges him by his background. The novel presents these events clearly, so the reader can see the injustice in the way the characters behave towards Tom. Tom's background is the reason he is treated this way, and the story shows the effect of that treatment on his life, from the trial to his death while trying to escape.",
+                        "feedback": "Describes how Tom is treated and gives some examples from the text, such as the balcony and the verdict. The response does not explain how the representation works or how the reader is led to respond, so the discussion stays at a basic level.",
+                        "band": 2
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p21-n2",
+                    "question": "Explain how a character's cultural background affects the way other characters treat that character. Use one example from your text.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "Choose a text you have studied. Other studied texts are equally acceptable.",
+                    "markingCriteria": "5 marks: Explains clearly how a character's cultural background affects the way other characters treat that character; Uses a relevant example from the text to support the explanation\n4 marks: Explains how a character's cultural background affects the way other characters treat that character; Uses an example from the text\n3 marks: Explains some effect of a character's cultural background on the way other characters treat that character; Refers to the text\n2 marks: Identifies a link between a character's background and the way the character is treated; Refers briefly to the text\n1 mark: Identifies a feature of the text related to the question",
+                    "keywords": [
+                      "cultural background",
+                      "cultural perspectives",
+                      "textual evidence",
+                      "social position",
+                      "racial prejudice"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01",
+                      "EEA-12-02"
+                    ],
+                    "markerNotes": [
+                      "A strong answer gives a clear cause and effect between the character's background and the way other characters treat the character, using one specific example from the text.",
+                      "The response should explain why the treatment happens, not only describe what happens."
+                    ],
+                    "commonStudentErrors": [
+                      "Describing the courtroom or the trial without explaining how the character's background affects the way others treat him.",
+                      "Using an example from outside the text, such as a news event, instead of an example from the text."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p21-n2-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "In To Kill a Mockingbird, Harper Lee shows how Tom Robinson's cultural background affects the way the people of Maycomb treat him. Tom is a Black man, and the town's cultural perspectives place him in a lower social position before the trial begins. The clearest example is the courtroom, where Black spectators must sit in the balcony, away from the white people below. This seating shows that racial prejudice is part of the town's everyday order. Scout describes the scene from a child's point of view and does not yet understand the arrangement, so the reader sees the unfairness more clearly than she does. The textual evidence of the balcony therefore explains why the jury is willing to convict Tom despite the facts, because the town has already decided what Tom is before anyone hears what he did.",
+                        "feedback": "Explains clearly how Tom's background affects the way the town treats him, and supports the explanation with a specific example from the courtroom. The effect of the example is explained rather than only described.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p21-n2-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Tom Robinson is a Black man in Maycomb, and the town treats him differently because of his race. In the courtroom, Black people sit in the balcony, which is one example from the text. This shows that racial prejudice affects how people are treated.",
+                        "feedback": "Explains one effect of Tom's background on how he is treated and refers to the text, but the explanation of why the effect matters is not developed. The example is present, but it is not explained in detail.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p21-n2-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Tom is a Black man in the story. The text shows he is treated badly by people in the town.",
+                        "feedback": "Identifies Tom and a general feature of the text, but does not explain how his background affects the way others treat him. No example from the text is used to support the point.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -764,6 +1095,120 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "2",
                     "hscSection": "Section II — Module C: Close Study of Text (20 marks)"
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p22-n1",
+                    "question": "Evaluate how the structure and stylistic choices in your chosen text work together to achieve the author's purpose for its audience.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 20,
+                    "scenario": "Choose a text you have studied. For example, you may use Shelley's Frankenstein or Orwell's Animal Farm. Other studied texts are equally acceptable.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "17-20 marks: Thoroughly evaluates how the structure and stylistic choices in the text work together to achieve the author's purpose, using well-selected textual evidence\n13-16 marks: Evaluates how the structure and stylistic choices in the text work together to achieve the author's purpose, using relevant textual evidence\n9-12 marks: Analyses how the structure and stylistic choices in the text achieve the author's purpose, using some textual evidence\n5-8 marks: Describes the structure and stylistic choices in the text and their effects, using basic textual evidence\n1-4 marks: Identifies some structural or stylistic features of the text, with minimal explanation",
+                    "keywords": [
+                      "frame narrative",
+                      "stylistic choices",
+                      "language features",
+                      "particular effect",
+                      "specific purpose",
+                      "author's purpose",
+                      "textual evidence",
+                      "audience response"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01",
+                      "EEA-12-02"
+                    ],
+                    "markerNotes": [
+                      "A strong answer evaluates how well the structure and stylistic choices achieve the author's purpose, for example by judging whether the nested narrators make the reader question responsibility.",
+                      "Link each choice to an effect and then to the purpose. A list of devices without any judgement stays in the middle rows.",
+                      "Any studied text is acceptable. Accept a clear choice of structure, such as a frame narrative, a fable form or a shifting viewpoint, as long as the answer explains its effect."
+                    ],
+                    "commonStudentErrors": [
+                      "Listing structural features, such as a frame narrative, without explaining what effect they create or how they serve the author's purpose.",
+                      "Retelling what happens in the text rather than analysing its structure and stylistic choices.",
+                      "Making a general claim about a theme without showing how the structure or language creates that effect."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p22-n1-s1",
+                        "source": "AI",
+                        "mark": 20,
+                        "answer": "Mary Shelley's Frankenstein shows clearly how the structure and stylistic choices of a text can work together to achieve the author's purpose. Shelley wants her readers to consider responsibility, the dangers of unchecked ambition and the way society treats people who are different. Her novel uses its structure and language features to create a particular effect: the reader is pushed to ask who is truly to blame for the creature's suffering. Each choice serves a specific purpose, which is to make the reader think rather than simply react with fear.\n\nThe most important structural choice is the frame narrative. The novel opens with letters written by Robert Walton, an Arctic explorer, to his sister Margaret Saville in England. Inside these letters, Walton records the story told to him by Victor Frankenstein, and inside Victor's story, the creature gives its own account. This nested structure places three narrators between the reader and the events. Each account is shaped by the memory, feelings and bias of the person telling it, so the reader must weigh each version and decide whom to trust. This is effective because it prevents a simple response. The reader cannot accept one view of the creation without questioning it. The structure also creates a second particular effect, gradual revelation. Victor first describes the creature with horror and disgust, and only later does the creature speak for itself. This shift invites sympathy before the reader is asked to judge.\n\nShelley's stylistic choices reinforce this structure. Her language is rich in Gothic imagery, including the dark laboratory, the graveyard and the frozen landscape of the Arctic. These images create a mood of gloom and dread that supports the novel's warnings. Shelley also uses pathetic fallacy, in which the natural world reflects the emotions of the characters. The rainy night on which Victor brings the creature to life is one example, and the wild mountains he visits later mirror his troubled mind. This technique helps the reader understand that Victor's ambition has damaged him, which supports Shelley's warning about the cost of obsession. However, the imagery is sometimes heavy, and a reader may find the constant gloom repetitive. The pattern still works, because the mood is consistent with the theme of destruction.\n\nThe language features of the creature's narrative are different from Victor's. The creature speaks in a careful, reflective voice. It describes how it taught itself language by listening to a family through a gap in the wall of its hovel, and how it read books such as Paradise Lost and Plutarch's Lives. Shelley's choice to show this learning reveals the creature's intelligence and its capacity for moral feeling. The controlled sentences and thoughtful vocabulary create a particular effect: the reader sees a being who is educated, gentle and lonely, not only a monster. Through this contrast, Shelley's purpose becomes clearer. She asks how a society treats those it rejects, and whether rejection can turn a gentle being into a dangerous one.\n\nThe ending uses structure in the same way. Walton's final letters describe his ship trapped in ice and his crew demanding to return home. Victor, who is dying, urges the crew to persevere, but he also warns about the destruction that ambition can cause. After Victor dies, the creature enters the cabin and speaks of its grief and regret, and then it disappears into the Arctic darkness. Its voice in this scene makes the reader feel that the creature is both a victim and a killer. The frame then returns the story to Walton, who must decide whether to continue his expedition or to return home. Shelley ends with an open question about responsibility, which keeps the reader thinking after the final page. This ending is the strongest evidence that the structure serves the author's purpose.",
+                        "feedback": "Meets the top row: it evaluates how the frame narrative and the Gothic imagery work together to serve Shelley's purpose, and it weighs a limitation of the imagery. Each point is supported by textual evidence.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p22-n1-s2",
+                        "source": "AI",
+                        "mark": 12,
+                        "answer": "George Orwell's Animal Farm uses a simple structure and clear stylistic choices to achieve its purpose of showing how power can corrupt a revolution. The novel is structured as a fable. The animals overthrow Mr Jones, set up their own farm and then see their ideals slowly abandoned. This sequence of events moves in a clear order, from hope to disappointment. Because the events are presented as a fable, the reader can see the Russian Revolution behind the farm, and this supports Orwell's purpose of warning readers about political betrayal.\n\nThe stylistic choices reinforce this structure. Orwell uses plain, direct language, which creates a calm and honest tone. This makes the pigs' betrayal more shocking, because the reader expects a straightforward story. The Seven Commandments painted on the barn wall are a key device. At first they state that all animals are equal. Gradually, the pigs change the commandments to suit themselves, and this shows how language can be used to hide the truth. The reader learns that the rules have been quietly changed, and the animals discover this only later, which creates a particular effect of anger and disbelief.\n\nSquealer, the pig who speaks for the leadership, uses persuasive language to justify each change. His explanations are simple and confident, and the animals accept them because they cannot easily check the facts. Orwell's choice to show the propaganda through the animals' limited understanding creates a sense of helplessness. Boxer's motto, I will work harder, is repeated throughout the novel. Each repetition shows his loyalty, and the pigs exploit that loyalty. The repeated phrase is a stylistic choice that makes the reader notice how the animals are used.\n\nThe final scene shows the novel's purpose most clearly. The animals look from the pigs to the humans and cannot tell the difference between them. The structure ends with this image, which is brief and sudden, so the reader is left with a bitter conclusion about the failure of the revolution. Orwell's structure and language together show that the revolution has not changed the nature of power.",
+                        "feedback": "Meets the 9-12 row: it analyses how the fable structure, the Commandments and the repeated motto create effects linked to Orwell's purpose, with some evidence. It stops short of the top rows because it does not judge how well these choices achieve that purpose.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p22-n1-s3",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "Shelley uses a frame structure in Frankenstein. Walton writes letters to his sister, and Victor's story is told inside these letters. This means there are different narrators, so the reader hears more than one voice. Later, the creature also tells its own story, which is another narrator inside the novel. Shelley also uses Gothic images, such as the dark laboratory and the cold Arctic. These images create a gloomy mood. The reader may feel scared when Victor talks about the creature, and the cold setting makes the story feel lonely. The structure and the images help to show the story and the mood of the novel. There are many parts to the story, and the reader can follow each part in order.",
+                        "feedback": "Meets the lower part of the 5-8 row: it describes the frame and the Gothic imagery and their mood, with basic evidence. To move up, explain why the different narrators make the reader question each account.",
+                        "band": 3
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-eald-hsc-2025-p22-n2",
+                    "question": "Explain how the short sentences in this stimulus create a particular effect for a specific purpose.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 5,
+                    "scenario": "Original stimulus (written for this question): 'The town was silent. No one spoke. The bell had stopped, and the square was empty.'",
+                    "markingCriteria": "5 marks: Effectively explains how the short sentences in the stimulus create a particular effect for a specific purpose, using well-selected evidence\n4 marks: Explains how the short sentences in the stimulus create a particular effect for a specific purpose, using relevant evidence\n3 marks: Describes how the short sentences in the stimulus create an effect, using some evidence\n2 marks: Identifies some features of the stimulus, with limited explanation\n1 mark: Provides some relevant information",
+                    "keywords": [
+                      "short sentences",
+                      "particular effect",
+                      "specific purpose",
+                      "sentence length",
+                      "reader response",
+                      "tension and mood"
+                    ],
+                    "linkedOutcomes": [
+                      "EEA-12-01",
+                      "EEA-12-06"
+                    ],
+                    "markerNotes": [
+                      "A strong answer names the feature (the short sentences), explains the effect on the reader, and links it to a purpose such as building tension.",
+                      "Quote or refer to a short phrase from the stimulus and explain what its length or rhythm shows, rather than describing the events.",
+                      "Accept any reasonable effect, as long as the explanation shows how the sentence length creates it."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the sentences are short without explaining what effect the length creates.",
+                      "Describing the town or the events in the stimulus rather than the writing choice.",
+                      "Explaining the effect but not linking it to a purpose."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-eald-hsc-2025-p22-n2-s1",
+                        "source": "AI",
+                        "mark": 5,
+                        "answer": "The writer uses short sentences to slow the pace and create a tense, uneasy mood. The first sentence, about the town being silent, is brief and flat, so the reader pauses before the next idea. The sentence 'No one spoke' is shorter still, which makes the silence feel heavier and more noticeable. These short sentences create a particular effect: the reader senses that something is wrong, even before anything happens. The final sentence is longer, so the rhythm changes and the reader feels that the moment is about to break. This change in rhythm builds suspense. For a specific purpose, the writer prepares the reader for a tense event, such as a sudden change or danger, so that the reader waits for what comes next.",
+                        "feedback": "Meets the top row: it explains how the short sentences and their changing rhythm create a particular effect, and links this to a specific purpose using well-selected evidence.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p22-n2-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The short sentences make the town seem quiet and still. The sentence 'No one spoke' is short, so the reader feels the silence and pauses. This creates some tension for the reader, because the reader expects something to happen next. The writer uses the short sentences to show a quiet and empty place.",
+                        "feedback": "Meets the 3 mark row: it describes the effect of the short sentences using some evidence. It does not explain how the effect is built for a specific purpose.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-eald-hsc-2025-p22-n2-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The text has short sentences. They are about a town.",
+                        "feedback": "Meets the 1 mark row: it names a feature and gives some relevant information. It does not explain any effect or purpose.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },

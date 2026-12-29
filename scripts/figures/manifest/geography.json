@@ -1,0 +1,34 @@
+{
+  "prompt-geo-3": {
+    "file": "geo-fig-3.png",
+    "alt": "Line graph of annual mean temperature against year over 70 years, with the yearly values rising gradually overall, varying around that rise, and a few points standing well above the rest. Neither axis has numbers."
+  },
+  "prompt-geo-4": {
+    "file": "geo-fig-4.png",
+    "alt": "Graph of annual mean temperature (solid line with circles, left axis) and carbon dioxide concentration (dashed line with squares, right axis) plotted against year from 1975 to 2024, with a key identifying each line."
+  },
+  "prompt-geo-163": {
+    "file": "geo-fig-163.png",
+    "alt": "Cross-section of a valley with a narrow floor at the base and valley sides rising to a ridge top on each side; the distance and elevation axes are labelled but have no numbers."
+  },
+  "prompt-geo-166": {
+    "file": "geo-fig-166.png",
+    "alt": "Topographic map extract with contour lines at 20 metre intervals, labelled with their heights, a thick river line, a north arrow, and points A and B marked on contour lines."
+  },
+  "prompt-geo-173": {
+    "file": "geo-fig-173.png",
+    "alt": "Choropleth map of six zones shaded in grey tones, with two small central zones shaded darkest and two large outer zones shaded lightest, and a shading key running from lower to higher density."
+  },
+  "prompt-geo-174": {
+    "file": "geo-fig-174.png",
+    "alt": "Synoptic chart of isobars at 4 hPa intervals, with a low-pressure centre marked L off a coast to the south-east, a cold front drawn with triangles, the sea shaded and the land to the north-west unshaded."
+  },
+  "prompt-geo-200": {
+    "file": "geo-fig-200.png",
+    "alt": "Scatter graph of litter items per quadrat against distance from the car park, from 0 to 600 metres, with points forming a band that slopes downwards from the top left to the bottom right and a few points lying outside the band."
+  },
+  "prompt-geo-226": {
+    "file": "geo-fig-226.png",
+    "alt": "Two schematic satellite-style images of a shallow lake side by side, labelled Earlier and Later, each showing shaded water, with a hatched band in the later image and a north arrow beside it."
+  }
+}

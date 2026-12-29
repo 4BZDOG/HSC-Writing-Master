@@ -542,8 +542,12 @@ const PromptDisplay: React.FC<PromptDisplayProps> = ({
       // The printable prompt counts against the same monthly PDF allowance as a report.
       if (!(await reservePdfExport((message) => showToast?.(message, 'info')))) return;
       const prefs = readPdfPreferences();
+      // A shipped figure goes on the sheet beside the scenario. If it cannot be read the
+      // sheet still prints, as text, rather than failing.
+      const figure = await exporter.loadPromptFigure(printablePrompt.scenarioImage);
       await exporter.exportWritingPromptPdf({
         prompt: printablePrompt,
+        figure,
         // The first crumb is the course; the rest are the syllabus path beneath it.
         course: breadcrumb?.[0],
         courseYear,
