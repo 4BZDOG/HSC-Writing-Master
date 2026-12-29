@@ -1661,10 +1661,10 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-4-1-n0",
-                    "question": "Extract the mean mass of the seeds after 12 hours of soaking, the soaking time at which the seed coats first softened, and the unit of mass used in the table.",
+                    "question": "Extract the mean mass of the seeds after 12 hours of soaking, the soaking time at which the seed coats first softened, and the unit of mass used in the data.",
                     "verb": "EXTRACT",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: A class soaked bean seeds in water and recorded the mean mass of ten seeds at each soaking time, with an observation column. Soaking time (hours), mean mass of ten seeds (g), observation: 0 h, 2.4 g, hard dry seed coats; 6 h, 3.1 g, seed coats softened; 12 h, 3.9 g, some seed coats split; 24 h, 4.6 g, most seed coats split.",
+                    "scenario": "Hypothetical: A class soaked bean seeds in water and recorded the mean mass of ten seeds at each soaking time, and a note on the seed coats at each time. Soaking time (hours), mean mass of ten seeds (g), observation: 0 h, 2.4 g, hard dry seed coats; 6 h, 3.1 g, seed coats softened; 12 h, 3.9 g, some seed coats split; 24 h, 4.6 g, most seed coats split.",
                     "markingCriteria": "3 marks: Extracts all three values correctly, with the correct unit and the observation linked to its soaking time\n2 marks: Extracts two of the three values correctly\n1 mark: Extracts one value correctly",
                     "keywords": [
                       "select",
@@ -1678,20 +1678,20 @@
                     ],
                     "markerNotes": [
                       "The question has three parts, so each correct value earns its own mark; a correct number without its unit is incomplete.",
-                      "A strong answer uses the values exactly as they appear in the table and does not calculate new ones.",
-                      "The observation column is qualitative information, so the softening time must come from that column, not from the mass values."
+                      "A strong answer uses the values exactly as they appear in the data and does not calculate new ones.",
+                      "The seed-coat observations are qualitative information, so the softening time must come from those observations, not from the mass values."
                     ],
                     "commonStudentErrors": [
                       "Gives the mean mass at 24 hours as the value for 12 hours.",
                       "Omits the unit of mass, so the value is incomplete.",
-                      "Reads the softening time from the mass column rather than from the observation column."
+                      "Reads the softening time from the mean mass values rather than from the seed-coat observations."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-bio-11-year-11-working-scientifically-4-1-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The mean mass after 12 hours of soaking is 3.9 g, a quantitative value that is selected from the table. The seed coats first softened after 6 hours, when the mean mass was 3.1 g; this is qualitative information from the observation column. The unit of mass is grams (g), shown in the column heading of the tables. Students should extract these values separately, because the table gives both kinds of information.",
+                        "answer": "The mean mass after 12 hours of soaking is 3.9 g, a quantitative value that is selected from the data. The seed coats first softened after 6 hours, when the mean mass was 3.1 g; this is qualitative information from the observations. The unit of mass is grams (g), given with each mean mass. Students should extract these values separately, because the data give both kinds of information.",
                         "feedback": "Meets the 3-mark row by extracting all three values, with the unit and the observation linked to its soaking time.",
                         "band": 1
                       },
@@ -1715,10 +1715,10 @@
                   },
                   {
                     "id": "prompt-bio-11-year-11-working-scientifically-4-1-n0-n1",
-                    "question": "Distinguish between the qualitative and quantitative information that a student should select from the table and from the multimedia clip.",
+                    "question": "Distinguish between the qualitative and quantitative information that a student should select from the recorded data and from the multimedia clip.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
-                    "scenario": "Hypothetical: The same class also watched a short multimedia clip of the soaking practical. The narrator says the seed coats 'look split' after 24 hours and that the seeds are 'about two grams heavier' than at the start. No balance reading is shown on screen. The table gives a mean mass of 2.4 g at 0 hours and 4.6 g at 24 hours.",
+                    "scenario": "Hypothetical: The same class also watched a short multimedia clip of the soaking practical. The narrator says the seed coats 'look split' after 24 hours and that the seeds are 'about two grams heavier' than at the start. No balance reading is shown on screen. The recorded data give mean masses of 2.4 g at 0 hours, 3.1 g at 6 hours, 3.9 g at 12 hours and 4.6 g at 24 hours, with observations of hard dry seed coats at 0 hours and most seed coats split at 24 hours.",
                     "markingCriteria": "5 marks: Distinguishes accurately between qualitative and quantitative information, with specific examples from both resources and a clear reason for each\n4 marks: Distinguishes between the two types of information with relevant examples from both resources\n3 marks: Distinguishes between the two types with an example from one resource\n2 marks: Identifies one qualitative or quantitative example from the resources\n1 mark: Makes a basic or minimal reference to the information",
                     "keywords": [
                       "select",
@@ -1732,20 +1732,20 @@
                     ],
                     "markerNotes": [
                       "Strong answers separate the two types by whether the information is measured or described, then give an example of each from a named resource.",
-                      "Credit noting that the clip's about two grams is an estimate to be checked against the tables, because this shows judgement about the information.",
+                      "Credit noting that the clip's about two grams is an estimate to be checked against the recorded data, because this shows judgement about the information.",
                       "A list of resources without a distinction between the two types cannot reach the top rows."
                     ],
                     "commonStudentErrors": [
                       "Calls every number qualitative, including values that have units and were measured.",
-                      "Describes the tables only, without using the multimedia clip as the question requires.",
-                      "Treats the observation column as quantitative because it is written in a table."
+                      "Describes the recorded data only, without using the multimedia clip as the question requires.",
+                      "Treats the seed-coat observations as quantitative because they are written in a table."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-bio-11-year-11-working-scientifically-4-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Quantitative information is numerical and measured, such as the mean mass of 4.6 g after 24 hours in the tables. A student should select these values for calculations. The observation column in the tables gives qualitative information, such as seed coats softened. The multimedia clip provides both kinds: about two grams heavier is a numerical estimate, while look split is a qualitative description. The key difference is that the tables give measured values, whereas the clip's figure is an estimate. A student should check it against the tables, which show a change of 2.2 g. Select the quantitative values from the tables and treat the clip as a supporting qualitative description.",
+                        "answer": "Quantitative information is numerical and measured, such as the mean mass of 4.6 g after 24 hours in the recorded data. A student should select these values for calculations. The observations in the recorded data gives qualitative information, such as seed coats softened. The multimedia clip provides both kinds: about two grams heavier is a numerical estimate, while look split is a qualitative description. The key difference is that the recorded data give measured values, whereas the clip's figure is an estimate. A student should check it against the recorded data, which show a change of 2.2 g. Select the quantitative values from the recorded data and treat the clip as a supporting qualitative description.",
                         "feedback": "Meets the 5-mark row by distinguishing the two types with specific examples from both resources and a reason for each.",
                         "band": 4
                       },
@@ -1753,7 +1753,7 @@
                         "id": "prompt-bio-11-year-11-working-scientifically-4-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The tables give quantitative mean masses, such as 3.9 g, and a qualitative observation about the seed coats.",
+                        "answer": "The recorded data give quantitative mean masses, such as 3.9 g, and a qualitative observation about the seed coats.",
                         "feedback": "Meets the 2-mark row by distinguishing the two types with an example from one resource. It does not use the clip.",
                         "band": 2
                       },
@@ -8199,7 +8199,7 @@
                     "question": "Describe how sucrose is loaded into a sieve tube element at a source, such as a leaf.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: A student is shown a diagram of a leaf that is actively making sugars by photosynthesis. The student is asked to describe the first stage of translocation at the source.",
+                    "scenario": "Hypothetical: A leaf is actively making sugars by photosynthesis in bright light, and some of the sucrose is moving out of the leaf in the phloem. The student is asked to describe the first stage of translocation at the source.",
                     "markingCriteria": "3 marks: Describes active loading of sucrose into companion cells and sieve tube elements, with its effect on water potential\n2 marks: Describes sucrose entering the phloem at the source, with limited reference to how it is loaded\n1 mark: Identifies that sucrose is moved into the phloem at the source",
                     "keywords": [
                       "translocation",
@@ -29084,11 +29084,11 @@
                 "prompts": [
                   {
                     "id": "prompt-bio-12-biodiversity-1-3-n0-n1",
-                    "question": "Analyse the data in the table to explain what the pattern suggests about the effect of invasive grass on native plants and skinks, and identify what the data cannot establish.",
+                    "question": "Analyse the quadrat data in the scenario to explain what the pattern suggests about the effect of invasive grass on native plants and skinks, and identify what the data cannot establish.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "scenario": "Hypothetical: A student surveys four 10 m by 10 m quadrats along a creek in a national park, where an invasive grass has spread from nearby farmland. In each quadrat the student records the percentage of ground covered by the invasive grass, the number of native plant species, and the number of native skinks seen in a one-hour search. Quadrat 1: grass 5%, 14 native plant species, 8 native skinks. Quadrat 2: grass 22%, 11 native plant species, 6 native skinks. Quadrat 3: grass 48%, 7 native plant species, 4 native skinks. Quadrat 4: grass 71%, 4 native plant species, 2 native skinks.",
-                    "markingCriteria": "6 marks: Analyses the pattern in all three variables, explains what it is consistent with, and identifies the limits that prevent the data establishing cause and effect\n5 marks: Analyses the pattern in the data and explains what it is consistent with, with some identification of a limitation\n4 marks: Describes the pattern in the data and links it to the effect of invasive grass, with a limited comment on what the data show\n3 marks: Describes the trend in one or two variables without linking it to invasive grass\n2 marks: Identifies a trend in the data without analysis or discussion of its limits\n1 mark: Provides a relevant observation from the table without interpreting it",
+                    "markingCriteria": "6 marks: Analyses the pattern in all three variables, explains what it is consistent with, and identifies the limits that prevent the data establishing cause and effect\n5 marks: Analyses the pattern in the data and explains what it is consistent with, with some identification of a limitation\n4 marks: Describes the pattern in the data and links it to the effect of invasive grass, with a limited comment on what the data show\n3 marks: Describes the trend in one or two variables without linking it to invasive grass\n2 marks: Identifies a trend in the data without analysis or discussion of its limits\n1 mark: Provides a relevant observation from the quadrat data without interpreting it",
                     "keywords": [
                       "invasive grass",
                       "native plant species",
@@ -29106,8 +29106,8 @@
                       "Accept a suggested experiment as evidence of understanding, but it is not required for full marks."
                     ],
                     "commonStudentErrors": [
-                      "States that invasive grass causes the decline in plants and skinks, when the table only shows a pattern.",
-                      "Restates the numbers in the table without explaining the pattern.",
+                      "States that invasive grass causes the decline in plants and skinks, when the quadrat data only show a pattern.",
+                      "Restates the numbers in the quadrat data without explaining the pattern.",
                       "Lists limitations that the scenario does not support, such as sampling errors that the student did not report."
                     ],
                     "sampleAnswers": [
@@ -34875,7 +34875,7 @@
                     "question": "Assess the extent to which these data support the use of this gene therapy for all people with the non-infectious disease.",
                     "verb": "ASSESS",
                     "totalMarks": 6,
-                    "scenario": "Hypothetical: The same clinical trial reports the results shown in the table, with 20 participants in each group. The trial did not report the age or severity of participants at entry, and the follow-up period was 12 months.",
+                    "scenario": "Hypothetical: The same clinical trial has 20 participants in each group. After 12 months, 16 of the treated participants were symptom-free, compared with 6 of the control participants. Three treated participants developed raised liver enzymes, and no control participant did. The trial did not report the age or severity of participants at entry, and the follow-up period was 12 months.",
                     "markingCriteria": "6 marks: Analyses the trial data for both benefit and risk and assesses the strength of the evidence, making a justified judgement about the use of the biotechnology\n5 marks: Analyses the data for benefit and risk, with a sound judgement on the strength of the evidence\n4 marks: Analyses some of the data and comments on a benefit or a risk of the biotechnology\n3 marks: Describes a benefit or risk shown in the data, with some reference to the trial design\n2 marks: Identifies a trend or result from the data\n1 mark: Provides some relevant information",
                     "keywords": [
                       "biotechnology",
@@ -34912,7 +34912,7 @@
                         "source": "AI",
                         "mark": 2,
                         "answer": "Treated participants were more often symptom-free, but three treated participants had raised liver enzymes, which controls did not.",
-                        "feedback": "Describes a benefit and a risk from the table, without evaluating the strength of the evidence.",
+                        "feedback": "Describes a benefit and a risk from the data, without evaluating the strength of the evidence.",
                         "band": 2
                       },
                       {

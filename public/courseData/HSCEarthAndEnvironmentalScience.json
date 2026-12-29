@@ -1706,7 +1706,7 @@
                     "question": "Examine how the student should select and combine qualitative and quantitative information from these items to test whether erosion is linked to soil pH.",
                     "verb": "EXAMINE",
                     "totalMarks": 6,
-                    "scenario": "Hypothetical: The student's question is whether gullies are more common on soils with lower pH. The pH table records readings at five sites, and the farmer's paragraph identifies two of those five sites as having gullies. The flow chart describes how rainfall moves soil, and the soil profile diagram shows the layers at one of the sites.",
+                    "scenario": "Hypothetical: The student's question is whether gullies are more common on soils with lower pH. The pH table records readings at five sites: A 6.4, B 5.1, C 6.2, D 4.9 and E 6.0. The farmer's paragraph names sites B and D as having gullies. The flow chart describes how rainfall moves soil: water soaks into the topsoil, runoff then carries loose soil downslope, and a gully forms where the runoff concentrates. The soil profile at site B has 15 cm of dark topsoil over a pale, dense clay layer, with bedrock at about 1 m.",
                     "markingCriteria": "6 marks: Examines how to select relevant qualitative and quantitative information from each source, and how combining the two types tests the link, with sound reasons for each choice\n5 marks: Examines how to select relevant information from the sources, with reasons for combining the qualitative and quantitative data\n4 marks: Examines the sources to select some relevant information, with a basic reason for using each type\n3 marks: Identifies some relevant information in the sources, with limited reasons\n2 marks: Identifies one relevant source of information, without a reason\n1 mark: Provides some relevant information about the sources",
                     "keywords": [
                       "select",
@@ -1735,7 +1735,7 @@
                         "id": "prompt-ees-11-working-scientifically-4-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The student should select the pH values from the table, since they are quantitative and allow the five sites to be ordered and compared on a measured scale. She should use the farmer's paragraph to identify which two sites have gullies, and the soil profile diagram to describe the layers at those sites, which is qualitative information the table cannot provide. The flow chart explains how rainfall moves soil, giving a possible mechanism that links low pH to erosion, but it does not test the link and should be treated as background. To test the question, she should combine the two types: list the pH values for the gully sites and the other sites, then check whether the gully sites are consistently lower. Her conclusion should be limited to these five sites, because a pattern in a small sample does not show that low pH causes erosion.",
+                        "answer": "The student should select the pH values from the table, since they are quantitative and allow the five sites to be ordered and compared on a measured scale. She should use the farmer's paragraph to identify which two sites have gullies, and the soil profile description to describe the layers at those sites, which is qualitative information the table cannot provide. The flow chart explains how rainfall moves soil, giving a possible mechanism that links low pH to erosion, but it does not test the link and should be treated as background. To test the question, she should combine the two types: list the pH values for the gully sites and the other sites, then check whether the gully sites are consistently lower. Her conclusion should be limited to these five sites, because a pattern in a small sample does not show that low pH causes erosion.",
                         "feedback": "Meets the 6-mark row by selecting relevant quantitative and qualitative information from each source, and explaining how combining the two types tests the link.",
                         "band": 4
                       },
@@ -8756,7 +8756,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-2-6-n0",
-                    "question": "Describe what the magnetometer readings across the grid show about the buried magnet, and how that pattern locates the magnetic ore in the model.",
+                    "question": "Describe the pattern that magnetometer readings across the grid would be expected to show about the buried magnet, and how that pattern locates the magnetic ore in the model.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: Students bury a bar magnet at one hidden point in a tray of sand. They walk a grid of marked stations over the sand with a handheld magnetometer, record the field strength at each station and then plot the readings on a map.",
@@ -9607,7 +9607,7 @@
                 "prompts": [
                   {
                     "id": "prompt-ees-11-australia-s-geological-and-energy-resources-3-4-n0",
-                    "question": "Classify each of the five power sources in the scenario by the kind of location it needs, using the environmental, topographic and population data shown on the map.",
+                    "question": "Classify each of the five power sources in the scenario by the kind of location it needs, using the environmental, topographic and population factors in the scenario.",
                     "verb": "CLASSIFY",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: A map shows the locations of a coal-fired station, a natural gas plant, a wind farm, a solar farm and a hydro-electric station in one region. Overlays show land elevation, rainfall, sunshine hours and population density across the same region.",
@@ -26563,7 +26563,7 @@
                     "question": "Describe the typical depth of earthquake foci at a divergent boundary and at a transform boundary, and the reason for each.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student has a table of earthquake locations for two plate boundaries, a mid-ocean ridge and a major strike-slip fault, and must describe the depth pattern at each.",
+                    "scenario": "Hypothetical: A student has a table of earthquake locations for two plate boundaries, a mid-ocean ridge and a major strike-slip fault, and must describe the depth pattern at each. The table gives focal depths of 3 to 12 km for the earthquakes at the mid-ocean ridge, and 4 to 15 km for those at the strike-slip fault.",
                     "markingCriteria": "4 marks: Describes the depth of earthquake foci at a divergent boundary and a transform boundary in detail, with accurate reasons linked to rock behaviour and plate motion\n3 marks: Describes the depth of foci at both boundaries, with some reason for each\n2 marks: Identifies shallow foci at one boundary, with a basic reason\n1 mark: Provides some relevant information about earthquake foci or plate boundaries",
                     "keywords": [
                       "earthquake foci",
