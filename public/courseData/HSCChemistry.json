@@ -16039,7 +16039,7 @@
                     "question": "Outline the qualitative and quantitative information the student should select from the table and the graph to answer the research question.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student is researching the effect of temperature on enzyme activity. The student has a text describing the optimum temperature, a table of measured rates, a graph of enzyme activity against temperature and a short video of an experiment.",
+                    "scenario": "Hypothetical: A student is researching the effect of temperature on enzyme activity. The student has a text describing the optimum temperature, a table of measured rates, a graph of enzyme activity against temperature and a short video of an experiment. The table gives the rate at each temperature: 20 °C, 1.2; 30 °C, 2.8; 40 °C, 4.6; 50 °C, 3.1; 60 °C, 0.9 (arbitrary units). The graph shows a curve that rises to a peak and then falls.",
                     "markingCriteria": "4 marks: Outlines the qualitative and quantitative information to select from the table and graph, and explains how each is checked against the other sources\n3 marks: Outlines the quantitative information in the table and the qualitative information in the graph\n2 marks: Identifies a table or graph as a source of information for the investigation\n1 mark: Provides some relevant information about the sources",
                     "keywords": [
                       "qualitative",
