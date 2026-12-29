@@ -2727,7 +2727,7 @@
                         "id": "prompt-sr1-11-buddhism-1-8-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Mahapajapati Gotami, the Buddha's aunt who had raised him, asked for ordination for women to join the Sangha. According to the Pali Vinaya, the Buddha first declined; after Ananda intervened on her behalf, he agreed, with conditions known as the Eight Garudhammas. The request is significant for the early formation of the Sangha in the first five years of the teaching. It made a female Sangha possible, a monastic order for women, and set a precedent for women's full participation in religious life. However, the conditions placed the bhikkhunis under the authority of the monks, which many Buddhists and scholars interpret as limiting women's independence. Buddhist traditions read these conditions differently: some present them as a pragmatic arrangement for a new community, while others treat them as evidence of subordination. The bhikkhuni order later lapsed in many Theravada countries, and debates about its revival continue. The request is therefore significant both as an opening for women's ordination and as a source of continuing debate about women's status in Buddhism.",
+                        "answer": "Mahapajapati Gotami, the Buddha's aunt who had raised him, asked for ordination for women to join the Sangha. According to some traditional texts, the Buddha first declined; after Ananda intervened on her behalf, he agreed, with conditions known as the Eight Garudhammas, whose origins scholars have questioned. The request is significant for the early formation of the Sangha in the first five years of the teaching. It made a female Sangha possible, a monastic order for women, and set a precedent for women's full participation in religious life. However, the conditions placed the bhikkhunis under the authority of the monks, which many Buddhists and scholars interpret as limiting women's independence. Buddhist traditions read these conditions differently: some present them as a pragmatic arrangement for a new community, while others treat them as evidence of subordination. The bhikkhuni order later lapsed in many Theravada countries, and debates about its revival continue. The request is therefore significant both as an opening for women's ordination and as a source of continuing debate about women's status in Buddhism.",
                         "feedback": "Sustained discussion of the request's significance for the early Sangha, with the conditions weighed and the differing interpretations named in neutral terms.",
                         "band": 5
                       },
@@ -14579,7 +14579,7 @@
                         "id": "prompt-sr1-11-islam-2-6-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Within the principal beliefs of Islam, Angels are created beings who worship God and carry out His commands. Jibril (Gabriel) is the angel who brought revelation to the prophets, including Muhammad, and so is central to the origin of the Qur’an. Another angel has a specific role: Israfil is the angel who will blow the trumpet to signal the Day of Judgement. The recording angels are believed to record every person’s deeds, so Muslims understand that their actions are written down and will be judged. Together these roles form part of Muslim belief about God’s justice and care.",
+                        "answer": "Within the principal beliefs of Islam, Angels are created beings who worship God and carry out His commands. Jibril (Gabriel) is the angel who brought revelation to the prophets, including Muhammad, and so is central to the origin of the Qur’an. Another angel has a specific role: Israfil is the angel who blows the trumpet at the end of this world and the start of the resurrection. The recording angels are believed to record every person’s deeds, so Muslims understand that their actions are written down and will be judged. Together these roles form part of Muslim belief about God’s justice and care.",
                         "feedback": "Meets the 4-mark row: several roles are outlined and explained, with accurate names and a link to Muslim belief about justice.",
                         "band": 2
                       },
@@ -21732,7 +21732,7 @@
                         "id": "prompt-sr1-12-buddhism-1-7-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Nagarjuna, usually dated to about 150 to 250 CE, is regarded as the founder of the Madhyamaka school of thought in Indian Buddhism. His main contribution to Buddhism was the teaching of emptiness, the view that all phenomena lack fixed, independent existence and arise through dependent origination. Nagarjuna's Middle Way avoids the extremes of eternal existence and complete non-existence, and his teaching of the two truths distinguishes conventional from ultimate reality. Madhyamaka thought influenced later Mahayana schools across Asia and is still studied by Buddhist monastics and scholars today.",
+                        "answer": "Nagarjuna, usually dated to about 150 to 250 CE, is a central figure in the Madhyamaka school of thought in Indian Buddhism. His main contribution to Buddhism was the teaching of emptiness, the view that all phenomena lack fixed, independent existence and arise through dependent origination. Nagarjuna's Middle Way avoids the extremes of eternal existence and complete non-existence, and his teaching of the two truths distinguishes conventional from ultimate reality. Madhyamaka thought influenced later Mahayana schools across Asia and is still studied by Buddhist monastics and scholars today.",
                         "feedback": "Meets the 4-mark row: a sound outline that names the figure, the school and the central teaching of emptiness, using accurate terms such as dependent origination.",
                         "band": 2
                       },
@@ -26890,7 +26890,7 @@
                     ],
                     "markerNotes": [
                       "Describe needs features with detail: the consecrated murti, the offerings such as arati and prasad, and the aim of darshan.",
-                      "Use terms accurately: murti is the consecrated image, and arati is the lamp offering."
+                      "Use terms accurately: murti is the image of the deity, pratishtha is the rite that invokes the deity into it, and arati is the lamp offering."
                     ],
                     "commonStudentErrors": [
                       "Confusing the murti, the consecrated image, with a generic statue.",
@@ -26902,7 +26902,7 @@
                         "id": "prompt-sr1-12-hinduism-1-10-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Temple worship, or puja, honours a deity whose murti, or consecrated image, is installed in the temple. Worshippers may offer flowers, water and incense, and perform arati, the waving of a lamp before the image. A bell is often rung to mark the start of worship and to draw attention to the deity. Darshan, the sight of the deity, is central, because adherents believe that seeing the image brings blessing. Afterwards, prasad, food that has been offered to the deity, is shared among worshippers as a sign of divine grace.",
+                        "answer": "Temple worship, or puja, honours a deity whose murti, or image, has been invoked through the murti pratishtha rite. Worshippers may offer flowers, water and incense, and perform arati, the waving of a lamp before the image. A bell is often rung to mark the start of worship and to draw attention to the deity. Darshan, the sight of the deity, is central, because adherents believe that seeing the image brings blessing. Afterwards, prasad, food that has been offered to the deity, is shared among worshippers as a sign of divine grace.",
                         "feedback": "Describes the image, the offerings and the purpose of darshan, with accurate terms and clear features.",
                         "band": 2
                       },

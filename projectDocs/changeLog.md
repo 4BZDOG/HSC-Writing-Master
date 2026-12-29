@@ -7,6 +7,11 @@
 
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Studies of Religion: remaining audit claims checked)
+
+- **Fixed (questions, DATA_VERSION 2.148.0).** Samples on Nagarjuna (no longer called the founder of Madhyamaka), the Eight Garudhammas (attributed to some traditional texts), murti (invoked through pratishtha, not consecrated), Israfil's trumpet role and two Isaiah lines were checked against opened pages and reworded.
+- **Confirmed.** Shahada and salat, the qiyas wine example, the Mishneh Torah's 14 books, Exodus 31:13, Isaiah 1:11 to 17, the Beatitudes in Matthew and Luke, the Akedah, the Eightfold Path grouping, Shankara's non-dual view, dana and israf.
+
 ## [Unreleased] - 2026-12-29 (Studies of Religion follow-up: samples checked against pages)
 
 - **Fixed (questions, DATA_VERSION 2.146.0).** Samples that could not be confirmed were reworded or shortened. The batch 04 census and migration sentence now uses the ABS 2021 finding that recent migration largely explains the growth of Islam. The Native Title sample now uses the NSW Parliament wording on continuing connection and no longer states the 1998 pastoral lease change, which no opened page supported. Quran 4:29 and 5:32 and Genesis 1:27, 2:15 and 1:28 were checked. Euthanasia and palliative care were checked against Catechism 2277 and 2279.
