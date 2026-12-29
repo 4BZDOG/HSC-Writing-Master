@@ -7,15 +7,33 @@
 
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Studies of Religion I and II: questions for every dot point)
+
+- **Added (questions, DATA_VERSION 2.143.0).** Studies of Religion I and II had no visible questions. Every dot point now has at least one exam-style question with a marking guide and samples, in two parts: a 3 to 4 mark question for the lower-tier verbs and a 5 to 6 mark question for the higher-tier verbs. The 48 dot points that had only hidden past-paper questions are covered, as are the 215 (SR1) and 275 (SR2) that had none. Each depth study has a 20-mark extended response, and Religion and peace has one (SR2).
+- **Added (questions).** Year 11 items link the P outcomes and Year 12 items the H outcomes, so each year's questions sit with its own outcomes. Question IDs are distinct across the two courses.
+- **Changed (questions, syllabus terms).** The keywords were limited to syllabus terms, and generic words such as "significance" and "model" were dropped where a more specific term is in the question or the dot point.
+- **Notes for review.** NESA's own dot point text has some spellings and punctuation that were kept verbatim, not corrected: "Nargajuna", "Duhkka", "haraam", "Hassidim", "Shamai", "AbuBakar", "Imam Al-Shafi", and a stray "devotion to:;" in SR1 Hinduism 1-1. Several historical dates and named texts were written from general knowledge, not from a NESA source, and need a subject-expert check before the next syllabus revision.
+- **Fact-checked.** The 101 riskiest Religion questions were checked against opened source pages and corrected or removed where a claim could not be confirmed. A random audit of 60 more questions found three wrong claims: a Soto Zen origin sentence (corrected in this round), and two NESA dot point texts ("Eternal Religion" and a Rav Kook name) kept verbatim for review.
+
+## [Unreleased] - 2026-12-29 (English fact-check: corrections to 22 AI-written questions)
+
+- **Fixed (questions, DATA_VERSION 2.142.0).** A web fact-check of the English questions merged in PRs 753, 756 and 757 (about 350 claims across 22 question patches) corrected details of the texts, characters, dates and context, and replaced quotations that could not be confirmed with paraphrases. Examples: Achebe's and Orwell's remarks, _Frankenstein_'s Justine and creature details, _Sorrows of Werter_ (not _Werther_), the glacier at Montanvert, a child narrator in _To Kill a Mockingbird_, and the Ewells' location. Some details remain unconfirmed and are listed in the pull request.
+- **Unchanged.** Marks, bands, command verbs and syllabus terms are unchanged; only wording in the answers, marker notes and stimuli was corrected.
+
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
 
 - **Added (Modern History, DATA_VERSION 2.140.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
 - **Changed (Modern History).** The affected options are Change in the modern world (Cultural Revolution to Tiananmen Square, Civil rights, the Burma struggle, the changing world order, the Nuclear Age, the Anti-Apartheid Movement), Peace and conflict (the Cold War, the Arab–Israeli conflict, Vietnam, Cambodia and Laos, the Gulf, Conflict in the Pacific and Conflict in Europe), the National studies options and Democracy and dictatorship 1919–1939, plus Historical concepts and skills.
 - **Not yet covered.** The Year 11 Preliminary dot points (237 of them, 209 with no question at all) are a later batch.
 
+## [Unreleased] - 2026-12-29 (Ancient History: source-based extended responses and a fact check)
+
+- **Changed (questions, DATA_VERSION 2.141.0).** The 59 Ancient societies 15-mark extended responses added in #755 (Minoan Crete, Han China, Athens under Pericles) are now source-based, as the paper sets them: each has a labelled hypothetical interpretation in its scenario, and the question asks the student to support the answer with reference to it. Their marking guides, keywords, marker notes and samples now use it.
+- **Fixed (questions).** The 4-mark revision questions and the 15-mark samples merged in #755 were checked against web sources. Dates, names, sites and text claims that could not be confirmed were removed or hedged, and some were corrected (for example the Han salt and iron monopoly date and the Mawangdui texts). The check used search results and page text where available; some claims rest on general knowledge and are noted in the PR.
+
 ## [Unreleased] - 2026-12-29 (Text gaps, last round: values added for the remaining visual questions)
 
-- **Fixed (questions, DATA_VERSION 2.139.0).** Six more app-written questions referred to a graph, table, flow chart, soil profile or aerial photograph whose values the scenario did not give. The scenarios now give the values in words: the enzyme rate table and its curve (Chemistry); the pendulum periods (Physics); the double-slit intensity values (Physics); the earthquake focal depths (Earth and Environmental Science); the pH readings, the flow description and the soil profile at site B (Earth and Environmental Science); and the household income and new-house counts (Geography, geo-232, which had stated its own answer). Marking criteria and samples were checked, and one sample now says "soil profile description". Past HSC questions and the Ancient History photograph questions are unchanged.
+- **Fixed (questions, DATA_VERSION 2.140.0).** Six more app-written questions referred to a graph, table, flow chart, soil profile or aerial photograph whose values the scenario did not give. The scenarios now give the values in words: the enzyme rate table and its curve (Chemistry); the pendulum periods (Physics); the double-slit intensity values (Physics); the earthquake focal depths (Earth and Environmental Science); the pH readings, the flow description and the soil profile at site B (Earth and Environmental Science); and the household income and new-house counts (Geography, geo-232, which had stated its own answer). Marking criteria and samples were checked, and one sample now says "soil profile description". Past HSC questions and the Ancient History photograph questions are unchanged.
 
 ## [Unreleased] - 2026-12-29 (Text gaps: questions that pointed to a missing table, diagram or data)
 
