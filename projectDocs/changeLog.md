@@ -2,9 +2,13 @@
 
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
 
-- **Added (Modern History, DATA_VERSION 2.136.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
+- **Added (Modern History, DATA_VERSION 2.137.0).** 444 new practice questions for the Year 12 dot points that had lost their visible questions when past HSC papers are hidden, and for the others that had no 25-mark question. Every Year 12 dot point now has a visible 25-mark extended response (a tier-5 verb: ASSESS, DISCUSS, JUSTIFY or EVALUATE) and a visible easier 4-mark revision question (DESCRIBE, OUTLINE or EXPLAIN). 254 are 25-mark and 190 are 4-mark. Past HSC questions are unchanged.
 - **Changed (Modern History).** The affected options are Change in the modern world (Cultural Revolution to Tiananmen Square, Civil rights, the Burma struggle, the changing world order, the Nuclear Age, the Anti-Apartheid Movement), Peace and conflict (the Cold War, the Arab–Israeli conflict, Vietnam, Cambodia and Laos, the Gulf, Conflict in the Pacific and Conflict in Europe), the National studies options and Democracy and dictatorship 1919–1939, plus Historical concepts and skills.
 - **Not yet covered.** The Year 11 Preliminary dot points (237 of them, 209 with no question at all) are a later batch.
+
+## [Unreleased] - 2026-12-29 (English EAL/D: first visible questions on four audited points)
+
+- **Added (questions, DATA_VERSION 2.135.0).** Two questions for each of four EAL/D Year 12 dot points that had no visible question: a 20-mark exam-length question and a 5-mark revision question, in Texts and Human Experiences (1.3 and 2.1), Language, Identity and Culture (1.1) and Close Study of Text (1.1). Each is set on a studied text the samples name, written in plain English for EAL/D students. Written by Haiku agents and reviewed for facts by a second Haiku agent.
 
 ## [Unreleased] - 2026-12-29 (English Standard: exam-length questions for eleven 15+ mark gaps)
 
