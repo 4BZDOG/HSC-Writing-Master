@@ -1661,7 +1661,7 @@
                     "question": "Describe the difference between qualitative information and quantitative information, and give one example of each from the tables, graphs or databases a student might use.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: A student is researching alkanes for an assignment. The resources include a table of boiling points, a graph of boiling point against chain length, a database entry and a short text describing how alkanes are used as fuels.",
+                    "scenario": "Hypothetical: A student is researching alkanes for an assignment. The resources include a table of boiling points (pentane 36 °C and hexane 69 °C), a graph of boiling point against chain length, a database entry and a short text describing how alkanes are used as fuels.",
                     "markingCriteria": "3 marks: Describes the difference between qualitative and quantitative information and gives an accurate example of each from the resources\n2 marks: Describes the difference between qualitative and quantitative information in general terms\n1 mark: Identifies an example of qualitative or quantitative information",
                     "keywords": [
                       "qualitative information",
@@ -6823,7 +6823,7 @@
                     "question": "Describe the trend in atomic radii across Period 3 from sodium to chlorine, using the data provided.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: A student is given a table of data for the elements from sodium to chlorine. The atomic radii fall steadily from left to right across the period.",
+                    "scenario": "Hypothetical: A student is given a table of data for the elements from sodium to chlorine, with atomic radii in picometres (pm): sodium 186, magnesium 160, aluminium 143, silicon 118, phosphorus 110, sulfur 103 and chlorine 99.",
                     "markingCriteria": "3 marks: Describes the decreasing trend in atomic radii across Period 3 and explains it using the increasing nuclear charge and the same outer shell\n2 marks: Describes the decreasing trend in atomic radii across Period 3 from the data\n1 mark: Provides some relevant information about atomic radii",
                     "keywords": [
                       "trends",
@@ -16039,7 +16039,7 @@
                     "question": "Outline the qualitative and quantitative information the student should select from the table and the graph to answer the research question.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "scenario": "Hypothetical: A student is researching the effect of temperature on enzyme activity. The student has a text describing the optimum temperature, a table of measured rates, a graph of enzyme activity against temperature and a short video of an experiment.",
+                    "scenario": "Hypothetical: A student is researching the effect of temperature on enzyme activity. The student has a text describing the optimum temperature, a table of measured rates, a graph of enzyme activity against temperature and a short video of an experiment. The table gives the rate at each temperature: 20 °C, 1.2; 30 °C, 2.8; 40 °C, 4.6; 50 °C, 3.1; 60 °C, 0.9 (arbitrary units). The graph shows a curve that rises to a peak and then falls.",
                     "markingCriteria": "4 marks: Outlines the qualitative and quantitative information to select from the table and graph, and explains how each is checked against the other sources\n3 marks: Outlines the quantitative information in the table and the qualitative information in the graph\n2 marks: Identifies a table or graph as a source of information for the investigation\n1 mark: Provides some relevant information about the sources",
                     "keywords": [
                       "qualitative",
@@ -16093,7 +16093,7 @@
                     "question": "Analyse the flow chart, table, multimedia resource and database to select the qualitative and quantitative information the student needs, and identify where the sources conflict.",
                     "verb": "ANALYSE",
                     "totalMarks": 5,
-                    "scenario": "Hypothetical: A student is given a flow chart of a process for producing a salt, a multimedia presentation with a voiceover that states a yield, a table of masses from the laboratory and a database entry that gives the same yield in a different unit.",
+                    "scenario": "Hypothetical: A student is given a flow chart of a process for producing a salt, a multimedia presentation with a voiceover that states a yield of 82 per cent, a table of masses from the laboratory (theoretical mass 20.0 g, actual mass 16.4 g) and a database entry that gives the same yield as 0.82, a fraction, rather than a percentage.",
                     "markingCriteria": "5 marks: Analyses the flow chart, table, multimedia resource and database to select qualitative and quantitative information, identifying the conflict between sources and how it should be resolved\n4 marks: Analyses the sources and selects relevant quantitative information, with some identification of a conflict between sources\n3 marks: Explains which information comes from each source, with some reference to quantitative information\n2 marks: Identifies the flow chart or table as a source of information\n1 mark: Provides some relevant information about the sources",
                     "keywords": [
                       "flow chart",
@@ -26291,7 +26291,7 @@
                     "question": "Compare the conductivity graphs obtained when sodium hydroxide is added to hydrochloric acid and to ethanoic acid of the same concentration, referring to the ions present.",
                     "verb": "COMPARE",
                     "totalMarks": 6,
-                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "scenario": "Hypothetical: A student adds sodium hydroxide solution to 25 mL of 0.1 mol/L hydrochloric acid, and separately to 25 mL of 0.1 mol/L ethanoic acid, while recording conductivity. With hydrochloric acid, conductivity falls sharply until the equivalence point and then rises steeply. With ethanoic acid, conductivity starts low and rises gradually up to the equivalence point, then rises steeply.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
                     "markingCriteria": "6 marks: Compares the shape of both graphs before and after the equivalence point and explains them using ions\n5 marks: Compares the topic thoroughly, with clear links and relevant examples\n4 marks: Compares the topic soundly, with some links and examples\n3 marks: Explains relevant features with limited links\n2 marks: Describes relevant features\n1 mark: Provides some relevant information",
                     "keywords": [
                       "conductivity graph",
@@ -27931,7 +27931,7 @@
                     "question": "Describe the trend in boiling point as the chain length of straight-chain hydrocarbons increases from methane to octane.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: A student's secondary-source table lists boiling points for the straight-chain alkanes from methane to octane, and the student is asked to describe the pattern shown.",
+                    "scenario": "Hypothetical: A student reads a secondary source that gives the boiling points of the straight-chain alkanes from methane to octane, in degrees Celsius: methane -162, ethane -89, propane -42, butane 0, pentane 36, hexane 69, heptane 98 and octane 126. The student is asked to describe the pattern shown.",
                     "markingCriteria": "3 marks: Describes the trend of increasing boiling point with chain length, and explains it through stronger London dispersion forces from larger molecules\n2 marks: Describes the trend in general terms, without explaining the intermolecular forces\n1 mark: Identifies that boiling point increases with chain length",
                     "keywords": [
                       "boiling point",
@@ -27960,7 +27960,7 @@
                         "id": "prompt-chem-12-organic-chemistry-1-9-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Boiling point increases steadily as the chain length of the straight-chain hydrocarbons increases from methane to octane. Longer molecules have more electrons and a larger surface area, so the London dispersion forces between them are stronger and more energy is needed to separate them. The trend is therefore a rise in boiling point with each additional carbon atom, which the table would show clearly.",
+                        "answer": "Boiling point increases steadily as the chain length of the straight-chain hydrocarbons increases from methane to octane. Longer molecules have more electrons and a larger surface area, so the London dispersion forces between them are stronger and more energy is needed to separate them. The trend is therefore a rise in boiling point with each additional carbon atom, which these values show clearly.",
                         "feedback": "Meets the 3-mark row by describing the trend and explaining it through stronger London dispersion forces from larger molecules.",
                         "band": 2
                       },
@@ -27987,7 +27987,7 @@
                     "question": "Analyse the relationship between boiling point and chain length for straight-chain hydrocarbons from methane to octane, explaining how the increase in London dispersion forces accounts for why the early members are gases at room temperature and the longer members are liquids.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "scenario": "Hypothetical: A secondary-source graph plots boiling point against the number of carbon atoms for straight-chain hydrocarbons from methane to octane. A student is asked to explain what the graph shows about the physical state of each hydrocarbon at room temperature.",
+                    "scenario": "Hypothetical: A secondary-source graph plots boiling point against the number of carbon atoms for straight-chain hydrocarbons from methane to octane. Its points are approximately: methane -162, ethane -89, propane -42, butane 0, pentane 36, hexane 69, heptane 98 and octane 126 degrees Celsius. A student is asked to explain what the graph shows about the physical state of each hydrocarbon at room temperature.",
                     "markingCriteria": "6 marks: Analyses the relationship, explaining that increasing dispersion forces with chain length raise the boiling point, and uses this to explain why the early members are gases and the longer members are liquids at room temperature\n5 marks: Analyses the trend with a sound explanation of dispersion forces, and relates the boiling points to physical state, with limited reference to the cause\n4 marks: Describes the relationship between boiling point and chain length, with some explanation of the physical states at room temperature\n3 marks: Identifies that boiling point increases with chain length, with limited explanation of the physical state\n2 marks: Identifies that some hydrocarbons are gases at room temperature, without linking this to boiling point\n1 mark: Identifies that methane is a gas at room temperature",
                     "keywords": [
                       "boiling point",
@@ -29690,7 +29690,7 @@
                     "question": "Analyse the relationship between the enthalpy of combustion and chain length for the alcohols from methanol to octan-1-ol, using the bonds broken and formed during complete combustion.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "scenario": "Hypothetical: A teacher shows a Year 12 class a table of enthalpies of combustion, all measured per mole, for the alcohols from methanol to octan-1-ol. Students use the pattern in the table to draw a conclusion about molecular structure.",
+                    "scenario": "Hypothetical: A teacher gives a Year 12 class these rounded hypothetical values for the enthalpy of combustion per mole of each alcohol, from methanol to octan-1-ol (kJ per mol): methanol -730, ethanol -1370, propan-1-ol -2020, butan-1-ol -2680, pentan-1-ol -3330, hexan-1-ol -3980, heptan-1-ol -4640 and octan-1-ol -5290. Students use the pattern in these values to draw a conclusion about molecular structure.",
                     "markingCriteria": "6 marks: Analyses the relationship, showing that the enthalpy of combustion becomes more negative with each added CH2 group, and links this to the greater number of bonds broken and formed during complete combustion, with the energy compared per mole\n5 marks: Analyses the trend in enthalpy of combustion with chain length, linking it to the bonds broken and formed during complete combustion\n4 marks: Describes the trend in enthalpy of combustion with chain length, with some reference to bonds\n3 marks: Describes the trend in enthalpy of combustion accurately, without reference to bonds\n2 marks: Identifies that the enthalpy of combustion changes with chain length\n1 mark: Provides some relevant information about alcohols",
                     "keywords": [
                       "enthalpy of combustion",

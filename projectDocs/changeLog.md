@@ -2,8 +2,16 @@
 
 ## [Unreleased] - 2026-12-29 (Ancient History: source-based extended responses and a fact check)
 
-- **Changed (questions, DATA_VERSION 2.138.0).** The 59 Ancient societies 15-mark extended responses added in #755 (Minoan Crete, Han China, Athens under Pericles) are now source-based, as the paper sets them: each has a labelled hypothetical interpretation in its scenario, and the question asks the student to support the answer with reference to it. Their marking guides, keywords, marker notes and samples now use it.
+- **Changed (questions, DATA_VERSION 2.140.0).** The 59 Ancient societies 15-mark extended responses added in #755 (Minoan Crete, Han China, Athens under Pericles) are now source-based, as the paper sets them: each has a labelled hypothetical interpretation in its scenario, and the question asks the student to support the answer with reference to it. Their marking guides, keywords, marker notes and samples now use it.
 - **Fixed (questions).** The 4-mark revision questions and the 15-mark samples merged in #755 were checked against web sources. Dates, names, sites and text claims that could not be confirmed were removed or hedged, and some were corrected (for example the Han salt and iron monopoly date and the Mawangdui texts). The check used search results and page text where available; some claims rest on general knowledge and are noted in the PR.
+
+## [Unreleased] - 2026-12-29 (Text gaps, last round: values added for the remaining visual questions)
+
+- **Fixed (questions, DATA_VERSION 2.139.0).** Six more app-written questions referred to a graph, table, flow chart, soil profile or aerial photograph whose values the scenario did not give. The scenarios now give the values in words: the enzyme rate table and its curve (Chemistry); the pendulum periods (Physics); the double-slit intensity values (Physics); the earthquake focal depths (Earth and Environmental Science); the pH readings, the flow description and the soil profile at site B (Earth and Environmental Science); and the household income and new-house counts (Geography, geo-232, which had stated its own answer). Marking criteria and samples were checked, and one sample now says "soil profile description". Past HSC questions and the Ancient History photograph questions are unchanged.
+
+## [Unreleased] - 2026-12-29 (Text gaps: questions that pointed to a missing table, diagram or data)
+
+- **Fixed (questions, DATA_VERSION 2.138.0).** 17 app-written questions referred to a table, a diagram, a graph or "the data" that their scenario never gave, or asked for a number it did not supply. The scenarios now give the values in words, or the question now uses only what the scenario gives. Changed: boiling points for the alkanes and enthalpies of combustion for the alcohols (both marked hypothetical); the Biology leaf question (no diagram); the Biology seed-soaking and biodiversity questions; the Economics sector and public-transport questions (the market quantity was dropped, as the figure does not show it); and a Geography nitrate question (three sites, values given). Marking criteria and samples were checked against the changed values. Past HSC questions are unchanged.
 
 ## [Unreleased] - 2026-12-29 (HSC-style figures for app-written questions)
 

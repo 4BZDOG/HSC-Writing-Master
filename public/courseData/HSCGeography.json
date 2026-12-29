@@ -3974,8 +3974,8 @@
                         "id": "sa-geo-65-1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The recommended action is for the council to fund a vegetated buffer strip between the golf course and Lark Creek this year. The class's investigation and Table 3 both point to nitrate runoff below the golf course, so the evidence identifies that runoff as the most direct source of the nitrate levels. A buffer strip filters runoff before it enters the water, which targets the cause rather than its symptoms. The trade-off is the cost of the works and the land the golf course or council would need to set aside, and with a limited budget this must be weighed against the benefit to the creek. To judge success, the council should monitor nitrate levels at the four sampling sites, comparing them with the baseline from this investigation and reporting the results publicly each year. This is the most appropriate single action because it addresses the identified source and can be measured. If monitoring shows no fall in nitrate levels after two years, the council should review the design of the strip, a step that should be built into the plan from the start.",
-                        "feedback": "One specific action, justified with evidence from Table 3 and the investigation, weighed against a trade-off, and paired with a monitoring plan and a review step. The public reporting step shows the evaluation carries into the council's accountability.",
+                        "answer": "The recommended action is for the council to fund a vegetated buffer strip between the golf course and Lark Creek this year. The class's investigation points to nitrate runoff below the golf course, where nitrate rose from 1.2 mg/L upstream to 9.4 mg/L, so the evidence identifies that runoff as the most direct source of the nitrate levels. A buffer strip filters runoff before it enters the water, which targets the cause rather than its symptoms. The trade-off is the cost of the works and the land the golf course or council would need to set aside, and with a limited budget this must be weighed against the benefit to the creek. To judge success, the council should monitor nitrate levels at the three sampling sites, comparing them with the baseline from this investigation and reporting the results publicly each year. This is the most appropriate single action because it addresses the identified source and can be measured. If monitoring shows no fall in nitrate levels after two years, the council should review the design of the strip, a step that should be built into the plan from the start.",
+                        "feedback": "One specific action, justified with evidence from the investigation's nitrate results, weighed against a trade-off, and paired with a monitoring plan and a review step. The public reporting step shows the evaluation carries into the council's accountability.",
                         "band": 5
                       },
                       {
@@ -3995,7 +3995,7 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: The class's investigation and Table 3 both point to nitrate runoff below a golf course (hypothetical) in the Lark Creek catchment. The council has a limited budget and must choose one action to fund this year."
+                    "scenario": "Hypothetical: The class's investigation found nitrate runoff below a golf course (hypothetical) in the Lark Creek catchment. Nitrate concentrations were 1.2 mg/L upstream of the golf course, 9.4 mg/L below it and 4.1 mg/L at the creek mouth. The council has a limited budget and must choose one action to fund this year."
                   }
                 ]
               },
@@ -13768,7 +13768,7 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: pair of visual representations of the same suburb: an aerial photograph showing a cluster of new housing near a creek, and a choropleth map of household income by block, with the highest-income blocks near the creek."
+                    "scenario": "Hypothetical: An aerial photograph and a choropleth map show the same suburb. The photograph shows the creek running through the suburb and 24 houses built since 2020, shown by their bright roofs. Of these 24 new houses, 19 lie within 300 m of the creek. The choropleth map shows median household income by block. Blocks within 300 m of the creek have median incomes of $140,000 to $160,000, and blocks further away have $80,000 to $95,000."
                   },
                   {
                     "id": "prompt-geo-233",
