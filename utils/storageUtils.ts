@@ -243,7 +243,8 @@ import {
 // 2.144.0: Ancient History questions checked against web pages: dates that sources dispute reworded by reign, and unsupported claims corrected, generalised or removed in the 118 Minoan Crete, Han China and Athens questions.
 // 2.145.0: English questions reworded where a detail could not be confirmed against a source, and the Commissioner's line in the Things Fall Apart question corrected to the novel's wording.
 // 2.146.0: Re-checked Studies of Religion I and II samples against opened pages: sourced census, migration and Quran wording, removed unconfirmed specifics, and corrected RFDS and NSW Ecumenical Council details.
-export const DATA_VERSION = '2.146.0';
+// 2.147.0: Checked Studies of Religion samples on Nagarjuna, the Garudhammas, murti, Israfil and two Isaiah lines against opened pages, and reworded the unconfirmed details.
+export const DATA_VERSION = '2.147.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
