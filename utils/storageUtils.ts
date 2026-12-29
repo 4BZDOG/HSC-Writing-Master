@@ -229,7 +229,8 @@ import {
 // 2.130.0: 6 AI-written Biology questions for the last dot points left empty by hiding past HSC questions.
 // 2.131.0: 36 more AI-written Modern History questions for dot points left empty by hiding past HSC questions.
 // 2.132.0: 38 AI-written Ancient History questions for dot points left empty by hiding past HSC questions.
-export const DATA_VERSION = '2.132.0';
+// 2.133.0: HSC-style figures for app-written questions in Biology, Chemistry, Physics, Earth and Environmental Science, Geography and Economics (57 figures, scripts/figures).
+export const DATA_VERSION = '2.133.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

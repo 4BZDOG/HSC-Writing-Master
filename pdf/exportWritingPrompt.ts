@@ -219,8 +219,49 @@ export interface SheetPrinter {
   role: 'student' | 'teacher';
 }
 
+/**
+ * A figure shipped with the question (`scenarioImage.src`), read as a PNG data URL so
+ * it can be drawn after the scenario. `width` and `height` are its pixel size.
+ */
+export interface PromptFigure {
+  dataUrl: string;
+  width: number;
+  height: number;
+  alt?: string;
+}
+
+/**
+ * Reads a shipped figure for printing. Resolves to undefined when the prompt has no
+ * shipped figure or the file cannot be read, so the sheet still prints as text.
+ */
+export const loadPromptFigure = async (
+  ref: { src?: string; alt?: string } | undefined
+): Promise<PromptFigure | undefined> => {
+  if (!ref?.src) return undefined;
+  try {
+    const url = `${import.meta.env.BASE_URL}${ref.src.replace(/^\/+/, '')}`;
+    const response = await fetch(url);
+    if (!response.ok) return undefined;
+    const blob = await response.blob();
+    const dataUrl = await new Promise<string>((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(String(reader.result));
+      reader.onerror = () => reject(reader.error);
+      reader.readAsDataURL(blob);
+    });
+    const bitmap = await createImageBitmap(blob);
+    const { width, height } = bitmap;
+    bitmap.close();
+    return { dataUrl, width, height, alt: ref.alt };
+  } catch {
+    return undefined;
+  }
+};
+
 export interface ExportWritingPromptOptions {
   prompt: PromptForSheet;
+  /** A figure shipped with the question, drawn after the scenario. See `loadPromptFigure`. */
+  figure?: PromptFigure;
   /** The course the question belongs to, e.g. "Software Engineering". */
   course?: string;
   /** The course's syllabus year when it is not the Year 12 default, e.g. "Year 11". */
@@ -420,7 +461,7 @@ export const exportWritingPromptPdf = async (
   const progress: ProgressFn = opts.onProgress ?? (() => {});
   const pageSize: PageSizeName = opts.pageSize ?? 'a4';
   const showFields = opts.showFields ?? true;
-  const { prompt } = opts;
+  const { prompt, figure } = opts;
 
   progress(0.05, 'Loading PDF engine…');
   let JsPDF;
@@ -1288,6 +1329,16 @@ export const exportWritingPromptPdf = async (
       y += 5;
       label('SCENARIO');
       flow(scenario, { fontPt: 10, style: 'normal', color: INK, factor: 1.4 });
+    }
+    // A shipped figure is the stimulus: it sits under the scenario, centred, and moves to
+    // a new page rather than split. Its size is capped so the response space keeps room.
+    if (figure && figure.width > 0 && figure.height > 0) {
+      y += 3;
+      const figW = Math.min(width * 0.8, 80 * (figure.width / figure.height));
+      const figH = figW * (figure.height / figure.width);
+      if (bottom - y < figH) newPage();
+      doc.addImage(figure.dataUrl, 'PNG', left + (width - figW) / 2, y, figW, figH);
+      y += figH + 4;
     }
 
     y += 5;

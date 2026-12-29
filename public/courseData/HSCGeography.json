@@ -498,7 +498,13 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: A weather station at Marlow Point has recorded annual mean temperature for 70 years. The graph shows a generally rising trend, a spread of values between the warmest and coolest years, and a few unusually warm years that stand apart from the trend. The station and its dataset are hypothetical."
+                    "scenario": "Hypothetical: A weather station at Marlow Point has recorded annual mean temperature for 70 years. The graph shows a generally rising trend, a spread of values between the warmest and coolest years, and a few unusually warm years that stand apart from the trend. The station and its dataset are hypothetical.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-3",
+                      "alt": "Line graph of annual mean temperature against year over 70 years, with the yearly values rising gradually overall, varying around that rise, and a few points standing well above the rest. Neither axis has numbers.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-3.png"
+                    }
                   },
                   {
                     "id": "prompt-geo-4",
@@ -552,7 +558,13 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: The Marlow Point graph plots two series over the same years: annual mean temperature and atmospheric carbon dioxide concentration in parts per million. The values plotted are:\n\n| Year | Annual mean temperature (°C) | Carbon dioxide (ppm) |\n| --- | --- | --- |\n| 1975 | 13.6 | 331 |\n| 1990 | 13.9 | 354 |\n| 2005 | 14.3 | 380 |\n| 2020 | 14.6 | 414 |\n| 2024 | 14.8 | 424 |\n\nThis graph is hypothetical and does not come from a real station."
+                    "scenario": "Hypothetical: The Marlow Point graph plots two series over the same years: annual mean temperature and atmospheric carbon dioxide concentration in parts per million. The values plotted are:\n\n| Year | Annual mean temperature (°C) | Carbon dioxide (ppm) |\n| --- | --- | --- |\n| 1975 | 13.6 | 331 |\n| 1990 | 13.9 | 354 |\n| 2005 | 14.3 | 380 |\n| 2020 | 14.6 | 414 |\n| 2024 | 14.8 | 424 |\n\nThis graph is hypothetical and does not come from a real station.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-4",
+                      "alt": "Graph of annual mean temperature (solid line with circles, left axis) and carbon dioxide concentration (dashed line with squares, right axis) plotted against year from 1975 to 2024, with a key identifying each line.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-4.png"
+                    }
                   }
                 ]
               },
@@ -9733,7 +9745,13 @@
                         "band": 2
                       }
                     ],
-                    "scenario": "Hypothetical: A cross-section of the hypothetical Kestrel Gorge is drawn with a vertical exaggeration of 5, so its vertical scale is five times larger than its horizontal scale, and a school geography class is using it to compare valley sides."
+                    "scenario": "Hypothetical: A cross-section of the hypothetical Kestrel Gorge is drawn with a vertical exaggeration of 5, so its vertical scale is five times larger than its horizontal scale, and a school geography class is using it to compare valley sides.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-163",
+                      "alt": "Cross-section of a valley with a narrow floor at the base and valley sides rising to a ridge top on each side; the distance and elevation axes are labelled but have no numbers.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-163.png"
+                    }
                   }
                 ]
               },
@@ -9897,7 +9915,13 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: topographic map extract, not a real map. Contour lines are drawn at a 20 m interval. Point A lies on the 300 m contour and point B lies on the 240 m contour, on a slope that falls towards the north-west. A river rises near the 400 m contour in the north-east of the extract and flows across the contour lines towards the south-west corner."
+                    "scenario": "Hypothetical: topographic map extract, not a real map. Contour lines are drawn at a 20 m interval. Point A lies on the 300 m contour and point B lies on the 240 m contour, on a slope that falls towards the north-west. A river rises near the 400 m contour in the north-east of the extract and flows across the contour lines towards the south-west corner.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-166",
+                      "alt": "Topographic map extract with contour lines at 20 metre intervals, labelled with their heights, a thick river line, a north arrow, and points A and B marked on contour lines.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-166.png"
+                    }
                   },
                   {
                     "id": "prompt-geo-167",
@@ -10287,7 +10311,13 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: choropleth map of six zones, not a real map. Zones of higher density are shaded darker. The darkest zones are small inner-urban zones of about 2 square kilometres each, and the lightest zones are large rural zones of about 40 square kilometres each. The remaining zones are shaded in intermediate tones between these two extremes."
+                    "scenario": "Hypothetical: choropleth map of six zones, not a real map. Zones of higher density are shaded darker. The darkest zones are small inner-urban zones of about 2 square kilometres each, and the lightest zones are large rural zones of about 40 square kilometres each. The remaining zones are shaded in intermediate tones between these two extremes.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-173",
+                      "alt": "Choropleth map of six zones shaded in grey tones, with two small central zones shaded darkest and two large outer zones shaded lightest, and a shading key running from lower to higher density.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-173.png"
+                    }
                   }
                 ]
               },
@@ -10338,7 +10368,13 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: synoptic chart for one morning, not a real forecast. A low-pressure centre of 996 hPa lies off the south-east coast, having deepened from 1000 hPa on the previous morning's chart. Isobars are drawn at 4 hPa intervals. The isobars are widely spaced in the west of the map, where the pressure is about 1024 hPa, and closely spaced along the south-east coast between the low-pressure centre and a cold front."
+                    "scenario": "Hypothetical: synoptic chart for one morning, not a real forecast. A low-pressure centre of 996 hPa lies off the south-east coast, having deepened from 1000 hPa on the previous morning's chart. Isobars are drawn at 4 hPa intervals. The isobars are widely spaced in the west of the map, where the pressure is about 1024 hPa, and closely spaced along the south-east coast between the low-pressure centre and a cold front.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-174",
+                      "alt": "Synoptic chart of isobars at 4 hPa intervals, with a low-pressure centre marked L off a coast to the south-east, a cold front drawn with triangles, the sea shaded and the land to the north-west unshaded.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-174.png"
+                    }
                   },
                   {
                     "id": "prompt-geo-175",
@@ -11875,7 +11911,13 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: scatter graph, not real data. Each point represents one quadrat along the creek reserve. The horizontal axis shows distance from the car park in metres (0 to 600 metres) and the vertical axis shows litter items per quadrat (0 to 30). The points fall in a band that slopes steeply downwards from the top left to the bottom right, with only a few points lying outside the band."
+                    "scenario": "Hypothetical: scatter graph, not real data. Each point represents one quadrat along the creek reserve. The horizontal axis shows distance from the car park in metres (0 to 600 metres) and the vertical axis shows litter items per quadrat (0 to 30). The points fall in a band that slopes steeply downwards from the top left to the bottom right, with only a few points lying outside the band.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-200",
+                      "alt": "Scatter graph of litter items per quadrat against distance from the car park, from 0 to 600 metres, with points forming a band that slopes downwards from the top left to the bottom right and a few points lying outside the band.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-200.png"
+                    }
                   },
                   {
                     "id": "prompt-geo-201",
@@ -13382,7 +13424,13 @@
                         "band": 1
                       }
                     ],
-                    "scenario": "Hypothetical: Two hypothetical Landsat-style satellite images of a shallow lake, taken 20 years apart at the same time of year. In the earlier image the water covers the whole basin. In the later image the water's edge has retreated about 1.5 kilometres from the north shore, and a band of wetland vegetation covers part of the exposed lake bed."
+                    "scenario": "Hypothetical: Two hypothetical Landsat-style satellite images of a shallow lake, taken 20 years apart at the same time of year. In the earlier image the water covers the whole basin. In the later image the water's edge has retreated about 1.5 kilometres from the north shore, and a band of wetland vegetation covers part of the exposed lake bed.",
+                    "scenarioImage": {
+                      "id": "prompt-geo-226",
+                      "alt": "Two schematic satellite-style images of a shallow lake side by side, labelled Earlier and Later, each showing shaded water, with a hatched band in the later image and a north arrow beside it.",
+                      "updatedAt": 0,
+                      "src": "courseData/images/geo-fig-226.png"
+                    }
                   },
                   {
                     "id": "prompt-geo-227",

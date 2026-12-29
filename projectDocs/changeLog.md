@@ -1,5 +1,13 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (HSC-style figures for app-written questions)
+
+- **Added (figures).** 57 original HSC-style figures for app-written questions that refer to a graph, spectrum, energy profile, circuit, map, pyramid or diagram: Biology 1, Chemistry 9, Physics 25, Earth and Environmental Science 4, Geography 8, Economics 10. They are black line art on white, drawn in matplotlib (`scripts/figures/`, rules in `STYLE.md`), and attached as `scenarioImage.src` under `public/courseData/images/`. Each is checked against its scenario, and skipped prompts are listed with reasons in each course module.
+- **Changed (question card).** A figure shipped with a question opens first, with the text one tap away. Images from the device keep the text-first order.
+- **Changed (printing).** A shipped figure is drawn on the printed writing prompt, under the scenario, centred and kept on one page (`pdf/exportWritingPrompt.ts`). A figure that cannot be read leaves the sheet as text.
+- **Added (checks).** `scripts/attachFigures.mjs --check` and `tests/unit/shippedFigures.test.ts` hold every manifest figure to its prompt, its file and the size limits.
+- **Changed (DATA_VERSION 2.133.0).** Adds the figures and their attachments to the shipped library.
+
 ## [Unreleased] - 2026-12-24 (Content Audit Studio: one standard, one Fix, and a panel to read a question in)
 
 - **Added (question standard).** What a question must do is written once (`utils/questionStandard.ts`) and goes into every AI prompt that writes, checks or rewords one. The rules were in four documents and no prompt had them, so the quality check scored a bare question on the model's own taste. It now sees the question's course, dot point, outcomes, scenario and marks, and its score has a stated scale: under 75 breaks at least one rule.

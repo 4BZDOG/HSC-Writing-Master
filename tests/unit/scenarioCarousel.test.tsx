@@ -97,6 +97,23 @@ describe('ScenarioCarousel', () => {
     expect(screen.getByRole('button', { name: /text/i }).getAttribute('aria-pressed')).toBe('true');
   });
 
+  it('opens a shipped figure first, with the text one tap away', async () => {
+    render(
+      <ScenarioCarousel
+        scenarioText="The graph shows the concentration over time."
+        scenarioImage={makeImageRef({ alt: 'Concentration against time', src: 'courseData/images/chem-fig-test.png' })}
+        keywords={[]}
+        verb={'DESCRIBE' as PromptVerb}
+        fontSize={18}
+      />
+    );
+
+    await waitFor(() => expect(screen.getByAltText('Concentration against time')).toBeTruthy());
+    expect(screen.queryByText(/concentration over time/i)).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: /text/i }));
+    expect(screen.getByText(/concentration over time/i)).toBeTruthy();
+  });
+
   it('shows an unavailable message if the image failed to load', async () => {
     mockLoadScenarioImage.mockResolvedValue(null);
 
