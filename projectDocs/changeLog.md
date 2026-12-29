@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 1)
+
+- **Checked (questions, DATA_VERSION 2.150.0).** The first 50 of the 353 Year 12 questions from #758 that #764 did not replace (25-mark essays and 4-mark revision questions) were checked against web pages opened with WebFetch. Each unconfirmed date, figure, name or attributed view was corrected to what the page says, or removed. 47 of the 50 questions changed.
+- **Not yet checked.** The other batches of the 353 questions, and the Year 11 questions (on hold).
+
 ## [Unreleased] - 2026-12-29 (Studies of Religion: Isaiah and Amos sample lengthened)
 
 - **Fixed (questions, DATA_VERSION 2.149.0).** A 4-mark Judaism sample on Isaiah and Amos was 51 words, below the 80-word minimum. It is rewritten on Amos 5:21 to 24 and Isaiah 1:11 to 17, both checked against the ESV text, at 98 words.
