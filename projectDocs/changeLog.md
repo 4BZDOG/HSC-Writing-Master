@@ -7,6 +7,16 @@
 
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Studies of Religion follow-up: samples checked against pages)
+
+- **Fixed (questions, DATA_VERSION 2.146.0).** Samples that could not be confirmed were reworded or shortened. The batch 04 census and migration sentence now uses the ABS 2021 finding that recent migration largely explains the growth of Islam. The Native Title sample now uses the NSW Parliament wording on continuing connection and no longer states the 1998 pastoral lease change, which no opened page supported. Quran 4:29 and 5:32 and Genesis 1:27, 2:15 and 1:28 were checked. Euthanasia and palliative care were checked against Catechism 2277 and 2279.
+- **Corrected.** The Royal Flying Doctor Service was renamed the Flying Doctor Service in 1942 and given the Royal title in 1955. Coptic and prayer-vigil details about the NSW Ecumenical Council were removed. Rational Humanism is described by its own reason, logic and evidence, not a split from Scientific Humanism.
+- **Kept verbatim.** NESA's dot point text, including "Eternal Religion" and the typos.
+
+## [Unreleased] - 2026-12-29 (English fact-check, second pass: details re-checked against sources)
+
+- **Fixed (questions, DATA_VERSION 2.145.0).** The details left unconfirmed by the first fact-check were re-checked against web pages. The Commissioner's remark in _Things Fall Apart_ is now the novel's "a reasonable paragraph" rather than "an interesting chapter". The clansmen's refusal and the messengers taking the body down are stated as the text gives them, with no claim about the Oracle's decree. The manager in _Heart of Darkness_ is described by his concern for Kurtz, not for ivory. Orwell is described by his socialist commitments, not as a "democratic socialist". The Finch family's standing and the _Macbeth_ kinship line were checked; the blanket scene in _To Kill a Mockingbird_ could not be confirmed, so the sample now names Boo's rescue of Jem and Scout on Halloween night.
+
 ## [Unreleased] - 2026-12-29 (Studies of Religion I and II: questions for every dot point)
 
 - **Added (questions, DATA_VERSION 2.143.0).** Studies of Religion I and II had no visible questions. Every dot point now has at least one exam-style question with a marking guide and samples, in two parts: a 3 to 4 mark question for the lower-tier verbs and a 5 to 6 mark question for the higher-tier verbs. The 48 dot points that had only hidden past-paper questions are covered, as are the 215 (SR1) and 275 (SR2) that had none. Each depth study has a 20-mark extended response, and Religion and peace has one (SR2).
