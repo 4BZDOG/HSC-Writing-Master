@@ -1,5 +1,8 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (English fact-check, second pass: details re-checked against sources)
+
+- **Fixed (questions, DATA_VERSION 2.145.0).** The details left unconfirmed by the first fact-check were re-checked against web pages. The Commissioner's remark in *Things Fall Apart* is now the novel's "a reasonable paragraph" rather than "an interesting chapter". The clansmen's refusal and the messengers taking the body down are stated as the text gives them, with no claim about the Oracle's decree. The manager in *Heart of Darkness* is described by his concern for Kurtz, not for ivory. Orwell is described by his socialist commitments, not as a "democratic socialist". The Finch family's standing and the *Macbeth* kinship line were checked; the blanket scene in *To Kill a Mockingbird* could not be confirmed, so the sample now names Boo's rescue of Jem and Scout on Halloween night.
 ## [Unreleased] - 2026-12-29 (Studies of Religion I and II: questions for every dot point)
 
 - **Added (questions, DATA_VERSION 2.143.0).** Studies of Religion I and II had no visible questions. Every dot point now has at least one exam-style question with a marking guide and samples, in two parts: a 3 to 4 mark question for the lower-tier verbs and a 5 to 6 mark question for the higher-tier verbs. The 48 dot points that had only hidden past-paper questions are covered, as are the 215 (SR1) and 275 (SR2) that had none. Each depth study has a 20-mark extended response, and Religion and peace has one (SR2).
