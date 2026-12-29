@@ -117,7 +117,6 @@ import {
   ZoomOut,
   Lightbulb,
   RefreshCw,
-  UploadCloud,
   Flag,
   Lock,
   ListChecks,
@@ -332,7 +331,6 @@ interface ExemplarRowProps {
   onRevise: (sample: SampleAnswer) => void;
   onEdit: (sample: SampleAnswer) => void;
   onDelete: (id: string) => void;
-  onContribute?: (sample: SampleAnswer) => void;
   onFlag: (sample: SampleAnswer) => void;
   canModify: boolean;
   fontSize: number;
@@ -350,14 +348,12 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
     onRevise,
     onEdit,
     onDelete,
-    onContribute,
     onFlag,
     canModify,
     fontSize,
     criterion,
   }) => {
     useViewer(); // The lock below reads the plan from storage: draw again when the account changes.
-    const [isContributing, setIsContributing] = useState(false);
     const [currentIndex, setCurrentIndex] = useState(0);
     const [isCopied, setIsCopied] = useState(false);
     const [feedbackExpanded, setFeedbackExpanded] = useState(true);
@@ -455,13 +451,6 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
       setIsCopied(true);
       window.clearTimeout(copiedTimer.current);
       copiedTimer.current = window.setTimeout(() => setIsCopied(false), 2000);
-    };
-
-    const handleContribute = () => {
-      if (!onContribute || isContributing) return;
-      setIsContributing(true);
-      // The handler runs its own AI screen + toast; resolve either shape.
-      Promise.resolve(onContribute(currentSample)).finally(() => setIsContributing(false));
     };
 
     // The selector is a tablist, so it takes the arrow keys, Home and End, and only the
@@ -809,21 +798,6 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                                     {isCopied ? 'Copied' : 'Copy'}
                                   </span>
                                 </button>
-                                {onContribute && (
-                                  <button
-                                    type="button"
-                                    onClick={handleContribute}
-                                    disabled={isContributing}
-                                    title="Submit this sample answer to the shared library for review"
-                                    aria-label={isContributing ? 'Submitting' : 'Submit'}
-                                    className={`${SAMPLE_ACTION} ${SAMPLE_ACTION_PHONE_ICON}`}
-                                  >
-                                    <UploadCloud className="w-3 h-3" aria-hidden="true" />
-                                    <span className="max-sm:hidden">
-                                      {isContributing ? 'Submitting…' : 'Submit'}
-                                    </span>
-                                  </button>
-                                )}
                                 <button
                                   type="button"
                                   onClick={() => onFlag(currentSample)}
@@ -962,7 +936,6 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
   onUseSampleAnswer,
   onDeleteSampleAnswer,
   onUpdateSampleAnswer,
-  onContributeSampleAnswer,
   userRole,
   onRecalibrate,
   defaultCollapsed = true,
@@ -1312,7 +1285,6 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
               onRevise={(sa) => setRevisionTarget(sa)}
               onEdit={(sa) => setEditorTarget(sa)}
               onDelete={(id) => setDeleteTargetId(id)}
-              onContribute={onContributeSampleAnswer}
               onFlag={(sa) => setFlagTarget(sa)}
               canModify={canCurate}
               fontSize={fontSize}
@@ -1462,7 +1434,6 @@ interface SampleAnswersAccordionProps {
   onUseSampleAnswer?: (text: string) => void;
   onDeleteSampleAnswer: (id: string) => void;
   onUpdateSampleAnswer: (answer: SampleAnswer) => void;
-  onContributeSampleAnswer?: (answer: SampleAnswer) => void | Promise<void>;
   userRole: UserRole;
   /** Re-mark the chosen exemplars against the rubric. */
   onRecalibrate?: (

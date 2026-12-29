@@ -2,13 +2,20 @@ import { verifyRequestAuth, extractBearerToken } from './_lib/auth.js';
 import { getSupabaseAdmin } from './_lib/supabaseAdmin.js';
 import { consumeAiQuota, recordAiModelUsage } from './_lib/quota.js';
 import { corsHeadersFor } from './_lib/cors.js';
-import { screenContribution, type ScreenableKind } from './_lib/qualityScreen.js';
+import {
+  screenContribution,
+  shouldAutoPublish,
+  type ScreenableKind,
+} from './_lib/qualityScreen.js';
 
 /**
  * Vercel serverless function: POST /api/screen-contribution
  *
  * Scores a shared-library submission so reviewers can triage the queue, and
- * writes that score with the service-role key.
+ * writes that score with the service-role key. When the score clears the bar
+ * (`shouldAutoPublish` in api/_lib/qualityScreen.ts) it also publishes the row,
+ * so content a user writes reaches the library without a reviewer clicking
+ * anything. Anything that does not clear it stays pending in the Review Queue.
  *
  * Why it is an endpoint at all. The screen used to run in the browser, and the
  * browser then posted the number it got into the row it was inserting. RLS
@@ -108,7 +115,7 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
   // it into a row type at compile time — say what comes back instead.
   const { data, error } = await admin
     .from(table)
-    .select(`id, created_by, ${contentColumn}`)
+    .select(`id, created_by, status, ${contentColumn}`)
     .eq('id', body.id)
     .maybeSingle<Record<string, unknown>>();
   if (error) {
@@ -160,11 +167,16 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     return;
   }
 
+  // A reviewer reads the flag, so it is written into the notes they see.
+  const notes = verdict.personalDetails
+    ? `Possible personal details, check before approving. ${verdict.notes}`.trim()
+    : verdict.notes;
+
   const { error: writeError } = await admin
     .from(table)
     .update({
       quality_score: verdict.score,
-      quality_notes: verdict.notes,
+      quality_notes: notes,
       quality_screened_at: new Date().toISOString(),
     })
     .eq('id', body.id);
@@ -174,6 +186,34 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     return;
   }
 
+  // Publish on the screen alone when it clears the bar. Only a row still waiting
+  // in the queue moves: a reviewer's rejection, or anything already approved, is
+  // left exactly as it is. A failed lookup or update leaves the row pending.
+  let published = false;
+  if (row.status === 'pending') {
+    const { data: profile } = await admin
+      .from('profiles')
+      .select('role')
+      .eq('id', auth.userId)
+      .maybeSingle<{ role: string | null }>();
+    if (shouldAutoPublish(verdict, body.kind, profile?.role ?? null)) {
+      const { data: moved, error: publishError } = await admin
+        .from(table)
+        .update({
+          status: 'approved',
+          ...(body.kind === 'prompt' ? { reviewed_at: new Date().toISOString() } : {}),
+        })
+        .eq('id', body.id)
+        .eq('status', 'pending')
+        .select('id');
+      if (publishError) {
+        console.warn('[screen-contribution] could not publish:', publishError.message);
+      } else {
+        published = (moved?.length ?? 0) > 0;
+      }
+    }
+  }
+
   // Reporting only, and best-effort: recordAiModelUsage swallows its own
   // failures, so a broken tally never costs the student their score.
   if (token) {
@@ -181,5 +221,5 @@ export default async function handler(req: RequestLike, res: ResponseLike): Prom
     await recordAiModelUsage(token, model);
   }
 
-  res.status(200).json({ screened: true, score: verdict.score, notes: verdict.notes });
+  res.status(200).json({ screened: true, score: verdict.score, notes: verdict.notes, published });
 }

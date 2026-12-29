@@ -223,6 +223,12 @@ export interface Prompt {
   qualityScore?: number;
   qualityNotes?: string;
   contentFlag?: ContentFlag;
+  /**
+   * When this device last sent the question to the shared library (ms). Set only
+   * on a question the user wrote or generated here, never on shipped content, so
+   * its presence is what makes later edits to it go up again.
+   */
+  sharedAt?: number;
 }
 
 export interface DotPoint {

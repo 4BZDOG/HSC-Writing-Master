@@ -13,6 +13,7 @@ import {
   SampleAnswer,
   LibraryItem,
   SyllabusYear,
+  UserRole,
 } from '../types';
 import { findAndUpdateItem, deleteSyllabusItem } from '../utils/stateUtils';
 import { DEFAULT_SYLLABUS_YEAR } from '../utils/syllabusYear';
@@ -43,13 +44,14 @@ import {
   withDeferredSamples,
 } from '../services/curriculumRevision';
 import {
-  saveSampleAnswerContribution,
   saveTopicContribution,
   saveSubTopicContribution,
   saveDotPointContribution,
   updateCourseStatus as updateRemoteCourseStatus,
-  requestQualityScreen,
+  shareQuestionAutomatically,
+  shareSampleAnswerAutomatically,
 } from '../services/contributionService';
+import { canContributeToLibrary, sharesSampleAutomatically } from '../utils/permissions';
 import { generateId } from '../utils/idUtils';
 import { detectSubjectArea } from '../utils/subjectAreas';
 import {
@@ -122,7 +124,8 @@ export interface WorkspaceSyllabusHandlers {
   handleSampleAnswerGenerated: (path: StatePath, answer: SampleAnswer) => void;
   handleUpdateSampleAnswer: (path: StatePath, answer: SampleAnswer) => void;
   handleDeleteSampleAnswer: (path: StatePath, id: string) => void;
-  handleContributeSampleAnswer: (path: StatePath, answer: SampleAnswer) => void | Promise<void>;
+  /** Sends the question at a path to the library after its edits settle. A no-op unless the user made it here. */
+  scheduleQuestionShare: (path: StatePath) => void;
 }
 
 export interface DiscoveredDoc {
@@ -434,16 +437,49 @@ const restorePendingDraft = (courses: Course[], stored: Course[], scope?: string
   return courses;
 };
 
+/** How long a question must stay unchanged before an edit to it is sent to the library. */
+const QUESTION_SHARE_DELAY_MS = 3000;
+
+/**
+ * The parts of a question the library copy carries. Left out: the student's
+ * working state, the local share stamp and the screen's own output, and the
+ * sample answers (shared separately), so changing any of those does not send the
+ * question again.
+ */
+const questionShareKey = (prompt: Prompt): string =>
+  JSON.stringify({
+    ...prompt,
+    userDraft: undefined,
+    draftElapsedSeconds: undefined,
+    sharedAt: undefined,
+    qualityScore: undefined,
+    qualityNotes: undefined,
+    contentFlag: undefined,
+    sampleAnswers: undefined,
+  });
+
+/** The question at a path, read without changing anything. */
+const readPromptAt = (courses: Course[], path: StatePath): Prompt | undefined => {
+  let found: Prompt | undefined;
+  findAndUpdateItem(courses, path, (item: Prompt) => {
+    found = item;
+  });
+  return found as Prompt | undefined;
+};
+
 export const useSyllabusData = ({
   showToast,
   accountId,
   isGuest,
   deferSamples,
+  libraryRole,
 }: {
   showToast: ShowToast;
   accountId?: string;
   isGuest?: boolean;
   deferSamples?: boolean;
+  /** The signed-in role. Decides what the user's own writing shares to the library. */
+  libraryRole?: UserRole;
 }) => {
   const cacheScope = isCurriculumRemote()
     ? (accountId ?? (isGuest ? 'guest' : undefined))
@@ -457,6 +493,103 @@ export const useSyllabusData = ({
 
   const initAttempted = useRef(false);
   const remoteLibraryLoaded = useRef(false);
+
+  // Automatic sharing (see shareQuestion). The ref lets a timer read the courses
+  // as they are when it fires, rather than as they were when it was set.
+  const coursesRef = useRef(courses);
+  useEffect(() => {
+    coursesRef.current = courses;
+  }, [courses]);
+  const questionShareTimers = useRef(new Map<string, ReturnType<typeof setTimeout>>());
+  /** The content each question last went up with, so an unchanged one is not sent again. */
+  const sharedQuestionKeys = useRef(new Map<string, string>());
+  const canShareQuestions =
+    isCurriculumRemote() && libraryRole !== undefined && canContributeToLibrary(libraryRole);
+  const canShareSamples =
+    isCurriculumRemote() && libraryRole !== undefined && sharesSampleAutomatically(libraryRole);
+
+  /**
+   * Sends one of the user's questions to the shared library, with no button. The
+   * server publishes it when its screen clears the bar; otherwise it waits in the
+   * Review Queue. The local stamp (`sharedAt`) is what makes later edits go up.
+   */
+  const shareQuestion = useCallback(
+    async (path: StatePath, prompt: Prompt) => {
+      if (!canShareQuestions || !path.dotPointId || !path.promptId) return;
+      const key = questionShareKey(prompt);
+      if (sharedQuestionKeys.current.get(prompt.id) === key) return;
+      try {
+        const { scenarioImage, published } = await shareQuestionAutomatically(
+          path.dotPointId,
+          prompt
+        );
+        sharedQuestionKeys.current.set(prompt.id, key);
+        updateCourses((draft) => {
+          findAndUpdateItem(draft, path, (item: Prompt) => {
+            item.sharedAt = Date.now();
+            if (scenarioImage?.storagePath) item.scenarioImage = scenarioImage;
+          });
+        });
+        showToast(
+          published
+            ? 'Question shared with the library.'
+            : 'Question sent to the library. A reviewer will check it first.',
+          published ? 'success' : 'info'
+        );
+      } catch {
+        showToast(
+          'Could not send this question to the shared library. Changing it again will try once more.',
+          'error'
+        );
+      }
+    },
+    [canShareQuestions, showToast, updateCourses]
+  );
+
+  /**
+   * An edit to a question the user made here goes up a few seconds after the last
+   * change, so a burst of edits is one request. A question with no stamp (shipped
+   * content, or one made before this) is never sent by an edit.
+   */
+  // Read through a ref so that scheduleQuestionShare keeps one identity: it is
+  // called from every question edit, and the question card is memoised on it.
+  const questionShareLatest = useRef({ enabled: canShareQuestions, share: shareQuestion });
+  questionShareLatest.current = { enabled: canShareQuestions, share: shareQuestion };
+  const scheduleQuestionShare = useCallback((path: StatePath) => {
+    const promptId = path.promptId;
+    const latest = questionShareLatest.current;
+    if (!promptId || !latest.enabled) return;
+    const timers = questionShareTimers.current;
+    const held = timers.get(promptId);
+    if (held !== undefined) clearTimeout(held);
+    timers.set(
+      promptId,
+      setTimeout(() => {
+        timers.delete(promptId);
+        const prompt = readPromptAt(coursesRef.current, path);
+        if (prompt?.sharedAt) void questionShareLatest.current.share(path, prompt);
+      }, QUESTION_SHARE_DELAY_MS)
+    );
+  }, []);
+
+  /** Sends one of the user's sample answers to the shared library, with no button. */
+  const shareSample = useCallback(
+    async (path: StatePath, answer: SampleAnswer) => {
+      if (!canShareSamples || !path.promptId) return;
+      try {
+        const { published } = await shareSampleAnswerAutomatically(path.promptId, answer);
+        showToast(
+          published
+            ? 'Sample answer shared with the library.'
+            : 'Sample answer sent to the library. A reviewer will check it first.',
+          published ? 'success' : 'info'
+        );
+      } catch {
+        showToast('Could not send this sample answer to the shared library.', 'error');
+      }
+    },
+    [canShareSamples, showToast]
+  );
   // Tracks whether the last auto-save failed, so the "your work isn't saving"
   // toast fires once on the transition into failure — not on every 1s tick
   // while storage stays broken, and again (as a recovery note) when it clears.
@@ -1305,14 +1438,18 @@ export const useSyllabusData = ({
 
   const handleGeneratePrompt = useCallback(
     async (path: StatePath, newPrompt: Prompt) => {
+      // Stamped before it is saved: a question whose first send fails is then sent
+      // again on its next edit, instead of being left behind.
+      const saved: Prompt = canShareQuestions ? { ...newPrompt, sharedAt: Date.now() } : newPrompt;
       updateCourses((draft) => {
         findAndUpdateItem(draft, { ...path, promptId: undefined }, (dotPoint: Draft<DotPoint>) => {
-          dotPoint.prompts.push(newPrompt);
+          dotPoint.prompts.push(saved);
         });
       });
-      return newPrompt;
+      if (canShareQuestions) void shareQuestion({ ...path, promptId: saved.id }, saved);
+      return saved;
     },
-    [updateCourses]
+    [updateCourses, canShareQuestions, shareQuestion]
   );
 
   const confirmRename = useCallback(
@@ -1426,8 +1563,9 @@ export const useSyllabusData = ({
         });
       });
       showToast(`Response saved to library.`, 'success');
+      void shareSample(path, newAnswer);
     },
-    [updateCourses, showToast]
+    [updateCourses, showToast, shareSample]
   );
 
   const handleUpdateSampleAnswer = useCallback(
@@ -1441,8 +1579,19 @@ export const useSyllabusData = ({
         });
       });
       showToast(`Response updated.`, 'success');
+      // Only a change to the words or the marks goes up again: a note or a tag on
+      // an unchanged answer is not worth another screen.
+      const before = readPromptAt(coursesRef.current, path)?.sampleAnswers?.find(
+        (sa) => sa.id === updatedAnswer.id
+      );
+      const changed =
+        before !== undefined &&
+        (before.answer !== updatedAnswer.answer ||
+          before.band !== updatedAnswer.band ||
+          before.mark !== updatedAnswer.mark);
+      if (changed) void shareSample(path, updatedAnswer);
     },
-    [updateCourses, showToast]
+    [updateCourses, showToast, shareSample]
   );
 
   const handleDeleteSampleAnswer = useCallback(
@@ -1456,31 +1605,6 @@ export const useSyllabusData = ({
       showToast(`Response deleted.`, 'success');
     },
     [updateCourses, showToast]
-  );
-
-  // Submit a single sample answer to the shared Supabase library for review.
-  // Saves as `pending`, then asks the SERVER to pre-screen what was saved — the
-  // triage score a reviewer sorts on cannot be one the author supplied. An
-  // unavailable screen leaves it unscored, which sorts it to the front of the
-  // queue. No-op outside Supabase mode; the button that calls this is only
-  // shown then.
-  const handleContributeSampleAnswer = useCallback(
-    async (path: StatePath, answer: SampleAnswer) => {
-      if (!isCurriculumRemote() || !path.promptId) return;
-      try {
-        const id = await saveSampleAnswerContribution(path.promptId, answer, 'pending');
-        const quality = await requestQualityScreen('sample_answer', id);
-        showToast(
-          quality
-            ? `Sample answer submitted for review (AI quality score ${quality.score}/100).`
-            : 'Sample answer submitted to the shared library for review.',
-          'success'
-        );
-      } catch (e) {
-        showToast(e instanceof Error ? e.message : 'Submission failed.', 'error');
-      }
-    },
-    [showToast]
   );
 
   const handleMoveTopic = useCallback(
@@ -1621,7 +1745,7 @@ export const useSyllabusData = ({
     handleSampleAnswerGenerated,
     handleUpdateSampleAnswer,
     handleDeleteSampleAnswer,
-    handleContributeSampleAnswer,
+    scheduleQuestionShare,
     handleImportCourses,
     handleImportTopic,
     handleClearAllData,

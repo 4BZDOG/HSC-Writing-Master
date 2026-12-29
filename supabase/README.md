@@ -67,10 +67,12 @@ Studio, API monitor) — see `utils/permissions.ts` for the capability mapping.
 1. **Draft** — a user (or an AI-generated answer the user keeps) is saved via
    `savePromptContribution()` / `saveSampleAnswerContribution()` as `private`,
    owned by that user. RLS guarantees `created_by = auth.uid()`.
-2. **Submit** — the "Submit to shared library" button on a question, or the
-   Submit button on an individual sample answer, saves it as `pending` (also
-   attaching the AI pre-screen score); `submitToLibrary()` can also flip an
-   existing draft. Still only the author + reviewers can see pending items.
+2. **Send** — there is no button. A question, and a sample answer a teacher or
+   admin writes, is saved as `pending` when it is written (`shareQuestionAutomatically()`
+   / `shareSampleAnswerAutomatically()`), and `/api/screen-contribution` attaches the AI
+   pre-screen score and publishes the row when the score is 75 or more and no personal
+   details are flagged. Anything else waits in the review queue. `submitToLibrary()` can
+   also flip an existing draft.
 3. **Moderate** — an admin opens the **Review Queue** (header shield icon) and
    approves/rejects each item; under the hood this calls `approvePrompt()` /
    `rejectPrompt()` (and the sample-answer equivalents → the server-side RPCs).
@@ -97,8 +99,8 @@ unscored.
 > possible future step.
 
 > **Wiring status:** the full loop is usable when Supabase is configured. A
-> **"Submit to shared library"** action appears on the selected question (any
-> signed-in, non-guest user), and admins get a **Review Queue** (the shield
+> Sharing is automatic: a question a signed-in, non-guest user writes is sent to the
+> library as they work, with no button (`hooks/useSyllabusData.ts`). Admins get a **Review Queue** (the shield
 > icon in the header → `components/admin/ReviewQueueModal.tsx`) to approve or
 > reject pending contributions — sorted lowest-quality-first with a colour-coded
 > AI score badge (the submit step runs the Quality Check and stores the score).

@@ -221,7 +221,7 @@ const TEACHER_CHARTER: Charter = {
     {
       icon: 'sparkles',
       title: 'You are responsible for the content you publish',
-      body: 'AI-generated questions, rubrics and sample answers need a professional eye before students see them. Anything you submit to the shared library is reviewed, but you are the first line of quality control.',
+      body: 'AI-generated questions, rubrics and sample answers need a professional eye before students see them. Questions and sample answers you write or generate are shared with the library as you work. An automated check publishes the ones it finds clear, and a reviewer checks the rest. You are still the first line of quality control.',
     },
     {
       icon: 'scale',
@@ -236,7 +236,7 @@ const TEACHER_CHARTER: Charter = {
     {
       icon: 'shield',
       title: 'Moderation is a real responsibility',
-      body: 'Approving a contribution publishes it to every school using the shared library. Reject anything inaccurate, off-syllabus or inappropriate rather than letting it through to save time.',
+      body: 'A contribution the automated check clears goes live for every school using the shared library straight away. Reviewers can still reject anything inaccurate, off-syllabus or inappropriate, so check what your account has shared and ask for it to be withdrawn if it is wrong.',
     },
   ],
   acceptLabel: 'I have read this and I agree',
@@ -393,7 +393,7 @@ const buildTermsOfUse = (): LegalDocument => ({
       body: [
         'Your written responses remain yours. We do not claim ownership of anything you write, and we do not sell it.',
         'You grant us the licence we need to run the service: to store your work, to send it to our AI providers to be marked, and to show it back to you (and, where your school has set this up, to your teacher).',
-        'When you choose to submit a question or sample answer to the shared library, you are offering it for review and, if approved, for use by other schools using the app. Only submit material you have the right to share. You can ask for a contribution of yours to be withdrawn.',
+        'Questions and sample answers you write or generate in the app are sent to the shared library as you work, for use by other schools using the app. An automated check publishes a copy once it finds the copy clear and free of personal details; otherwise a reviewer checks it first. Only add material you have the right to share. You can ask for a contribution of yours to be withdrawn.',
         'Curriculum content in the app is either syllabus material used for teaching, or AI-generated, or contributed by teachers. We make no claim over NESA syllabus outcomes, which remain the property of NESA.',
       ],
     },
