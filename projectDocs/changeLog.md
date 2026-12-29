@@ -1,7 +1,11 @@
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 1)
 
-- **Checked (questions, DATA_2.148.0 2.148.0).** The first 50 of the 353 Year 12 questions from #758 that #764 did not replace (25-mark essays and 4-mark revision questions) were checked against web pages opened with WebFetch. Each unconfirmed date, figure, name or attributed view was corrected to what the page says, or removed. 47 of the 50 questions changed.
+- **Checked (questions, DATA_VERSION 2.150.0).** The first 50 of the 353 Year 12 questions from #758 that #764 did not replace (25-mark essays and 4-mark revision questions) were checked against web pages opened with WebFetch. Each unconfirmed date, figure, name or attributed view was corrected to what the page says, or removed. 47 of the 50 questions changed.
 - **Not yet checked.** The other batches of the 353 questions, and the Year 11 questions (on hold).
+
+## [Unreleased] - 2026-12-29 (Studies of Religion: Isaiah and Amos sample lengthened)
+
+- **Fixed (questions, DATA_VERSION 2.149.0).** A 4-mark Judaism sample on Isaiah and Amos was 51 words, below the 80-word minimum. It is rewritten on Amos 5:21 to 24 and Isaiah 1:11 to 17, both checked against the ESV text, at 98 words.
 
 ## [Unreleased] - 2026-12-29 (Modern History: source-based questions for the Core Study and Change options)
 
@@ -9,8 +13,12 @@
 - **Kept.** Peace and conflict and National studies stay as 25-mark essays, which match the real paper. Historical concepts and skills keeps its 25-mark essays.
 - **Checked.** The 91 new questions were fact-checked against web pages opened with WebFetch: 1,249 claims (dates, figures, names, events, quotations and historians' views in the samples, guides and sources). 779 were confirmed on an opened page, 302 corrected to what the page says, and 168 removed because no page confirmed them. Some sources were Wikipedia or mirrors, and some interpretive reasoning in the samples was left as the sample's own argument, not as sourced fact.
 
-
 # HSC AI Evaluator - Change Log
+
+## [Unreleased] - 2026-12-29 (Studies of Religion: remaining audit claims checked)
+
+- **Fixed (questions, DATA_VERSION 2.148.0).** Samples on Nagarjuna (no longer called the founder of Madhyamaka), the Eight Garudhammas (attributed to some traditional texts), murti (invoked through pratishtha, not consecrated), Israfil's trumpet role and two Isaiah lines were checked against opened pages and reworded.
+- **Confirmed.** Shahada and salat, the qiyas wine example, the Mishneh Torah's 14 books, Exodus 31:13, Isaiah 1:11 to 17, the Beatitudes in Matthew and Luke, the Akedah, the Eightfold Path grouping, Shankara's non-dual view, dana and israf.
 
 ## [Unreleased] - 2026-12-29 (Studies of Religion follow-up: samples checked against pages)
 
