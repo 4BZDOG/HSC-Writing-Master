@@ -1,8 +1,16 @@
 # HSC AI Evaluator - Change Log
 
+## [Unreleased] - 2026-12-29 (Studies of Religion I and II: questions for every dot point)
+
+- **Added (questions, DATA_VERSION 2.143.0).** Studies of Religion I and II had no visible questions. Every dot point now has at least one exam-style question with a marking guide and samples, in two parts: a 3 to 4 mark question for the lower-tier verbs and a 5 to 6 mark question for the higher-tier verbs. The 48 dot points that had only hidden past-paper questions are covered, as are the 215 (SR1) and 275 (SR2) that had none. Each depth study has a 20-mark extended response, and Religion and peace has one (SR2).
+- **Added (questions).** Year 11 items link the P outcomes and Year 12 items the H outcomes, so each year's questions sit with its own outcomes. Question IDs are distinct across the two courses.
+- **Changed (questions, syllabus terms).** The keywords were limited to syllabus terms, and generic words such as "significance" and "model" were dropped where a more specific term is in the question or the dot point.
+- **Notes for review.** NESA's own dot point text has some spellings and punctuation that were kept verbatim, not corrected: "Nargajuna", "Duhkka", "haraam", "Hassidim", "Shamai", "AbuBakar", "Imam Al-Shafi", and a stray "devotion to:;" in SR1 Hinduism 1-1. Several historical dates and named texts were written from general knowledge, not from a NESA source, and need a subject-expert check before the next syllabus revision.
+- **Fact-checked.** The 101 riskiest Religion questions were checked against opened source pages and corrected or removed where a claim could not be confirmed. A random audit of 60 more questions found three wrong claims: a Soto Zen origin sentence (corrected in this round), and two NESA dot point texts ("Eternal Religion" and a Rav Kook name) kept verbatim for review.
+
 ## [Unreleased] - 2026-12-29 (English fact-check: corrections to 22 AI-written questions)
 
-- **Fixed (questions, DATA_VERSION 2.143.0).** A web fact-check of the English questions merged in PRs 753, 756 and 757 (about 350 claims across 22 question patches) corrected details of the texts, characters, dates and context, and replaced quotations that could not be confirmed with paraphrases. Examples: Achebe's and Orwell's remarks, _Frankenstein_'s Justine and creature details, _Sorrows of Werter_ (not _Werther_), the glacier at Montanvert, a child narrator in _To Kill a Mockingbird_, and the Ewells' location. Some details remain unconfirmed and are listed in the pull request.
+- **Fixed (questions, DATA_VERSION 2.142.0).** A web fact-check of the English questions merged in PRs 753, 756 and 757 (about 350 claims across 22 question patches) corrected details of the texts, characters, dates and context, and replaced quotations that could not be confirmed with paraphrases. Examples: Achebe's and Orwell's remarks, _Frankenstein_'s Justine and creature details, _Sorrows of Werter_ (not _Werther_), the glacier at Montanvert, a child narrator in _To Kill a Mockingbird_, and the Ewells' location. Some details remain unconfirmed and are listed in the pull request.
 - **Unchanged.** Marks, bands, command verbs and syllabus terms are unchanged; only wording in the answers, marker notes and stimuli was corrected.
 
 ## [Unreleased] - 2026-12-29 (Modern History: exam-length and revision questions)
@@ -13,7 +21,7 @@
 
 ## [Unreleased] - 2026-12-29 (Ancient History: questions checked against web pages)
 
-- **Fixed (questions, DATA_VERSION 2.142.0).** The 118 Minoan Crete, Han China and Athens questions were read against web pages (WebFetch) rather than search titles. Dates that sources dispute are now given by reign or as "around" (the Imperial University, the salt and iron monopoly). Claims no fetched page supports were corrected, generalised or removed (117 prompts changed), including Han roads, Minoan palace claims, the horns of consecration and some Thucydides detail. Samples were reread so none falls below the length its mark needs.
+- **Fixed (questions, DATA_VERSION 2.144.0).** The 118 Minoan Crete, Han China and Athens questions were read against web pages (WebFetch) rather than search titles. Dates that sources dispute are now given by reign or as "around" (the Imperial University, the salt and iron monopoly). Claims no fetched page supports were corrected, generalised or removed (117 prompts changed), including Han roads, Minoan palace claims, the horns of consecration and some Thucydides detail. Samples were reread so none falls below the length its mark needs.
 - **Left general.** Mycenae's walls had no claim in these questions to check. The Thucydides wording on his speeches and the Han roads and canals are reduced to what the fetched pages support.
 
 ## [Unreleased] - 2026-12-29 (Ancient History: source-based extended responses and a fact check)
