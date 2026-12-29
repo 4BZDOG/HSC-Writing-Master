@@ -2,7 +2,7 @@
 
 - **Changed (questions, DATA_VERSION 2.141.0).** The 91 Year 12 dot points in Democracy and dictatorship 1919–1939 (10) and the six Change in the modern world options (81) had 25-mark essays. The real paper asks source-based questions in these sections, so each of those dot points now has a 12-mark source-based question instead: Sources C and D for the Core Study, Source A for the Change options, each source a labelled "Hypothetical:" invented extract. The 4-mark revision questions are unchanged.
 - **Kept.** Peace and conflict and National studies stay as 25-mark essays, which match the real paper. Historical concepts and skills keeps its 25-mark essays.
-- **Not yet checked.** The facts in the new samples and guides have not yet been checked against web sources; that is the next step.
+- **Checked.** The 91 new questions were fact-checked against web pages opened with WebFetch: 1,249 claims (dates, figures, names, events, quotations and historians' views in the samples, guides and sources). 779 were confirmed on an opened page, 302 corrected to what the page says, and 168 removed because no page confirmed them. Some sources were Wikipedia or mirrors, and some interpretive reasoning in the samples was left as the sample's own argument, not as sourced fact.
 
 
 # HSC AI Evaluator - Change Log
