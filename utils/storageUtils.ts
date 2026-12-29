@@ -253,7 +253,8 @@ import {
 // 2.154.0: Modern History Year 12 4-mark and 25-mark questions (batch 4 of 7, part): questions checked against web pages, with unconfirmed facts corrected or removed.
 // 2.155.0: 15 Ancient societies (Sparta to the Battle of Leuctra 371 BCE) dot points with no visible question gained a 4-mark revision question and a 15-mark source-based extended response, with the claims fact-checked against opened web pages.
 // 2.156.0: Modern History Year 12 questions (batch 4 of 7, rest): the 13 questions left over from the last batch checked against web pages, with unconfirmed facts corrected or removed.
-export const DATA_VERSION = '2.156.0';
+// 2.157.0: Modern History Year 12 4-mark questions (batch 5 of 7): questions checked against web pages, with unconfirmed facts corrected or removed.
+export const DATA_VERSION = '2.157.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

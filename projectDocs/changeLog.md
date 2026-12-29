@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 5)
+
+- **Checked (questions, DATA_VERSION 2.157.0).** Twenty 4-mark revision questions from the Year 12 questions in #758 were checked against web pages opened with WebFetch, and unconfirmed details were corrected or removed.
+- **Not yet checked.** The remaining 4-mark questions (batches 5 to 7 of the 353), and the Year 11 questions (on hold).
+
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of the Year 12 questions, batch 4, rest)
 
 - **Checked (questions, DATA_VERSION 2.156.0).** The thirteen Year 12 questions left over from batch 4 were checked against web pages opened with WebFetch, and unconfirmed details were corrected or removed (179 edits).
