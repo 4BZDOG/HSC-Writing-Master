@@ -1,3 +1,8 @@
+## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 8)
+
+- **Checked (DATA_VERSION 2.161.0).** Thirty 4-mark Year 12 questions from #758 across Peace and conflict (Vietnam, Cambodia and Laos 1954–1976; Gulf 1980–2017; Pacific 1937–1951) were checked against web pages. Unconfirmed details were corrected or removed. One question was narrowed to Laos because no source supported the Cambodian displacement claim.
+- **Still to check.** About 40 more 4-mark questions from #758 (batch 9 onward).
+
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 7)
 
 - **Checked (DATA_VERSION 2.160.0).** Forty 4-mark Year 12 questions from #758 across National studies (Indonesia, Iran, Japan, Soviet Union, United States) and Peace and conflict (Vietnam, Cambodia and Laos) were checked against web pages, and unconfirmed details were corrected or removed.
