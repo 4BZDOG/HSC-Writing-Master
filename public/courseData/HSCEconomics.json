@@ -23620,7 +23620,7 @@
                   },
                   {
                     "id": "prompt-ec-43-n1",
-                    "question": "Outline the features of the demand graph for public transport in the Hypothetical city of Ravenmoor, showing the private and social demand curves and the gap between them.",
+                    "question": "Outline the features of the demand graph for public transport in the city of Ravenmoor, including the private and social demand curves and the gap between them.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "scenario": "Hypothetical: In the city of Ravenmoor, each bus trip reduces traffic emissions and congestion for other road users, a benefit that passengers do not pay for. The private demand for bus trips is shown by one curve, and the social demand curve lies above it by the value of the benefit to other road users.",
@@ -23640,7 +23640,7 @@
                       "Strong answers explain that the gap between the curves is the value of the external benefit, so passengers' demand alone understates the value of bus trips"
                     ],
                     "commonStudentErrors": [
-                      "Drawing the social curve below the private curve for a positive externality",
+                      "Placing the social curve below the private curve for a positive externality",
                       "Outlining the graph without explaining the gap between the two curves"
                     ],
                     "sampleAnswers": [
@@ -23648,8 +23648,8 @@
                         "id": "prompt-ec-43-n1-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The graph for public transport shows a private demand curve, which reflects what passengers pay for bus trips in Ravenmoor (Hypothetical), and a social demand curve lying above it by the value of the benefit to other road users. The gap between the curves is the positive externality from consumption. The social demand curve therefore shows the full value of each trip to society, including the benefit to other road users, rather than only what passengers pay.",
-                        "feedback": "Full marks: the private and social curves are outlined with the gap between them, the market and efficient quantities are identified, and the underconsumption is explained.",
+                        "answer": "The graph for public transport shows a private demand curve, which reflects what passengers are willing to pay for bus trips in Ravenmoor, and a social demand curve lying above it by the value of the benefit to other road users. The gap between the curves is the positive externality from consumption. The social demand curve therefore shows the full value of each trip to society, including the benefit to other road users, rather than only the value to passengers.",
+                        "feedback": "Full marks: the private and social curves are outlined, and the gap between them is identified as the value of the external benefit to other road users.",
                         "band": 2
                       },
                       {
@@ -23657,7 +23657,7 @@
                         "source": "AI",
                         "mark": 2,
                         "answer": "The graph has a private demand curve and a social demand curve, with the social curve lying above the private curve.",
-                        "feedback": "A 2-mark response outlines the two curves but does not explain the external benefit that separates them or what the market quantity means for efficiency.",
+                        "feedback": "A 2-mark response outlines the two curves but does not explain the external benefit that separates them.",
                         "band": 1
                       },
                       {
@@ -23976,7 +23976,7 @@
                     "verb": "INTERPRET",
                     "totalMarks": 5,
                     "scenario": "Hypothetical: The region of Ardwick reports the output and emissions of four sectors for one year: mining, $400 million of output and 800 kilotonnes of emissions; manufacturing, $300 million and 240 kilotonnes; agriculture, $150 million and 300 kilotonnes; and services, $1,050 million and 210 kilotonnes. Ardwick's total output is therefore $1,900 million and its total emissions are 1,550 kilotonnes.",
-                    "markingCriteria": "5 marks: Interprets the sector data accurately, comparing emissions per unit of output across the sectors, identifying that mining and agriculture have the highest intensity and that mining's share of emissions exceeds its share of output, and stating what this shows about production and the environment\n4 marks: Interprets the sector data with accurate comparisons of emissions and output for at least two sectors, with a conclusion about the relationship\n3 marks: Describes the figures for one or two sectors with some accuracy\n2 marks: Identifies a feature of the sector data without interpreting it\n1 mark: Makes a general statement about the data",
+                    "markingCriteria": "5 marks: Interprets the sector data accurately, comparing emissions per unit of output across the sectors, identifying that mining and agriculture have the highest intensity, with supporting evidence such as mining's share of emissions exceeding its share of output, and stating what this shows about production and the environment\n4 marks: Interprets the sector data with accurate comparisons of emissions and output for at least two sectors, with a conclusion about the relationship\n3 marks: Describes the figures for one or two sectors with some accuracy\n2 marks: Identifies a feature of the sector data without interpreting it\n1 mark: Makes a general statement about the data",
                     "keywords": [
                       "emissions intensity",
                       "production",
@@ -24003,7 +24003,7 @@
                         "id": "prompt-ec-46-n1-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "The data show that the sectors differ sharply in emissions relative to sector output. Emissions intensity, measured as kilotonnes of emissions per $1 million of output, is 2.0 for mining (800 divided by 400) and 2.0 for agriculture (300 divided by 150), compared with 0.8 for manufacturing and 0.2 for services. Mining produces 21 per cent of Ardwick's output but 52 per cent of its emissions (800 of 1,550 kilotonnes), so its emissions are disproportionate to its output. Services generate 55 per cent of output with only 14 per cent of emissions, which shows that the structure of production matters as much as its level. The data therefore suggest a strong association between production and the natural environment in Ardwick, although a single year of data cannot show causation. Policy aimed at mining and agriculture could reduce a large share of emissions while affecting only part of the region's production.",
+                        "answer": "The data show that the sectors differ sharply in emissions relative to sector output. Emissions intensity, measured as kilotonnes of emissions per $1 million of output, is 2.0 for mining (800 divided by 400) and 2.0 for agriculture (300 divided by 150), compared with 0.8 for manufacturing and 0.2 for services. Mining produces 21 per cent of Ardwick's output but 52 per cent of its emissions (800 of 1,550 kilotonnes), so its emissions are disproportionate to its output. Services generate 55 per cent of output with only 14 per cent of emissions, which shows that the structure of production matters as much as its level. The data therefore suggest an association between the type of production and emissions in Ardwick, although a single year of data cannot show causation. Policy aimed at mining and agriculture could reduce a large share of emissions while affecting only part of the region's production.",
                         "feedback": "A 5-mark response interprets the sector data accurately, compares intensity across the sectors with working, and states what the structure of production shows about emissions.",
                         "band": 4
                       },
@@ -24011,8 +24011,8 @@
                         "id": "prompt-ec-46-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Mining produces $400 million of output and 800 kilotonnes of emissions, while services produce $1,050 million and 210 kilotonnes.",
-                        "feedback": "A 2-mark response describes the figures for two sectors with some accuracy, but it does not compare emissions with output or draw a conclusion.",
+                        "answer": "Mining has the highest emissions of the four sectors, at 800 kilotonnes.",
+                        "feedback": "A 2-mark response identifies one feature of the sector data, but it does not compare emissions with output or draw a conclusion.",
                         "band": 2
                       },
                       {

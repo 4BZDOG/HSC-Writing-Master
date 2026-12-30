@@ -1718,7 +1718,7 @@
                     "question": "Distinguish between the qualitative and quantitative information that a student should select from the recorded data and from the multimedia clip.",
                     "verb": "DISTINGUISH",
                     "totalMarks": 5,
-                    "scenario": "Hypothetical: The same class also watched a short multimedia clip of the soaking practical. The narrator says the seed coats 'look split' after 24 hours and that the seeds are 'about two grams heavier' than at the start. No balance reading is shown on screen. The recorded data give mean masses of 2.4 g at 0 hours, 3.1 g at 6 hours, 3.9 g at 12 hours and 4.6 g at 24 hours, with observations of hard dry seed coats at 0 hours and most seed coats split at 24 hours.",
+                    "scenario": "Hypothetical: A class soaked bean seeds in water, recorded data and watched a short multimedia clip of the same practical. The narrator says the seed coats 'look split' after 24 hours and that the seeds are 'about two grams heavier' than at the start. No balance reading is shown on screen. The recorded data give mean masses of 2.4 g at 0 hours, 3.1 g at 6 hours, 3.9 g at 12 hours and 4.6 g at 24 hours, with observations of hard dry seed coats at 0 hours and most seed coats split at 24 hours.",
                     "markingCriteria": "5 marks: Distinguishes accurately between qualitative and quantitative information, with specific examples from both resources and a clear reason for each\n4 marks: Distinguishes between the two types of information with relevant examples from both resources\n3 marks: Distinguishes between the two types with an example from one resource\n2 marks: Identifies one qualitative or quantitative example from the resources\n1 mark: Makes a basic or minimal reference to the information",
                     "keywords": [
                       "select",
@@ -1738,14 +1738,14 @@
                     "commonStudentErrors": [
                       "Calls every number qualitative, including values that have units and were measured.",
                       "Describes the recorded data only, without using the multimedia clip as the question requires.",
-                      "Treats the seed-coat observations as quantitative because they are written in a table."
+                      "Treats the seed-coat observations as quantitative because they are listed beside the measurements."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-bio-11-year-11-working-scientifically-4-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 5,
-                        "answer": "Quantitative information is numerical and measured, such as the mean mass of 4.6 g after 24 hours in the recorded data. A student should select these values for calculations. The observations in the recorded data gives qualitative information, such as seed coats softened. The multimedia clip provides both kinds: about two grams heavier is a numerical estimate, while look split is a qualitative description. The key difference is that the recorded data give measured values, whereas the clip's figure is an estimate. A student should check it against the recorded data, which show a change of 2.2 g. Select the quantitative values from the recorded data and treat the clip as a supporting qualitative description.",
+                        "answer": "Quantitative information is numerical and measured, such as the mean mass of 4.6 g after 24 hours in the recorded data. A student should select these values as measured evidence. The observations in the recorded data give qualitative information, such as most seed coats split at 24 hours. The multimedia clip provides both kinds: about two grams heavier is a numerical estimate, while look split is a qualitative description. The key difference is that the recorded data give measured values, whereas the clip's figure is an estimate. A student should check it against the recorded data, which show 2.4 g at the start and 4.6 g after 24 hours. The student should select the quantitative values from the recorded data and treat the clip as a supporting qualitative description.",
                         "feedback": "Meets the 5-mark row by distinguishing the two types with specific examples from both resources and a reason for each.",
                         "band": 4
                       },
@@ -1753,8 +1753,8 @@
                         "id": "prompt-bio-11-year-11-working-scientifically-4-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The recorded data give quantitative mean masses, such as 3.9 g, and a qualitative observation about the seed coats.",
-                        "feedback": "Meets the 2-mark row by distinguishing the two types with an example from one resource. It does not use the clip.",
+                        "answer": "The recorded data give quantitative information, such as the mean mass of 3.9 g at 12 hours.",
+                        "feedback": "Meets the 2-mark row by identifying one quantitative example from the recorded data. It does not distinguish this from qualitative information or use the clip.",
                         "band": 2
                       },
                       {
@@ -29343,7 +29343,7 @@
                         "id": "prompt-bio-12-biodiversity-1-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The data show a consistent pattern: as invasive grass cover rises from 5% to 71%, the number of native plant species falls from 14 to 4 and the number of native skinks falls from 8 to 2. This is consistent with invasive grass reducing native plants, which provide habitat and food for skinks, and with the skink decline occurring alongside the plant decline. The pattern is a strong negative correlation across four quadrats. However, the data cannot establish cause and effect. The quadrats differ in other ways that were not measured, such as soil, moisture, shade or distance from the farmland, and any of these could affect plants and skinks. Only four quadrats were sampled, so the pattern may not hold across the park. A controlled experiment, such as removing grass from some plots and comparing them with plots left unchanged, would be needed to test the effect of the grass directly.",
+                        "answer": "The data show a consistent pattern: as invasive grass cover rises from 5% to 71%, the number of native plant species falls from 14 to 4 and the number of native skinks falls from 8 to 2. This is consistent with invasive grass reducing native plants, which provide habitat and food for skinks, and with the skink decline occurring alongside the plant decline. The pattern is a strong negative correlation across four quadrats. However, the data cannot establish cause and effect. The quadrats may differ in other ways that were not measured, such as soil, moisture, shade or distance from the farmland, and any of these could affect plants and skinks. Only four quadrats were sampled, so the pattern may not hold across the park. A controlled experiment, such as removing grass from some plots and comparing them with plots left unchanged, would be needed to test the effect of the grass directly.",
                         "feedback": "Meets the 6-mark row: the pattern in all three variables is analysed, the answer states what it is consistent with, and it identifies unmeasured factors and sample size as limits on cause and effect.",
                         "band": 4
                       },
