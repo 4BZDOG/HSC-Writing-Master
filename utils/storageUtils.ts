@@ -265,7 +265,8 @@ import {
 // 2.166.0: 20 Biology written questions for ten dot points that had none (working scientifically, Punnett squares and Biotechnology). AI-written.
 // 2.167.0: Ancient History recent questions checked (first 92): facts, marking guides and samples corrected, and the AI-written note added where missing.
 // 2.168.0: Ancient History recent questions checked (the remaining 168): facts, marking guides and samples corrected.
-export const DATA_VERSION = '2.168.0';
+// 2.169.0: Modern History recent questions checked (first batches): facts, marking guides and samples corrected, and the AI-written note added.
+export const DATA_VERSION = '2.169.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
