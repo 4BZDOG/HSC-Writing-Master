@@ -1838,7 +1838,7 @@
                     "question": "Outline two features of the religious and social context of northern India in which Buddhism began.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Outlines two features of the religious and social context of northern India in detail, explaining how each shaped the conditions in which Buddhism began\n3 marks: Outlines two features of the context in northern India, with some relevant detail about how they relate to Buddhism\n2 marks: Identifies one feature of the religious or social context in northern India without outlining it\n1 mark: Makes a general statement about India or Buddhism",
+                    "markingCriteria": "4 marks: Outlines two features of the religious and social context of northern India in detail, with clear links to the beginnings of Buddhism\n3 marks: Outlines two features of the context in northern India, with some relevant detail about how they relate to Buddhism\n2 marks: Identifies one feature of the religious or social context in northern India without outlining it\n1 mark: Makes a general statement about India or Buddhism",
                     "keywords": [
                       "Buddhism",
                       "historical and cultural context",
@@ -11964,55 +11964,55 @@
                 "prompts": [
                   {
                     "id": "prompt-sr1-11-hinduism-2-10-n0",
-                    "question": "Outline the roles of Brahma, Vishnu and Shiva within the Trimurti.",
+                    "question": "Outline the roles of TWO principal Goddesses in Hinduism.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Outlines the roles of Brahma, Vishnu and Shiva within the Trimurti, with accurate reference to the function of each\n3 marks: Outlines the roles of all three deities with some accuracy\n2 marks: Identifies two of the deities and their roles, with limited detail\n1 mark: Makes a general statement about Gods and Goddesses in Hinduism",
+                    "markingCriteria": "4 marks: Outlines the roles of TWO principal Goddesses in Hinduism, with accurate detail about each\n3 marks: Outlines the roles of TWO Goddesses, with more detail about one than the other\n2 marks: Outlines the role of one Goddess, or identifies two with limited detail\n1 mark: Makes a general statement about Goddesses or Gods in Hinduism",
                     "keywords": [
-                      "Gods",
                       "Goddesses",
-                      "Trimurti",
-                      "Brahma",
-                      "Vishnu",
-                      "Shiva"
+                      "Devi",
+                      "Lakshmi",
+                      "Durga",
+                      "Saraswati",
+                      "Shakti"
                     ],
                     "linkedOutcomes": [
                       "P1",
                       "P8"
                     ],
                     "markerNotes": [
-                      "Give each deity a distinct function: Brahma is the creator, Vishnu the preserver who returns in avatars, and Shiva the destroyer or transformer.",
-                      "Do not confuse Brahma with Brahman. Brahman is the ultimate reality, and Brahma is one of the deities of the Trimurti.",
-                      "Credit a note that many Hindus worship a chosen deity as a form of the divine, so the range of deities worshipped is not fixed across traditions."
+                      "Any two Goddesses may be chosen, such as Lakshmi, Saraswati, Durga, Parvati or Kali.",
+                      "Credit the idea that many Hindus understand the Goddesses as forms of Devi or Shakti, the divine power.",
+                      "A role should be more than a name: say what the Goddess is associated with and why devotees turn to her."
                     ],
                     "commonStudentErrors": [
-                      "Confusing Brahma with Brahman, the ultimate reality.",
-                      "Saying Shiva is simply a bad or destructive god, rather than the one who dissolves the world so that it can be renewed.",
-                      "Presenting the Trimurti as the only deities Hindus worship, with no reference to the Goddess or other deities."
+                      "Naming Goddesses without saying what role each has.",
+                      "Describing a Goddess only as the wife of a God, with no role of her own.",
+                      "Writing about the Trimurti, which the question does not ask for."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-11-hinduism-2-10-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Hindus worship many Gods and Goddesses, but the Trimurti is a widely recognised triad of three principal forms of the divine. Brahma is the creator, who brings the universe into being. Vishnu is the preserver, who sustains creation and returns in avatars, such as Rama and Krishna, when the world needs restoring. Shiva is the destroyer or transformer, whose dissolution of the world makes way for renewal. Many Hindus also honour the Goddess, or Devi, and goddesses such as Lakshmi and Durga.",
-                        "feedback": "Outlines the function of each deity in the Trimurti accurately and places the triad within the wider worship of Gods and Goddesses.",
+                        "answer": "Many Hindus understand the Goddesses as forms of Devi, or Shakti, the divine power that gives energy to the universe. Lakshmi is the Goddess of wealth and good fortune. She is linked with Vishnu, and many households honour her at Diwali in the hope of prosperity and well-being. Durga is a warrior Goddess who protects the world from evil. Her victory over the buffalo demon Mahisha is celebrated during Navaratri and Durga Puja, when devotees seek her strength and protection.",
+                        "feedback": "Outlines the role of two Goddesses with accurate detail and links each to devotional practice.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-11-hinduism-2-10-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Brahma is the creator god in Hinduism and Vishnu looks after the world.",
-                        "feedback": "Identifies two deities and their roles, but Shiva is omitted and the wider range of Gods and Goddesses is not mentioned.",
+                        "answer": "Lakshmi is the Goddess of wealth and Saraswati is linked with learning.",
+                        "feedback": "Identifies two Goddesses and one association for each, with no further detail about their roles.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr1-11-hinduism-2-10-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Hindus believe in many gods and goddesses.",
-                        "feedback": "A general statement about belief. No deity is named and no role is described.",
+                        "answer": "Hindus honour many Goddesses.",
+                        "feedback": "A general statement. No Goddess is named and no role is described.",
                         "band": 1
                       }
                     ]
