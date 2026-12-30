@@ -16937,7 +16937,122 @@
               {
                 "id": "dp-bio-12-year-12-working-scientifically-5-3",
                 "description": "Assess error, uncertainty and limitations in data and include calculations of percentage error, range, mean and standard deviation",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-year-12-working-scientifically-5-3-n0",
+                    "question": "Outline what the mean, the range and the standard deviation each show about the student's data.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 3,
+                    "scenario": "Hypothetical: A student counted the red blood cells visible in one field of view of a prepared blood smear. The count was repeated for 12 different fields of view on the same slide. The student reported the mean, the range and the standard deviation of the 12 counts.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Outlines accurately what the mean, the range and the standard deviation each show about the cell counts\n2 marks: Outlines what two of the measures show, or outlines all three with some inaccuracy\n1 mark: Provides some relevant information about one of the measures",
+                    "keywords": [
+                      "mean",
+                      "range",
+                      "standard deviation",
+                      "uncertainty",
+                      "spread",
+                      "typical value"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-04",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "A strong response separates the two measures of spread: the range uses only the two extreme counts, while the standard deviation uses every count.",
+                      "Each measure should be tied to the cell counts, not only defined.",
+                      "No working is required. A description of how to calculate a measure does not show what it tells the student."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes how to calculate each measure instead of what it shows about the counts.",
+                      "States that the range and the standard deviation show the same thing.",
+                      "Claims that a small standard deviation proves the counts are correct."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-year-12-working-scientifically-5-3-n0-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The mean gives the typical value, which is the average number of red blood cells in a field of view. The range shows the gap between the lowest and highest counts, so one unusual field of view can make it large. The standard deviation shows how closely all 12 counts sit around the mean. A larger standard deviation means more spread and greater uncertainty in the mean.",
+                        "feedback": "Each measure is outlined accurately and linked to the cell counts. The contrast between a measure based on two extreme counts and one based on all 12 meets the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-year-12-working-scientifically-5-3-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The mean is the average number of cells in a field of view. The range is the difference between the highest and lowest counts.",
+                        "feedback": "Two measures are outlined correctly. The standard deviation is missing, so the response stays at 2 marks.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-12-year-12-working-scientifically-5-3-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The mean is the average count.",
+                        "feedback": "One relevant point about one measure. Nothing is said about spread.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-year-12-working-scientifically-5-3-n1",
+                    "question": "Assess how far the student's data support the claim that antibiotic X is less effective than the manufacturer states. Refer to error, uncertainty and limitations.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A student placed discs of antibiotic X on five agar plates spread with the same strain of bacteria and measured the clear zone around each disc. All plates came from one batch of agar, which was poured thicker than the manufacturer's method requires. The same ruler was used each time. The five measurements had a small range and a small standard deviation, but the mean was well below the manufacturer's published zone size, giving a large percentage error.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a sound judgement about how far the data support the claim, using a detailed assessment of error, uncertainty and limitations in this investigation\n5 marks: Makes a judgement about the claim, supported by a sound assessment of error, uncertainty and limitations\n4 marks: Explains how at least two of error, uncertainty and limitations affect confidence in the claim\n3 marks: Describes some relevant features of the data, with a limited link to the claim\n2 marks: Outlines one source of error or one limitation in the investigation\n1 mark: Provides some relevant information about the data",
+                    "keywords": [
+                      "error",
+                      "uncertainty",
+                      "limitations",
+                      "percentage error",
+                      "range",
+                      "mean"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-05",
+                      "BI-12WS-02"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a clear judgement about the claim, not only a list of faults in the method.",
+                      "Strong responses use the pairing of small spread and large percentage error to infer a systematic error rather than random error.",
+                      "Better responses recognise that one batch of agar and one bacterial strain limit how widely the result applies.",
+                      "No calculation is expected. Marks come from interpreting the measures described."
+                    ],
+                    "commonStudentErrors": [
+                      "Concludes that the results must be right because the five measurements were close together.",
+                      "Blames random error, although the standard deviation is small.",
+                      "Suggests more repeats with the same thick agar, which would not remove the systematic error.",
+                      "Lists faults without judging whether the claim is supported."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-year-12-working-scientifically-5-3-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The data give only weak support for the claim.\n\nThe small range and small standard deviation show that the five zones were similar, so random error was low and there is little uncertainty caused by variation between plates. However, the mean had a large percentage error compared with the published value. Consistent results that are all shifted from the accepted value suggest a systematic error.\n\nThe likely source is the agar. The antibiotic also diffuses downwards in thicker agar, so less spreads sideways and the clear zone is smaller even if antibiotic X works normally. Every plate came from the same batch, so repeating the measurement could not reveal the problem.\n\nThere are other limitations. Only five plates, one bacterial strain and one ruler were used, so the result may not apply to other strains and a faulty ruler would affect every measurement.\n\nOverall, the data show reliably that the zones were small under these conditions, but not that the antibiotic is less effective. The claim would need testing with agar of the correct thickness.",
+                        "feedback": "The judgement is stated early and returned to at the end. Small spread and large percentage error are used together to infer a systematic error, and the agar is explained as its cause.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-12-year-12-working-scientifically-5-3-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The five results were close together because the standard deviation was small, so random error was low. The mean was still a long way from the published value. The agar was too thick, which could have changed the size of the zones. This means the claim might be wrong.",
+                        "feedback": "Relevant features of the data are described and one source of error is identified. The link to the claim is limited, because uncertainty and the wider limitations are not assessed.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-year-12-working-scientifically-5-3-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The agar was too thick.",
+                        "feedback": "One relevant fact from the scenario. It is not linked to the data or to the claim.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-year-12-working-scientifically-5-4",
@@ -20872,7 +20987,120 @@
               {
                 "id": "dp-bio-12-heredity-2-5",
                 "description": "Use Punnett squares to solve inheritance problems, including autosomal dominant/recessive, codominance, incomplete dominance, multiple alleles and sex-linked",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-heredity-2-5-n0",
+                    "question": "Demonstrate, using a Punnett square, how parents with blood groups A and B can have a child with blood group O.",
+                    "verb": "DEMONSTRATE",
+                    "totalMarks": 4,
+                    "scenario": "ABO blood group is controlled by one autosomal gene with multiple alleles. The alleles IA and IB show codominance, and both are dominant over the recessive allele i. You may describe the Punnett square in words by naming the gametes and the genotype in each box.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Demonstrates clearly how a child with blood group O can occur, using correct parental genotypes, gametes and offspring genotypes, and links the genotype ii to the phenotype\n3 marks: Uses a mostly correct Punnett square to show how the genotype ii can occur\n2 marks: Identifies correct parental genotypes or correct gametes, with limited use of the Punnett square\n1 mark: Provides some relevant information about ABO inheritance",
+                    "keywords": [
+                      "Punnett square",
+                      "multiple alleles",
+                      "codominance",
+                      "recessive",
+                      "heterozygous",
+                      "gametes"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01"
+                    ],
+                    "markerNotes": [
+                      "The key step is recognising that both parents must be heterozygous, each carrying a hidden i allele.",
+                      "Accept a drawn or described Punnett square if the gametes and the four offspring genotypes are clear.",
+                      "Ratios and percentages are not required and earn no extra credit."
+                    ],
+                    "commonStudentErrors": [
+                      "Gives a parent the genotype IAIA or IBIB, which makes a group O child impossible.",
+                      "Places whole genotypes, not single alleles, along the edges of the Punnett square.",
+                      "Says that the AB child results from blending of the two alleles."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-heredity-2-5-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "A group O child has the genotype ii, so one recessive i allele must come from each parent. Both parents must therefore be heterozygous: the group A parent is IAi and the group B parent is IBi.\n\nIn the Punnett square, the gametes along one side are IA and i, and along the other are IB and i. The four boxes are IAIB, IAi, IBi and ii. The phenotype for IAIB is group AB because of codominance, IAi is group A and IBi is group B. The ii box has no dominant allele, so this child is group O. The square shows how multiple alleles can give a child a phenotype that neither parent has.",
+                        "feedback": "Correct parental genotypes, gametes and all four boxes are given, and the reason that ii gives group O is explained. This meets every part of the top row.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-heredity-2-5-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The parents are IAi and IBi. Each one can pass on the i allele. The child gets both i alleles and has blood group O.",
+                        "feedback": "The parental genotypes are correct and the result is stated. The Punnett square itself is not shown, so its use is limited.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-heredity-2-5-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Blood group O is recessive.",
+                        "feedback": "A relevant fact about ABO inheritance. No cross is shown.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-heredity-2-5-n1",
+                    "question": "Apply Punnett squares to both crosses to explain the results, and identify the inheritance pattern shown by each.",
+                    "verb": "APPLY",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A class studied two crosses. In cross 1, two pink-flowered snapdragons produced red, pink and white offspring. In cross 2, a white-eyed female fruit fly was crossed with a red-eyed male, and every female offspring had red eyes while every male offspring had white eyes. The allele for red eyes is dominant. You may describe each Punnett square in words. Do not calculate ratios.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Applies correct Punnett squares to both crosses to explain all of the results in detail, and identifies incomplete dominance and sex-linked inheritance with clear reasons\n5 marks: Applies Punnett squares to both crosses to explain most of the results, and identifies both inheritance patterns\n4 marks: Applies a Punnett square correctly to one cross, and makes a sound attempt at the other\n3 marks: Explains the results of one cross with some use of genotypes\n2 marks: Identifies one inheritance pattern, or gives some correct genotypes\n1 mark: Provides some relevant information about inheritance",
+                    "keywords": [
+                      "Punnett squares",
+                      "incomplete dominance",
+                      "sex-linked",
+                      "X chromosome",
+                      "heterozygous",
+                      "homozygous"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-01",
+                      "BI-12WS-06"
+                    ],
+                    "markerNotes": [
+                      "Strong responses use the evidence in the results to choose the pattern: an intermediate phenotype in cross 1, and a difference between the sexes in cross 2.",
+                      "Accept any clear allele symbols, provided that the X and Y chromosomes are shown for cross 2.",
+                      "The top row needs gametes and offspring genotypes for both crosses.",
+                      "Ratios are not required, because the question asks for an explanation of which phenotypes appear."
+                    ],
+                    "commonStudentErrors": [
+                      "Calls cross 1 codominance, although the pink plants show an intermediate colour and not separate patches of red and white.",
+                      "Gives male flies two alleles for eye colour in cross 2.",
+                      "Says that sons inherit the white-eye allele from their father."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-heredity-2-5-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Cross 1 shows incomplete dominance. Pink is an intermediate phenotype, so pink plants are heterozygous, with one red allele (R) and one white allele (W). In the Punnett square, each parent makes R gametes and W gametes. The boxes are RR, RW, RW and WW. The homozygous RR plants are red, the RW plants are pink and the homozygous WW plants are white, so all three colours appear.\n\nCross 2 shows sex-linked inheritance, because the result differs between males and females. The gene is on the X chromosome. The white-eyed female must be XrXr, so all of her gametes carry Xr. The red-eyed male is XRY, so his gametes carry either XR or Y.\n\nIn this Punnett square, every daughter is XRXr. She receives the dominant red allele from her father and has red eyes. Every son is XrY. He receives Y from his father and Xr from his mother, and has no second allele to mask it, so his eyes are white.\n\nPunnett squares therefore explain both results by showing which alleles the gametes can combine.",
+                        "feedback": "Both crosses are worked through from gametes to offspring phenotype, and each pattern is justified from the results. The point that sons have only one allele is made clearly.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-12-heredity-2-5-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "In cross 1 the pink plants are RW. Crossing them gives RR, which is red, RW, which is pink, and WW, which is white. This is incomplete dominance. In cross 2 the males are different from the females, so it might be on a sex chromosome.",
+                        "feedback": "Cross 1 is explained using genotypes. For cross 2 the difference between the sexes is noticed, but there are no genotypes to explain it.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-heredity-2-5-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Pink is a mix of red and white.",
+                        "feedback": "A relevant observation about cross 1. No alleles or inheritance pattern are given.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-heredity-2-6",
@@ -35044,17 +35272,357 @@
               {
                 "id": "dp-bio-12-biotechnology-2-8",
                 "description": "Assess the ethical and legal implications of using gene therapies in health care",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-2-8-n0",
+                    "question": "Explain why Australian law treats somatic gene therapy differently from editing that would be inherited.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "In Australia, some somatic gene therapies can be approved for use in patients. In contrast, it is generally a criminal offence to alter the genome of a human cell, such as an egg, sperm or embryo cell, with the intention that the change is inherited by descendants.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains clearly why the law treats the two uses differently, linking the cells altered to who is affected and to consent and risk\n3 marks: Explains one reason for the difference, with a sound link to the cells altered\n2 marks: Describes a difference between somatic and inherited changes, with a limited link to the law\n1 mark: Provides some relevant information about gene therapy",
+                    "keywords": [
+                      "somatic gene therapy",
+                      "inherited",
+                      "germline cells",
+                      "informed consent",
+                      "descendants",
+                      "unintended edits"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The central link is from the type of cell altered, to who carries the change, to who is able to consent.",
+                      "Strong responses give a reason for the legal difference and do not simply restate that one use is a crime.",
+                      "Accept reasons based on safety, consent or possible misuse for enhancement."
+                    ],
+                    "commonStudentErrors": [
+                      "States that all gene therapy is illegal in Australia.",
+                      "Says that somatic changes are passed on to the patient's children.",
+                      "Restates the law without giving a reason for it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-8-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Somatic gene therapy changes body cells, such as retinal or blood-forming cells. The change stays in the patient and is not inherited. The patient, or a parent of a young child, can give informed consent after hearing the risks, so the law can allow an approved treatment.\n\nEditing germline cells is different because the altered DNA can be passed to descendants. Those people cannot consent, yet they would carry any unintended edits, and harm could continue through many generations. It could also be misused to choose traits unrelated to disease. Because the possible harm is wider and hard to reverse, the law prohibits it instead of leaving the decision to one patient.",
+                        "feedback": "The type of cell is linked to who is affected, then to consent and risk, and finally to the legal difference. This is a complete cause-and-effect explanation.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-8-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Somatic gene therapy only changes the body cells of the patient. Editing an egg or embryo changes the children as well, so it is more serious and is banned.",
+                        "feedback": "The difference in who is affected is described. The reason for the ban is general, with nothing on consent or on risk.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-8-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Gene therapy changes a person's DNA.",
+                        "feedback": "A relevant fact. The two uses are not separated.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-2-8-n1",
+                    "question": "Assess the ethical and legal implications of using this gene therapy in health care.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A public hospital plans to offer an approved gene therapy to infants with a severe inherited muscle disease. A modified virus carries a working copy of the gene into body cells. The treatment is given once and is extremely expensive. Children treated in trials have improved, but they have been followed for only a few years.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a sound judgement about the use of the therapy, supported by a detailed assessment of both its ethical and its legal implications in this case\n5 marks: Makes a judgement supported by a sound assessment of ethical and legal implications\n4 marks: Explains ethical and legal implications, with some reference to the case\n3 marks: Describes some ethical or legal implications of gene therapy\n2 marks: Outlines one ethical or one legal implication\n1 mark: Provides some relevant information about gene therapy",
+                    "keywords": [
+                      "ethical implications",
+                      "legal implications",
+                      "gene therapies",
+                      "health care",
+                      "informed consent",
+                      "equitable access"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04",
+                      "BI-12WS-07"
+                    ],
+                    "markerNotes": [
+                      "Both the ethical side and the legal side must be assessed for the top row.",
+                      "Better responses separate the two: what the law requires, and what is fair or right even when the law allows it.",
+                      "Strong responses use the case, such as the infant's inability to consent, the single dose and the short follow-up.",
+                      "Accept either overall judgement if the reasons support it."
+                    ],
+                    "commonStudentErrors": [
+                      "Discusses designer babies, although this therapy alters body cells and not inherited DNA.",
+                      "Lists ethical issues only and leaves out the law.",
+                      "States that approval proves the treatment has no risks."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-8-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Using this therapy is justified, provided that consent, follow-up and access are managed well.\n\nThe strongest ethical argument in favour is benefit. The disease is severe, and one treatment could give an infant years of better movement. However, infants cannot decide for themselves. Parents must weigh the known benefit against uncertain long-term safety, and a dose of viral therapy cannot be withdrawn once given. Cost raises a second ethical issue. If the hospital funds only a few patients, equitable access suffers, and other areas of health care may lose money.\n\nLegal implications add protection. In Australia, gene therapies must be assessed for quality, safety and efficacy by the Therapeutic Goods Administration, and work with genetically modified viruses is regulated. Clinicians must also obtain informed consent from the parents, and could be liable if they do not explain the risks. The law sets minimum standards, but it does not decide who should receive a scarce treatment.\n\nOverall, the ethical implications of long-term safety and fair access are more difficult than the legal ones. The benefit is great enough to proceed, with children monitored for many years.",
+                        "feedback": "Ethical and legal implications are weighed separately using details from the case. The judgement is clear, has conditions and is supported throughout.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-8-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "An ethical implication is that a baby cannot agree to the treatment, so the parents decide. Another is the price, because some families may miss out. The law says that new treatments must be approved before a hospital can use them.",
+                        "feedback": "Relevant implications are described from both sides. They are not developed or weighed, and there is no judgement.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-8-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The treatment costs a lot of money.",
+                        "feedback": "One relevant fact from the scenario, with no implication drawn from it.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-2-9",
                 "description": "Compare the processes of 2 current biotechnologies used in diagnosing infectious diseases",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-2-9-n0",
+                    "question": "Compare the processes of the polymerase chain reaction (PCR) and the rapid antigen test in diagnosing COVID-19.",
+                    "verb": "COMPARE",
+                    "totalMarks": 4,
+                    "scenario": "Both tests can begin with a nasal swab. The virus that causes COVID-19 has an RNA genome and has proteins that act as antigens.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Compares the two processes clearly, showing relevant similarities and differences in what is detected and how it is detected\n3 marks: Compares the two processes, with at least one accurate difference explained\n2 marks: Describes one or both processes, with limited comparison\n1 mark: Provides some relevant information about one of the tests",
+                    "keywords": [
+                      "polymerase chain reaction",
+                      "rapid antigen test",
+                      "viral RNA",
+                      "amplification",
+                      "primers",
+                      "antibodies"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The comparison should be point by point: the target, whether the target is amplified, and how the result is seen.",
+                      "Strong responses include the step that converts viral RNA to DNA before PCR.",
+                      "At least one similarity, such as both detecting part of the virus itself, is needed for the top row."
+                    ],
+                    "commonStudentErrors": [
+                      "States that a rapid antigen test detects the patient's antibodies.",
+                      "Says that PCR copies the virus instead of a section of its genetic material.",
+                      "Describes the two tests separately and never compares them."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-9-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Both tests use a swab and both detect part of the virus itself, not the patient's immune response. They differ in their target and in their process.\n\nThe polymerase chain reaction detects viral RNA. The RNA is first copied into DNA, then primers bind to a viral sequence and repeated heating and cooling causes amplification. A fluorescent signal shows a positive result. In contrast, a rapid antigen test detects viral protein antigens. The sample moves along a strip where antibodies bind to the antigens and form a coloured line. There is no amplification, so its sensitivity is lower when little virus is present. PCR needs laboratory equipment and takes hours, whereas the rapid test gives a result in minutes.",
+                        "feedback": "Similarities and differences are both given, organised by target and process. The effect of amplification on sensitivity shows full understanding.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-9-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "PCR finds the genetic material of the virus and makes many copies of it in a laboratory. A rapid antigen test finds virus proteins and shows a line on a strip.",
+                        "feedback": "Both processes are described briefly and correctly. The comparison is limited, because the similarities and differences are not drawn out.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-9-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "PCR is done in a laboratory.",
+                        "feedback": "One relevant fact about one test. Neither process is described.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-2-9-n1",
+                    "question": "Recommend which of the two biotechnologies should be used for each patient, comparing the processes in your answer.",
+                    "verb": "RECOMMEND",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A clinic in north Queensland can order two tests for dengue. Test 1 uses the polymerase chain reaction (PCR) to detect viral RNA in blood. Test 2 is an enzyme-linked immunosorbent assay (ELISA) that detects IgM antibodies made against the virus. Patient A has had a fever for two days. Patient B recovered from a fever and is being tested three weeks after it began.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Recommends an appropriate test for each patient, justified by a detailed comparison of the two processes and the timing of the infection\n5 marks: Recommends an appropriate test for each patient, justified by a sound comparison of the processes\n4 marks: Recommends an appropriate test for each patient, with some explanation of the processes\n3 marks: Recommends an appropriate test for one patient, with a relevant reason, or describes both processes\n2 marks: Outlines a relevant feature of one or both tests\n1 mark: Provides some relevant information about testing",
+                    "keywords": [
+                      "polymerase chain reaction",
+                      "ELISA",
+                      "viral RNA",
+                      "IgM antibodies",
+                      "enzyme",
+                      "amplification"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04",
+                      "BI-12-02"
+                    ],
+                    "markerNotes": [
+                      "The top row needs both recommendations and a comparison that explains them, not two separate descriptions.",
+                      "Strong responses link each target to timing: viral RNA is present early, while antibodies take several days to build up.",
+                      "Better responses point out a limitation, such as antibodies to related viruses giving a misleading ELISA result."
+                    ],
+                    "commonStudentErrors": [
+                      "Recommends the antibody ELISA for Patient A, although few antibodies have been made after two days.",
+                      "Describes ELISA as a test that copies DNA.",
+                      "Says that a negative PCR result after three weeks proves that the person never had dengue."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-9-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "I recommend PCR for Patient A and the ELISA for Patient B.\n\nBoth tests use a blood sample, but they detect different things. In the polymerase chain reaction, viral RNA is copied into DNA. Primers bind to a dengue sequence, and cycles of heating and cooling cause amplification until it can be detected. ELISA has no amplification of genetic material. Instead, IgM antibodies in the sample are captured on a plate, and an enzyme linked to a detecting reagent causes a colour change.\n\nPatient A has been ill for only two days. The virus is likely to be in the blood, so PCR can find it. The immune response has not yet made enough antibodies, so ELISA could give a false negative.\n\nPatient B is three weeks past the start of the fever. Viral RNA has probably been cleared, so PCR could give a false negative. IgM antibodies usually remain for weeks, which makes ELISA the better choice. One limitation is that antibodies to a related virus may also bind, so a positive ELISA should be confirmed.\n\nThe best test therefore depends on the stage of the infection.",
+                        "feedback": "Both recommendations are correct and justified by linking each target to the timing of infection. The processes are compared directly, and a limitation is recognised.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-9-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Patient A should have PCR, because the virus is still in the blood after two days. PCR makes copies of the genetic material so it can be found. The other test looks for antibodies, which the body makes to fight the virus.",
+                        "feedback": "One recommendation is given with a relevant reason. There is no recommendation for Patient B, and the processes are described rather than compared.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-9-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Patient A is still sick, so test them now.",
+                        "feedback": "A relevant point about timing. No test is named and no process is described.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-2-10",
                 "description": "Conduct a secondary-source investigation to evaluate the use of biotechnologies on the prevalence of mosquito-borne diseases",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-2-10-n0",
+                    "question": "Outline how the student could conduct this secondary-source investigation so that the conclusion is reliable and valid.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 4,
+                    "scenario": "Hypothetical: A student is investigating the question: 'Has the release of mosquitoes carrying Wolbachia bacteria reduced the prevalence of dengue?' The student's first search returned a news article, a page from the organisation that runs the releases, and a published randomised trial.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Outlines a logical investigation that covers finding, judging and comparing sources, and links these steps to reliability and validity\n3 marks: Outlines several relevant steps, with a link to reliability or validity\n2 marks: Outlines some relevant steps for using secondary sources\n1 mark: Provides some relevant information about secondary sources",
+                    "keywords": [
+                      "secondary-source investigation",
+                      "prevalence",
+                      "Wolbachia",
+                      "reliability",
+                      "validity",
+                      "peer-reviewed"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12WS-02",
+                      "BI-12WS-03"
+                    ],
+                    "markerNotes": [
+                      "Reliability here means agreement between independent sources. Validity means that the sources actually answer the question.",
+                      "Strong responses use the three sources named and say how each should be treated.",
+                      "Credit a check of whether a source reports prevalence or the number of new cases."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes a first-hand experiment with mosquitoes instead of an investigation of sources.",
+                      "Says a source is reliable because it is on the internet or was easy to find.",
+                      "Treats the organisation's own page as independent evidence."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-10-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The student should first define the question, including the disease, the places and the measure of prevalence. For validity, chosen sources must compare dengue in areas with Wolbachia releases and in similar control areas, or before and after releases.\n\nNext, the student should find peer-reviewed studies and health data. The randomised trial should carry the most weight. The news article can lead to original studies, and the organisation's page should be checked for bias because it runs the program.\n\nThe student should then record the location, sample size and dengue data from each source in a table. If independent studies from different places agree, reliability is higher. The conclusion of the secondary-source investigation should explain any disagreement.",
+                        "feedback": "The steps are in a logical order and use the sources named. Reliability and validity are each linked to a specific action.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-10-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The student should look for more sources, such as scientific journals. They should compare what each one says about dengue and write down the results in a table.",
+                        "feedback": "Relevant steps are outlined. There is no link to reliability or validity, and the quality of the sources is not judged.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-10-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Use more than one website.",
+                        "feedback": "A relevant but very general suggestion.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-2-10-n1",
+                    "question": "Evaluate the use of biotechnologies in reducing the prevalence of mosquito-borne diseases, using the findings from the secondary-source investigation.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 8,
+                    "scenario": "A student's secondary-source investigation found the following. (1) A randomised trial in Yogyakarta, Indonesia, released Aedes aegypti mosquitoes carrying Wolbachia, a bacterium that reduces the ability of the mosquitoes to transmit dengue. Dengue incidence was about 77% lower in release areas than in control areas. (2) Local dengue transmission almost stopped in parts of north Queensland after Wolbachia became established. (3) Some projects release genetically modified male mosquitoes whose female offspring die before adulthood, which lowers mosquito numbers while releases continue. (4) Recombinant malaria vaccines reduce malaria in young children, but several doses are needed and protection is partial.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "8 marks: Makes a sustained and well-supported judgement about the use of biotechnologies, using detailed evidence from the findings and weighing effectiveness against limitations\n7 marks: Makes a sound judgement supported by relevant evidence from the findings, with effectiveness and limitations considered\n5-6 marks: Makes a judgement with some supporting evidence, and explains strengths or limitations of more than one biotechnology\n3-4 marks: Describes the effect of at least one biotechnology on a mosquito-borne disease, with limited evaluation\n2 marks: Outlines a relevant feature of one biotechnology\n1 mark: Provides some relevant information about mosquito-borne diseases",
+                    "keywords": [
+                      "biotechnologies",
+                      "prevalence",
+                      "mosquito-borne diseases",
+                      "Wolbachia",
+                      "dengue",
+                      "malaria"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "The top row needs an overall judgement about biotechnologies as a group, built from more than one of the findings.",
+                      "Strong responses comment on the quality of the evidence, such as the strength of a randomised trial with control areas.",
+                      "Better responses notice that a fall in incidence (new cases) leads to a fall in prevalence (existing cases), so the terms are related but not the same.",
+                      "Quoting a figure earns credit only when it is used to support a point."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes Wolbachia as a genetic modification of the mosquito.",
+                      "Claims that biotechnologies have eliminated dengue or malaria worldwide.",
+                      "Restates the four findings without making a judgement.",
+                      "Assumes that a method that works for dengue will also work for malaria, which is spread by a different mosquito."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-10-n1-s1",
+                        "source": "AI",
+                        "mark": 8,
+                        "answer": "Biotechnologies are a highly effective way to reduce the prevalence of some mosquito-borne diseases, but their success depends on the disease and they work best alongside other controls.\n\nThe strongest evidence is for Wolbachia and dengue. In the Yogyakarta trial, dengue incidence was about 77% lower in release areas than in control areas. Because areas were chosen at random, other causes such as weather are unlikely to explain the difference. The Queensland finding supports this, since local transmission almost stopped after the bacterium became established. Fewer new cases mean fewer people infected at any time, so prevalence falls. Wolbachia can also spread through the mosquito population, so the effect can last without constant releases.\n\nThe other methods are more limited. Releasing genetically modified males lowers mosquito numbers, but the population can recover when releases stop, so costs continue. The finding also reports mosquito numbers, not disease, which is weaker evidence for the question. Recombinant malaria vaccines protect young children directly, and even partial protection can prevent many cases where malaria is common. However, several doses are needed, which is difficult where health services are limited.\n\nThe investigation itself has limits. The strongest results come from only a few places and one disease. They cannot be assumed for malaria, which is spread by Anopheles mosquitoes. Community support is also essential, because people must accept mosquitoes being released near their homes.\n\nOverall, the evidence strongly supports using Wolbachia against dengue. Vaccines and genetically modified mosquitoes are useful but less complete. None of these biotechnologies replaces bed nets, removal of breeding sites and disease monitoring, so they should be combined with them.",
+                        "feedback": "A clear judgement is sustained from the first line to the last. The findings are weighed by the quality of their evidence, and limits on both the methods and the investigation are recognised.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-10-n1-s2",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Wolbachia mosquitoes were released in Yogyakarta, and dengue was about 77% lower there than in the control areas. This shows that it works well. In north Queensland dengue almost stopped spreading as well. There are also vaccines for malaria, but children need several doses and they are not fully protected. This means biotechnology is helpful, but it does not solve everything.",
+                        "feedback": "The effects of two biotechnologies are described using the findings. The evaluation is limited, because the evidence is reported and not weighed.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-2-10-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Mosquitoes spread dengue.",
+                        "feedback": "A relevant fact about a mosquito-borne disease. No biotechnology is mentioned.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-2-11",
@@ -35180,7 +35748,121 @@
               {
                 "id": "dp-bio-12-biotechnology-3-1",
                 "description": "Discuss Aboriginal and Torres Strait Islander Peoples’ uses and applications of biotechnologies",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-1-n0",
+                    "question": "Explain why the traditional production of way-a-linah can be described as a use of biotechnology.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "Tasmanian Aboriginal people traditionally made a fermented drink, way-a-linah, from the sugary sap of the cider gum. People used stone tools to bore a hole in the trunk and cut a basin to collect the sap, then covered it with a flat stone and left it to ferment. Scientists have since used DNA sequencing to identify many naturally occurring bacteria and yeasts in the sap.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains clearly why the process is a biotechnology, linking the use of living microorganisms to the product and to the control of conditions by people\n2 marks: Explains one link between microorganisms and the drink produced\n1 mark: Provides some relevant information about fermentation or biotechnology",
+                    "keywords": [
+                      "biotechnology",
+                      "Aboriginal people",
+                      "microorganisms",
+                      "fermentation",
+                      "yeasts",
+                      "alcohol"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The key link is that people deliberately used living organisms to make a useful product.",
+                      "Strong responses refer to a condition that people controlled, such as collecting the sap or covering it.",
+                      "Biotechnology does not need to involve genetic modification or a modern laboratory."
+                    ],
+                    "commonStudentErrors": [
+                      "States that it is not biotechnology because no genes were changed.",
+                      "Says that the DNA sequencing is what makes the drink a biotechnology.",
+                      "Describes the steps but does not mention living organisms."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-1-n0-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Biotechnology is the use of living organisms to make a useful product. Tasmanian Aboriginal people used microorganisms that occur naturally in cider gum sap. Yeasts and bacteria feed on the sugars and change them by fermentation, producing alcohol and new flavours. People controlled the process by collecting the sap and covering it while it fermented, so it was a deliberate use of living things.",
+                        "feedback": "A definition is applied to this process. The microorganisms, the product and the role of people are all linked.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-1-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Yeasts in the sap turn the sugar into alcohol. This is biotechnology because living things make the drink.",
+                        "feedback": "One clear link is made between the living organisms and the product. The deliberate control of the process by people is not explained.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-1-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The sap is left to ferment.",
+                        "feedback": "A relevant fact from the stimulus, with no explanation.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-1-n1",
+                    "question": "Discuss Aboriginal and Torres Strait Islander Peoples' traditional and contemporary uses and applications of biotechnologies, including how their knowledge should be recognised when new products are developed.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Some Aboriginal Peoples process cycad seeds, which are toxic when raw, by methods such as soaking in water and, in some places, fermentation. In a recent partnership, the Indjalandji-Dhidhanu People of north-west Queensland and the University of Queensland have worked together to develop materials from very fine fibres in spinifex grass, under agreements about intellectual property and benefits.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses traditional and contemporary uses of biotechnologies in detail, and provides a well-reasoned discussion of how knowledge should be recognised\n5 marks: Discusses traditional and contemporary uses soundly, with relevant points about recognition of knowledge\n4 marks: Explains at least one use of a biotechnology and makes a relevant point about recognition of knowledge\n3 marks: Describes uses of biotechnologies, with limited discussion\n2 marks: Outlines one use of a biotechnology\n1 mark: Provides some relevant information about the use of plants or microorganisms",
+                    "keywords": [
+                      "Aboriginal and Torres Strait Islander Peoples",
+                      "biotechnologies",
+                      "fermentation",
+                      "cycad seeds",
+                      "spinifex",
+                      "intellectual property"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04",
+                      "BI-12WS-07"
+                    ],
+                    "markerNotes": [
+                      "Strong responses explain the biology of a use, such as how soaking removes a water-soluble toxin.",
+                      "The top row needs more than one point of view on recognition, such as the gains from partnership and the risk of knowledge being used without consent.",
+                      "Better responses name the People or place where the information allows, and avoid treating all communities as the same.",
+                      "Accept other well-documented uses, such as medicinal plants."
+                    ],
+                    "commonStudentErrors": [
+                      "Writes as if these uses belong only to the past.",
+                      "Treats all communities as having one culture and one set of practices.",
+                      "Describes the products but says nothing about consent, ownership or benefits.",
+                      "Says that knowledge is free to use because it is old."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-1-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Aboriginal and Torres Strait Islander Peoples have diverse cultures, and biotechnologies are part of both long-standing and current practice.\n\nCycad seeds are one use. The raw seeds contain toxins that dissolve in water, so soaking washes them out. In some places, fermentation by microorganisms also helps to break toxins down. This makes a poisonous seed a safe source of starch, and it shows careful testing and knowledge passed between generations.\n\nSpinifex is a contemporary application. The Indjalandji-Dhidhanu People and university researchers are developing materials from its fine fibres. Traditional knowledge of the plant and laboratory methods both contribute.\n\nSuch projects can bring jobs, income and new products. However, there is a risk that companies use knowledge without consent, or patent a product and keep the profits. Patent law usually rewards a new invention by named inventors, so it may not protect knowledge that a community has held for generations.\n\nA partnership is fairer when consent comes first, intellectual property is agreed in writing and there is benefit sharing. Communities should also be able to refuse or to keep some knowledge private. Recognition therefore means shared control, not only a thank you in a report.",
+                        "feedback": "Traditional and current uses are explained with sound biology. Benefits and risks are both considered, leading to a reasoned view of what recognition should involve.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-1-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Some Aboriginal Peoples soak cycad seeds in water to remove the poison so that they can be eaten. Spinifex grass is now used to make new materials with a university. These are both useful, and they show a lot of knowledge about plants.",
+                        "feedback": "Two uses are described correctly. The discussion is limited, because the recognition of knowledge is not considered beyond a general comment.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-1-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Cycad seeds are soaked.",
+                        "feedback": "One relevant fact from the stimulus. Its purpose is not given.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-3-2",
@@ -35400,22 +36082,475 @@
               {
                 "id": "dp-bio-12-biotechnology-3-3",
                 "description": "Conduct a secondary-source investigation on a current plant reproductive technology used to support biodiversity in Australia",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-3-n0",
+                    "question": "Describe how plant tissue culture could be used to produce many native guava plants from a small amount of shoot material.",
+                    "verb": "DESCRIBE",
+                    "totalMarks": 4,
+                    "scenario": "The native guava is an Australian rainforest plant that is now critically endangered in New South Wales because of the fungal disease myrtle rust. Wild plants produce very few viable seeds. The Australian PlantBank has grown the species in tissue culture.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Describes the main stages of tissue culture accurately and in order, from sterile shoot material to plants growing in soil\n3 marks: Describes most stages of tissue culture, with minor gaps\n2 marks: Outlines some features of tissue culture\n1 mark: Provides some relevant information about growing plants",
+                    "keywords": [
+                      "plant tissue culture",
+                      "shoot material",
+                      "sterilised",
+                      "nutrient medium",
+                      "plant hormones",
+                      "genetically identical"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a clear sequence: sterile material, multiplication, rooting, then hardening before planting.",
+                      "Strong responses say why a step is needed, such as sterilising to stop microbes from overgrowing the culture.",
+                      "Credit the idea that plants from one parent are clones."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes planting a cutting straight into soil, which is not tissue culture.",
+                      "Says that fertilisation takes place in the culture.",
+                      "Leaves out sterile conditions."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-3-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Small pieces of shoot material are cut from a healthy plant. In plant tissue culture, their surface is sterilised so that fungi and bacteria do not overgrow them. The pieces are placed in sterile containers on a nutrient medium that supplies sugars, minerals and plant hormones.\n\nThe hormones make the cells divide and form many new shoots. These shoots are separated and moved to fresh medium, so numbers increase quickly without seeds. Shoots are then moved to a medium with hormones that promote roots. Finally, the small plants are moved to soil and slowly adjusted to normal air before planting. Plants from the same parent are genetically identical.",
+                        "feedback": "The stages are accurate and in order, and reasons are given for sterilising and for the hormones. This meets the top row.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-3-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Small pieces of the plant are put in a container with nutrients. They grow into new shoots, and then the shoots are planted in soil.",
+                        "feedback": "Some correct features are outlined. Sterile conditions, hormones and root formation are missing.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-3-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "New plants can be grown without seeds.",
+                        "feedback": "A relevant idea, but the process is not described.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-3-n1",
+                    "question": "Assess the use of tissue culture to support biodiversity in Australia, using the student's findings.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: A student carried out a secondary-source investigation on tissue culture of Australian rainforest plants threatened by myrtle rust. A peer-reviewed paper reported that wild plants now set little viable seed, that many cultures were lost to contamination, and that some cultures came from very few parent plants. A botanic garden's website reported that cultured plants are kept safely in its collection. No source reported large populations restored to the wild.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a sound judgement about the use of tissue culture to support biodiversity, supported by a detailed assessment of its benefits and limitations using the findings\n5 marks: Makes a judgement supported by a sound assessment of benefits and limitations\n4 marks: Explains benefits and limitations, with some use of the findings\n3 marks: Describes some benefits or limitations of tissue culture\n2 marks: Outlines one benefit or one limitation of tissue culture\n1 mark: Provides some relevant information about threatened plants",
+                    "keywords": [
+                      "tissue culture",
+                      "biodiversity",
+                      "secondary-source investigation",
+                      "viable seed",
+                      "genetic diversity",
+                      "contamination"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "The top row needs a judgement about biodiversity, not only about whether plants can be grown.",
+                      "Strong responses separate species survival from genetic diversity within the species.",
+                      "Better responses comment on the sources, such as the botanic garden reporting on its own work or the missing evidence of return to the wild."
+                    ],
+                    "commonStudentErrors": [
+                      "Claims that cloning increases genetic diversity.",
+                      "States that the species has been saved because plants are held in a collection.",
+                      "Ignores that myrtle rust is still present in the wild."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-3-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Tissue culture is valuable for preventing extinction, but on its own it gives only limited support to biodiversity.\n\nIts main benefit is that it does not need seed. The peer-reviewed paper found that wild plants set little viable seed, so seed banking alone may fail. Tissue culture can multiply plants from shoots, and the botanic garden keeps them away from the threat. This protects the species and buys time for research.\n\nThere are important limitations. Many cultures were lost to contamination, so the method is slow and costly. Cultured plants are clones, and some came from very few parents. Genetic diversity is therefore low, and the plants may share the same weakness to disease. Myrtle rust is also still present in the wild, so clones that are not resistant could die when planted out.\n\nThe secondary-source investigation has limits too. The garden was reporting on its own work, and no source showed large populations restored.\n\nOverall, tissue culture is a strong emergency measure. To support biodiversity in the long term, shoots should be collected from many wild plants, and it should be combined with a search for rust-resistant plants.",
+                        "feedback": "Species survival and genetic diversity are weighed separately, and the findings are used throughout. The judgement is clear and the sources are also assessed.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-3-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Tissue culture is good because plants can be grown without seed. This helps species that have been damaged by myrtle rust. A problem is that many cultures were lost to contamination. The plants are also clones.",
+                        "feedback": "A benefit and two limitations are described from the findings. Their effect on biodiversity is not explained and there is no judgement.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-3-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Myrtle rust kills some plants.",
+                        "feedback": "A relevant fact about the threat. Tissue culture is not addressed.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-3-4",
                 "description": "Discuss how bioinformatics is used to determine the health of an ecosystem",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-4-n0",
+                    "question": "Outline how bioinformatics can turn DNA from a water sample into information about the health of a river ecosystem.",
+                    "verb": "OUTLINE",
+                    "totalMarks": 3,
+                    "scenario": "Organisms leave traces of DNA in water through skin cells, mucus and waste. This is called environmental DNA (eDNA). A laboratory can sequence eDNA from many species in one water sample, which produces a very large set of sequences.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Outlines how sequences are processed and matched to a database to identify species, and links the species found to ecosystem health\n2 marks: Outlines how sequences are used to identify species, with a limited link to ecosystem health\n1 mark: Provides some relevant information about DNA or bioinformatics",
+                    "keywords": [
+                      "bioinformatics",
+                      "ecosystem",
+                      "environmental DNA",
+                      "reference database",
+                      "sequences",
+                      "indicator species"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-03",
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The role of bioinformatics is the computer processing and matching of sequences, not the collection of water.",
+                      "The top row needs the final step from a species list to a statement about health.",
+                      "Accept any suitable link to health, such as pollution-sensitive species, invasive species or the variety of species present."
+                    ],
+                    "commonStudentErrors": [
+                      "Describes collecting and sequencing the DNA but not how the data are analysed.",
+                      "Says that bioinformatics counts exactly how many animals live in the river.",
+                      "Lists species without saying what they show about health."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-4-n0-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The environmental DNA is sequenced, and computer programs remove poor-quality sequences and group those that are alike. Bioinformatics then compares each group with a reference database of known species to find a match. This produces a list of the species present. If the list includes many native species and indicator species that are sensitive to pollution, the river ecosystem is likely to be healthy.",
+                        "feedback": "The processing, matching and interpretation steps are outlined in order. The final link to health is specific.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-4-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "A computer compares the DNA sequences with a database of known species. This shows which species live in the river.",
+                        "feedback": "The matching step is correct. The response does not say how the species list shows whether the river is healthy.",
+                        "band": 1
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-4-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The DNA comes from animals in the water.",
+                        "feedback": "A relevant fact from the stimulus. Bioinformatics is not outlined.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-4-n1",
+                    "question": "Discuss how bioinformatics is used to determine the health of this wetland, including the limitations of the evidence.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Hypothetical: Ecologists collected water from a New South Wales wetland before and after a restoration project. Environmental DNA (eDNA) from each sample was sequenced and matched to a reference database. After restoration, more native fish, frog and pollution-sensitive insect species were detected, and one invasive fish was still present. Many sequences matched no species in the database.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses in detail how bioinformatics is used to determine the health of the wetland, with well-reasoned points about both its value and its limitations\n5 marks: Discusses the use of bioinformatics soundly, with value and limitations linked to the wetland\n4 marks: Explains how bioinformatics is used, with some reference to its value and limitations\n3 marks: Describes how bioinformatics is used, or describes some findings, with limited discussion\n2 marks: Outlines one use or one limitation of bioinformatics\n1 mark: Provides some relevant information about the wetland",
+                    "keywords": [
+                      "bioinformatics",
+                      "health of an ecosystem",
+                      "eDNA",
+                      "reference database",
+                      "native fish",
+                      "invasive fish"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-03",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Strong responses use the before and after comparison, because one list of species means little without something to compare it with.",
+                      "The top row needs both value and limitations, each tied to the wetland results.",
+                      "Better responses explain that detection shows presence and does not reliably show population size.",
+                      "Credit suggestions for combining eDNA with field surveys or water testing."
+                    ],
+                    "commonStudentErrors": [
+                      "Treats a higher number of sequences as proof of a larger population.",
+                      "Says that unmatched sequences are new species.",
+                      "Ignores the invasive fish when judging health.",
+                      "Describes the sequencing but not the analysis of the data."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-4-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The health of an ecosystem can be judged from which species live there, and bioinformatics makes this possible from water samples.\n\nComputer programs sort the eDNA sequences and match them with a reference database. This gives a list of species from before and after restoration. More native fish, frogs and pollution-sensitive insects were detected afterwards. Greater species richness and the presence of sensitive insects suggest cleaner water and a more complete food web, so health has probably improved. The method is also valuable because one sample can detect many species, including shy ones, without trapping them.\n\nHowever, the evidence has limitations. Many sequences had no match, so species missing from the database were overlooked. Detection shows that a species is present, but it does not reliably show abundance, so a few frogs could look the same as many. DNA can also flow in from upstream or remain after an animal has gone. The invasive fish was still detected, which shows that a threat remains.\n\nBioinformatics is therefore a powerful way to detect change in the wetland. Its results are more convincing when they are combined with field counts and water quality tests over several seasons.",
+                        "feedback": "The analysis is explained and then used to interpret the wetland results. Value and limitations are both developed, and the closing view follows from them.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-4-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The DNA was matched to a database to find which species were there. After the restoration there were more native fish, frogs and insects, so the wetland is healthier. An invasive fish was still there, which is a problem.",
+                        "feedback": "The use of the database and the findings are described. The limitations of the evidence are not discussed.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-4-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There were more frogs after the project.",
+                        "feedback": "One relevant finding, with no link to bioinformatics or to health.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-3-5",
                 "description": "Use an example to account for the use of bioinformatics to inform decisions about the conservation of an Australian species",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-5-n0",
+                    "question": "Account for the use of bioinformatics in choosing which Tasmanian devils to breed in the insurance population.",
+                    "verb": "ACCOUNT",
+                    "totalMarks": 4,
+                    "scenario": "Tasmanian devils are endangered because of devil facial tumour disease, a contagious cancer. An insurance population of healthy devils is kept in zoos, wildlife parks and other protected sites. Scientists have sequenced the devil genome and can compare DNA from many individuals.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Accounts clearly for the use of bioinformatics, linking the comparison of genomes to breeding choices and to the survival of the species\n3 marks: Accounts for the use of bioinformatics, with a sound link to genetic diversity or inbreeding\n2 marks: Describes how DNA information is used, with a limited reason\n1 mark: Provides some relevant information about Tasmanian devils",
+                    "keywords": [
+                      "bioinformatics",
+                      "insurance population",
+                      "Tasmanian devils",
+                      "genetic diversity",
+                      "relatedness",
+                      "inbreeding"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-03",
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The verb asks for reasons, so the response should move from the data, to the decision, to the benefit for the species.",
+                      "Strong responses explain why computers are needed, such as comparing many positions across the genomes of many animals.",
+                      "Accept a reason based on immune genes if it is linked to disease or adaptation."
+                    ],
+                    "commonStudentErrors": [
+                      "Says that bioinformatics cures devil facial tumour disease.",
+                      "Describes the disease at length but gives no reason for using bioinformatics.",
+                      "Suggests breeding only the most similar devils to keep the species pure."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-5-n0-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The insurance population is a limited number of animals, so there is a high risk that relatives will breed. Inbreeding makes harmful recessive conditions more likely and lowers genetic diversity.\n\nBioinformatics is used because it can compare many DNA positions across the genomes of many devils, which people could not do by eye. It measures relatedness, even when an animal's family history is unknown. Managers can then pair devils that are not closely related and carry different alleles. This keeps more genetic diversity in the population. Tasmanian devils released from it are then healthier as a group and more likely to adapt to disease or environmental change.",
+                        "feedback": "The reasons run from the problem, to the data, to the breeding choice and its benefit. The need for computer analysis is also explained.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-5-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Scientists compare the DNA of the devils to see which ones are related. They can then avoid breeding animals from the same family.",
+                        "feedback": "A correct use is described. The reason is limited, because the harm caused by inbreeding is not explained.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-5-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Devils are dying from a disease.",
+                        "feedback": "A relevant fact. The use of bioinformatics is not addressed.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-5-n1",
+                    "question": "Analyse how these bioinformatics findings can inform decisions about conserving the Tasmanian devil. Include one limitation of the evidence.",
+                    "verb": "ANALYSE",
+                    "totalMarks": 6,
+                    "scenario": "In 2022, researchers published a comparison of DNA from hundreds of wild Tasmanian devils and devils in the insurance population. The two groups had similar levels of genetic diversity, including in immune genes. The insurance population had fewer genetic variants typical of devils from north-eastern and south-western Tasmania. Wild populations have fallen sharply because of devil facial tumour disease.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Analyses the findings in detail, showing clearly how each one informs a conservation decision and recognising a limitation of the evidence\n5 marks: Analyses the findings soundly, linking them to conservation decisions\n4 marks: Explains how one finding informs a decision, and makes a relevant point about another\n3 marks: Describes the findings, with a limited link to conservation decisions\n2 marks: Outlines one finding or one conservation action\n1 mark: Provides some relevant information about the conservation of devils",
+                    "keywords": [
+                      "bioinformatics",
+                      "conservation",
+                      "Tasmanian devil",
+                      "genetic diversity",
+                      "insurance population",
+                      "immune genes"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-03",
+                      "BI-12WS-05"
+                    ],
+                    "markerNotes": [
+                      "Strong responses draw a separate decision from each finding: release devils from the insurance population, and add founders from the under-represented regions.",
+                      "The top row needs a limitation, such as genetic data not showing whether released animals survive.",
+                      "Better responses explain why immune genes matter to a species threatened by disease."
+                    ],
+                    "commonStudentErrors": [
+                      "States that the insurance population is resistant to the disease because its immune genes are diverse.",
+                      "Repeats the findings without saying what managers should do.",
+                      "Says that the insurance population should be closed because it is similar to the wild one."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-5-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The findings turn DNA data into two main decisions about conservation of the Tasmanian devil.\n\nFirst, bioinformatics showed that the insurance population has genetic diversity similar to that of wild devils, including in immune genes. This means that captive breeding has not caused a serious loss of alleles. Managers can therefore use these devils for translocation into wild populations that have declined. Adding them may reduce inbreeding, and varied immune genes give natural selection more to act on when disease is present.\n\nSecond, variants from the north-east and south-west were under-represented. If this were ignored, alleles found mainly in those regions could be lost as wild numbers fall. The finding tells managers where to collect new founders, so limited money is spent where it adds the most diversity.\n\nThe data also have a limitation. They show which alleles are present, not whether released devils will survive, breed or avoid the disease. Translocated animals must still be monitored, and threats such as road deaths must be managed.\n\nBioinformatics therefore guides which devils to move and where to find new ones, while field evidence is needed to show whether those decisions work.",
+                        "feedback": "Each finding is broken down and connected to a specific decision. The limitation is relevant and explains why field monitoring is still needed.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-5-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "The devils in the insurance population have about the same genetic diversity as the wild ones, so they are healthy enough to be released. There are not many from the north-east or south-west. The wild population is dropping because of the disease.",
+                        "feedback": "The findings are described and one is linked to release. The second finding is not used to support a decision.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-5-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some devils are kept safe from the disease.",
+                        "feedback": "A relevant conservation action. The findings are not used.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-3-6",
                 "description": "Discuss the benefits and ethical implications of using a genetically modified plant to address a nutritional deficiency",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-6-n0",
+                    "question": "Explain how genetically modified Golden Rice could help to address vitamin A deficiency.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 3,
+                    "scenario": "Vitamin A deficiency can cause blindness and weaken immunity, especially in young children. The white grain of ordinary rice contains almost no beta-carotene. Golden Rice contains added genes, one from a plant and one from a soil bacterium, that allow beta-carotene to be made in the grain.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "3 marks: Explains clearly how the added genes lead to a change in the grain and how eating it could reduce the deficiency\n2 marks: Explains one link between the modification, the grain and the deficiency\n1 mark: Provides some relevant information about Golden Rice or vitamin A",
+                    "keywords": [
+                      "genetically modified",
+                      "Golden Rice",
+                      "vitamin A deficiency",
+                      "beta-carotene",
+                      "enzymes",
+                      "added genes"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04"
+                    ],
+                    "markerNotes": [
+                      "The full chain is genes, enzymes, beta-carotene in the grain, then vitamin A made in the body.",
+                      "Strong responses say that rice is a staple food, which explains why it was chosen.",
+                      "Beta-carotene is converted to vitamin A by the body. The rice does not contain vitamin A itself."
+                    ],
+                    "commonStudentErrors": [
+                      "States that vitamin A genes are added to people.",
+                      "Says that the rice is sprayed or coated with vitamin A.",
+                      "Describes the deficiency but not the effect of the modification."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-6-n0-s1",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Golden Rice is genetically modified with added genes that code for enzymes. These enzymes complete the pathway that makes beta-carotene, so it builds up in the grain. When people eat the rice, the body converts beta-carotene into vitamin A. Because rice is a staple food in many affected regions, regular meals could raise vitamin A levels and reduce vitamin A deficiency.",
+                        "feedback": "The cause-and-effect chain is complete, from the added genes to the body's supply of vitamin A.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-6-n0-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The new genes make the rice produce beta-carotene. The body can turn this into vitamin A when people eat the rice.",
+                        "feedback": "One clear link is explained. The role of enzymes and the importance of rice as a staple food are missing.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-6-n0-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Golden Rice has more nutrients.",
+                        "feedback": "A general but relevant statement. The modification is not explained.",
+                        "band": 1
+                      }
+                    ]
+                  },
+                  {
+                    "id": "prompt-bio-12-biotechnology-3-6-n1",
+                    "question": "Discuss the benefits and ethical implications of using a genetically modified plant, such as Golden Rice, to address a nutritional deficiency.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 6,
+                    "scenario": "Golden Rice was developed to provide beta-carotene, which the body converts to vitamin A. Licences allow small-scale farmers in developing countries to use it without paying royalties. The Philippines approved commercial growing in 2021, but a court halted it in 2024 after farmers and other groups raised concerns about safety evidence and effects on the environment.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Discusses benefits and ethical implications in detail, with well-reasoned points for and against using the genetically modified plant\n5 marks: Discusses benefits and ethical implications soundly, with relevant points for and against\n4 marks: Explains at least one benefit and at least one ethical implication\n3 marks: Describes some benefits or ethical implications, with limited discussion\n2 marks: Outlines one benefit or one ethical implication\n1 mark: Provides some relevant information about genetically modified plants",
+                    "keywords": [
+                      "genetically modified plant",
+                      "nutritional deficiency",
+                      "beta-carotene",
+                      "ethical implications",
+                      "Golden Rice",
+                      "informed choice"
+                    ],
+                    "linkedOutcomes": [
+                      "BI-12-04",
+                      "BI-12WS-07"
+                    ],
+                    "markerNotes": [
+                      "The top row needs ethical implications that are explained, such as who decides, who carries the risk and who gains.",
+                      "Strong responses consider the ethics of not using the plant as well as the ethics of using it.",
+                      "Better responses compare Golden Rice with alternatives such as supplements or a more varied diet.",
+                      "Accept another suitable plant if its nutritional purpose is clear."
+                    ],
+                    "commonStudentErrors": [
+                      "Claims that genetically modified food has been proved to be dangerous to eat.",
+                      "Lists benefits only, or treats a cost as an ethical implication without explaining who is affected.",
+                      "Says that Golden Rice provides a complete diet."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-6-n1-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Using a genetically modified plant to address a nutritional deficiency has clear benefits, but it also has ethical implications for choice and fairness.\n\nGolden Rice adds beta-carotene to a food that many people already eat every day. Families do not need to change their diet or travel to a clinic for supplements. If it is widely eaten, fewer children may suffer blindness or infection. Farmers on low incomes can also use it without royalties. Some people argue that delaying a crop that could prevent harm is itself unethical.\n\nOn the other hand, the people at risk are often poor and may have little say in the decision. Informed choice requires clear labelling and honest information about what is known. Gene flow to other rice could affect farmers who do not want modified crops, and effects on the environment were part of the concern in the Philippines. A single crop may also draw attention away from poverty, which limits food security and causes several deficiencies at once.\n\nOverall, the benefits could be great for children who cannot obtain a varied diet. The use of Golden Rice is easier to defend when communities take part in the decision, monitoring continues and it supports other nutrition programs instead of replacing them.",
+                        "feedback": "Points for and against are developed and linked to the people affected. The ethics of both action and delay are considered, and the closing view is balanced.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-6-n1-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "A benefit is that the rice helps children to get vitamin A, so fewer of them go blind. It is also free of royalties for small farmers. Some people do not like genetically modified food and worry that it is not safe.",
+                        "feedback": "Benefits are described and one concern is mentioned. The ethical implications are not explained, so the discussion is limited.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-bio-12-biotechnology-3-6-n1-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The rice helps people who are not healthy.",
+                        "feedback": "A general point about a benefit, with no detail and no ethical implication.",
+                        "band": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-bio-12-biotechnology-3-7",
