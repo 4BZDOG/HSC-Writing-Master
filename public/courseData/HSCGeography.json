@@ -958,7 +958,6 @@
                     "markingCriteria": "6 marks: Applies altitude, aspect, bearings and sight lines accurately and in detail to select and support the better site\n5 marks: Applies most of the map skills soundly to select and support a site\n4 marks: Applies some of the map skills to both sites and selects one\n3 marks: Explains one map skill in relation to a site, with a general selection\n2 marks: Outlines a feature of one of the sites\n1 mark: Makes a simple statement about a lookout",
                     "keywords": [
                       "altitude",
-                      "aspect",
                       "bearing",
                       "sight line",
                       "ridge",
@@ -1989,8 +1988,7 @@
                       "driver survey",
                       "interviews",
                       "commuters",
-                      "spatial pattern",
-                      "synthesise"
+                      "spatial pattern"
                     ],
                     "linkedOutcomes": [
                       "GE-11-05",
@@ -2223,8 +2221,7 @@
                       "average",
                       "line graph",
                       "first and last points",
-                      "steep section",
-                      "management"
+                      "steep section"
                     ],
                     "linkedOutcomes": [
                       "GE-11-08",
@@ -3835,7 +3832,6 @@
                       "satellite images",
                       "change over time",
                       "connection",
-                      "impacts",
                       "irrigated cotton"
                     ],
                     "linkedOutcomes": [
@@ -14486,8 +14482,7 @@
                       "food waste",
                       "stages",
                       "residents",
-                      "budget",
-                      "evaluate"
+                      "budget"
                     ],
                     "linkedOutcomes": [
                       "GE-11-04",
