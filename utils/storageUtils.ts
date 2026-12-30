@@ -270,7 +270,8 @@ import {
 // 2.171.0: Studies of Religion I recent questions checked: facts, marking guides and samples corrected, and the AI-written note added.
 // 2.172.0: Studies of Religion II recent questions checked: facts, marking guides and samples corrected, and the AI-written note added.
 // 2.173.0: Recent English, science, economics and geography question edits checked, and five over-long samples trimmed.
-export const DATA_VERSION = '2.173.0';
+// 2.174.0: 108 Year 11 Geography written questions for 54 tools and skills dot points that had none. AI-written.
+export const DATA_VERSION = '2.174.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
