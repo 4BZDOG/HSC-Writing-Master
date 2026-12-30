@@ -267,7 +267,8 @@ import {
 // 2.168.0: Ancient History recent questions checked (the remaining 168): facts, marking guides and samples corrected.
 // 2.169.0: Modern History recent questions checked (first batches): facts, marking guides and samples corrected, and the AI-written note added.
 // 2.170.0: Modern History recent questions checked (the rest): facts, marking guides and samples corrected, and the AI-written note added.
-export const DATA_VERSION = '2.170.0';
+// 2.171.0: Studies of Religion II recent questions checked: facts, marking guides and samples corrected, and the AI-written note added.
+export const DATA_VERSION = '2.171.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
