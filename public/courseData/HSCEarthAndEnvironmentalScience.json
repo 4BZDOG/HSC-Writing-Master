@@ -8759,7 +8759,7 @@
                     "question": "Describe the pattern that magnetometer readings across the grid would be expected to show about the buried magnet, and how that pattern locates the magnetic ore in the model.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
-                    "scenario": "Hypothetical: Students bury a bar magnet at one hidden point in a tray of sand. They walk a grid of marked stations over the sand with a handheld magnetometer, record the field strength at each station and then plot the readings on a map.",
+                    "scenario": "Hypothetical: Students bury a bar magnet at one hidden point in a tray of sand. They move a handheld magnetometer across a grid of marked stations over the sand, record the field strength at each station and then plot the readings on a map.",
                     "markingCriteria": "3 marks: Describes the pattern of readings across the grid, such as a peak above the magnet, and explains how that pattern locates the buried magnet\n2 marks: Describes a reading or a simple pattern in the readings, without explaining how it locates the magnet\n1 mark: Provides some relevant information about the magnetometer readings",
                     "keywords": [
                       "geomagnetic survey",
