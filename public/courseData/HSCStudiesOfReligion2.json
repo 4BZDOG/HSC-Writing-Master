@@ -2374,53 +2374,52 @@
                 "prompts": [
                   {
                     "id": "prompt-sr2-11-buddhism-1-5-n0",
-                    "question": "Describe TWO features of religious life in northern India at the time Buddhism began.",
+                    "question": "Describe the political setting of northern India in which Buddhism began, referring to both kingdoms and clan republics.",
                     "verb": "DESCRIBE",
                     "totalMarks": 3,
-                    "markingCriteria": "3 marks: Describes TWO features of religious life in northern India, with relevant detail on each; Integrates relevant terminology\n2 marks: Outlines one or two features of religious life in northern India; Uses some terminology\n1 mark: Makes general statements about religion in India",
+                    "markingCriteria": "3 marks: Describes the political setting of northern India, with relevant detail on both kingdoms and clan republics; Integrates relevant terminology\n2 marks: Outlines a feature of the political setting, such as kingdoms or clan republics; Uses some terminology\n1 mark: Makes a general statement about northern India at the time",
                     "keywords": [
-                      "Buddhism",
+                      "clan republics",
+                      "Shakya clan",
+                      "Kosala and Magadha",
                       "northern India",
-                      "Brahmanism",
-                      "shramana",
-                      "karma",
-                      "rebirth"
+                      "royal patronage"
                     ],
                     "linkedOutcomes": [
                       "P3",
                       "P4"
                     ],
                     "markerNotes": [
-                      "Two features need real content each, for example Vedic sacrifice performed by priests or the shramana renunciants who questioned ritual.",
-                      "Describe asks for features, not a history of Buddhism, so the answer should stay with the religious setting."
+                      "Look for detail on both forms of government: kings ruled states such as Kosala and Magadha, while leading families governed clan republics such as the Shakya through assemblies.",
+                      "The question is about political setting. Material on Vedic sacrifice, caste or ascetics earns marks only where it is tied to who held power."
                     ],
                     "commonStudentErrors": [
-                      "Describing Buddhist teachings, which are the answer to this setting, rather than the setting itself.",
-                      "Calling the Vedic religion Hinduism without explaining its features at the time."
+                      "Calling Siddhartha's father the ruler of a large empire, when the Shakya were a small clan state under the influence of Kosala.",
+                      "Describing religious life in northern India and leaving out the political setting."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-11-buddhism-1-5-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Brahmanism centred on Vedic sacrifice performed by priests, which was seen as the main route to religious merit. Shramana renunciants, however, questioned the authority of ritual and taught that liberation came through ascetic discipline and insight. Ideas of karma and rebirth were widely discussed in northern India when Buddhism began.",
-                        "feedback": "Meets the 3-mark row: two features of religious life are described with relevant detail and the key terms are integrated.",
+                        "answer": "Northern India was divided into many competing states. Some, such as Kosala and Magadha, were kingdoms ruled by powerful monarchs who were expanding their territory. Others were clan republics, in which the heads of leading families met in an assembly to make decisions. Siddhartha Gautama was born into one of these, the Shakya clan, which had come under the power of Kosala. Kings such as Bimbisara of Magadha later gave the Buddha support.",
+                        "feedback": "Meets the 3-mark row: both kingdoms and clan republics are described with accurate examples and terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-buddhism-1-5-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Religion in northern India centred on sacrifices by priests. Some people became wandering shramanas.",
-                        "feedback": "Meets the 2-mark row: features are outlined, but the answer gives no detail on what the shramanas believed or why it mattered.",
+                        "answer": "There were several kingdoms in northern India, such as Magadha. The Buddha came from the Shakya clan.",
+                        "feedback": "Meets the 2-mark row: a feature of the political setting is outlined, but how the clan was governed is not described.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-11-buddhism-1-5-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Religion in India was very different from the religion of Buddhism today.",
-                        "feedback": "Meets the 1-mark row: a general statement about religion in India, with no feature described.",
+                        "answer": "India was not one country then.",
+                        "feedback": "Meets the 1-mark row: a general statement about the time, with no kingdom or republic described.",
                         "band": 1
                       }
                     ],
@@ -2488,54 +2487,55 @@
                 "prompts": [
                   {
                     "id": "prompt-sr2-11-buddhism-1-6-n0",
-                    "question": "Outline the events that led Siddhartha Gautama to leave his home and seek enlightenment, including the four sights he is traditionally said to have seen.",
+                    "question": "Outline the main events of the last months of the Buddha's life, up to and including his death at Kushinagar.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Outlines the events that led Siddhartha Gautama to renounce his home, including the four sights and his period of ascetic practice before enlightenment; Uses accurate terminology\n3 marks: Outlines the events that led Siddhartha Gautama to leave his home, with some detail on his search for enlightenment; Uses relevant terminology\n2 marks: Lists some events from the Buddha's early life without sequence or explanation\n1 mark: Makes general statements about the Buddha's life",
+                    "markingCriteria": "4 marks: Outlines the main events of the Buddha's last months in sequence, including his death at Kushinagar, with accurate detail; Uses relevant terminology throughout\n3 marks: Outlines some main events of the Buddha's last months, including his death, with some detail; Uses relevant terminology\n2 marks: Identifies one or two events from the end of the Buddha's life; Uses some terminology\n1 mark: Makes a general statement about the Buddha's life",
                     "keywords": [
-                      "enlightenment",
-                      "Buddha",
-                      "Siddhartha Gautama",
-                      "renunciation",
-                      "ascetic",
-                      "Middle Way",
-                      "bodhi tree"
+                      "Mahaparinibbana Sutta",
+                      "last meal",
+                      "Kushinagar",
+                      "sal trees",
+                      "Dhamma and Vinaya",
+                      "parinirvana"
                     ],
                     "linkedOutcomes": [
                       "P3",
                       "P4"
                     ],
                     "markerNotes": [
-                      "The sequence matters: the sheltered palace life, the four sights, the renunciation, the ascetic practice, then the Middle Way and enlightenment.",
-                      "Where an event comes from a traditional account, the strong answer says so."
+                      "The traditional account is in the Mahaparinibbana Sutta. Accept Pali or Sanskrit forms, such as Kusinara or Kushinagar, and parinibbana or parinirvana.",
+                      "Sequence matters: illness near Vesali, the last meal from Cunda, the journey to Kushinagar, the final teaching and death between the sal trees.",
+                      "Events before the last months, such as the enlightenment, are outside the question."
                     ],
                     "commonStudentErrors": [
-                      "Placing enlightenment before the years of ascetic practice.",
-                      "Naming the four sights without saying what each one showed the young man."
+                      "Retelling the four sights and the enlightenment instead of the end of the Buddha's life.",
+                      "Saying that the Buddha named a person to succeed him, when the account has him leave the Dhamma and Vinaya as the teacher.",
+                      "Treating parinirvana as rebirth in a heaven."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-11-buddhism-1-6-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Siddhartha Gautama was raised in a palace and sheltered from suffering. Traditional accounts say that when he left the palace he saw four sights: an old man, a sick man, a corpse and a wandering renunciant. The first three showed him that ageing, illness and death come to everyone, and the fourth suggested a way to seek freedom from them. He therefore renounced his home to search for liberation. He then practised severe ascetic austerities for several years, which did not bring enlightenment. He turned to a Middle Way between indulgence and self-mortification, and sat beneath the bodhi tree, where he attained enlightenment as the Buddha.",
-                        "feedback": "Meets the 4-mark row: the events are outlined in sequence, with the four sights, renunciation and ascetic practice set before the Middle Way and enlightenment.",
+                        "answer": "The Mahaparinibbana Sutta tells of the Buddha's last months. When he was about eighty, he became seriously ill near Vesali and told his attendant Ananda that he would pass away in three months. He continued to travel and teach. At Pava he ate a meal offered by Cunda, a metalworker, and became ill again. He went on to Kushinagar and lay down between two sal trees. There he accepted his last disciple, Subhadda, and told the monks that the Dhamma and Vinaya would be their teacher. After a final teaching on impermanence, he died, entering parinirvana.",
+                        "feedback": "Meets the 4-mark row: the events are in sequence, from the illness near Vesali to parinirvana, with accurate names and terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-buddhism-1-6-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "He saw suffering outside the palace, including an old man and a sick man, and then left home. He later became enlightened.",
-                        "feedback": "Meets the 2-mark row: a few events are listed with little explanation, and the four sights are only partly named.",
+                        "answer": "The Buddha became sick after eating a meal. He then died at Kushinagar.",
+                        "feedback": "Meets the 2-mark row: two events are identified, but there is little detail and his final teaching is missing.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-11-buddhism-1-6-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Buddha was a religious teacher who started Buddhism.",
-                        "feedback": "Meets the 1-mark row: a general statement about the Buddha's life with no specific event identified.",
+                        "answer": "The Buddha died when he was old.",
+                        "feedback": "Meets the 1-mark row: a general statement with no event outlined.",
                         "band": 1
                       }
                     ],
@@ -3536,17 +3536,17 @@
                 "prompts": [
                   {
                     "id": "prompt-sr2-11-buddhism-2-6-n0",
-                    "question": "Outline the life of the Buddha, Siddhartha Gautama, from his early life up to his enlightenment.",
+                    "question": "Outline what Buddhists mean by the title 'Buddha', including the belief that there has been more than one Buddha.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Outlines the key stages of the Buddha's life accurately, from his birth in Lumbini to his enlightenment at Bodh Gaya; Uses relevant terminology throughout\n3 marks: Outlines the main events of the Buddha's life with some detail on his search and enlightenment; Uses relevant terminology\n2 marks: Identifies two or more events in the Buddha's life with limited detail; Uses some terminology\n1 mark: Makes a general statement about the Buddha or Buddhism",
+                    "markingCriteria": "4 marks: Outlines the meaning of the title 'Buddha' and the belief in more than one Buddha, with accurate examples; Uses relevant terminology throughout\n3 marks: Outlines the meaning of the title and refers to the belief in more than one Buddha; Uses relevant terminology\n2 marks: Identifies the meaning of the title, or a Buddha other than Siddhartha Gautama; Uses some terminology\n1 mark: Makes a general statement about the Buddha or Buddhism",
                     "keywords": [
-                      "Buddha",
+                      "awakened one",
                       "Siddhartha Gautama",
-                      "enlightenment",
-                      "Bodh Gaya",
-                      "Shakya",
-                      "bodhi tree"
+                      "past Buddhas",
+                      "Maitreya",
+                      "Amitabha",
+                      "Mahayana Buddhism"
                     ],
                     "linkedOutcomes": [
                       "P3",
@@ -3554,38 +3554,38 @@
                       "P8"
                     ],
                     "markerNotes": [
-                      "The stem asks for an outline in order, so the top band sequences the key events from birth, through the search, to enlightenment at Bodh Gaya.",
-                      "Accurate place names and the title awakened one show knowledge of the tradition beyond a simple story.",
-                      "Events listed without showing how one led to the next stay in the middle bands."
+                      "The title means 'awakened one'. The top row needs both the meaning and the belief that there have been, or will be, other Buddhas.",
+                      "Accept examples from any tradition, such as the past Buddhas named in the Pali texts, Maitreya as the future Buddha, or Amitabha in Mahayana Buddhism.",
+                      "A retelling of Siddhartha Gautama's life does not answer the question."
                     ],
                     "commonStudentErrors": [
-                      "Placing the Buddha's enlightenment in Lumbini, where he was born.",
-                      "Describing the Buddha as a god who was born to save humanity, rather than as a human who attained awakening.",
-                      "Giving a list of events without any order or any link between them."
+                      "Treating 'Buddha' as a personal name rather than a title.",
+                      "Describing the many Buddhas as gods who created the world.",
+                      "Saying that all Buddhists give the same importance to the same Buddhas."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-11-buddhism-2-6-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Buddha, Siddhartha Gautama, was born into a noble family of the Shakya clan in Lumbini, in present-day Nepal. Sheltered within the palace, he left it as a young man and encountered old age, sickness and death, which led him to seek a way beyond suffering. After years of spiritual searching, including extreme asceticism, he sat beneath a bodhi tree at Bodh Gaya and attained enlightenment. From that point he became known as the Buddha, the awakened one. This insight into suffering and its end became the basis of his teaching, which he began to share with others.",
-                        "feedback": "Outlines the key stages accurately and in order, from birth to enlightenment, using relevant terms. It meets the top row.",
+                        "answer": "'Buddha' is a title, not a name. It means 'awakened one' and refers to a being who has fully understood the truth about suffering and is free from the cycle of rebirth. Most often it refers to Siddhartha Gautama, who found the path in this age and taught it to others. Buddhists do not believe he was the only one. The Pali texts name Buddhas who lived in earlier ages, and many Buddhists expect Maitreya to be the next Buddha, when the Dharma has been forgotten. Mahayana Buddhism also speaks of Buddhas in other realms, such as Amitabha.",
+                        "feedback": "Meets the 4-mark row: the title is outlined accurately and the belief in other Buddhas is supported by examples from more than one tradition.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-buddhism-2-6-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Buddha was born as Siddhartha Gautama, a prince. He became enlightened under a tree and then taught others.",
-                        "feedback": "Identifies two key events, but gives no detail on his search or the place of enlightenment.",
+                        "answer": "'Buddha' means someone who is awakened. It is the title given to Siddhartha Gautama.",
+                        "feedback": "Meets the 2-mark row: the meaning is identified, but the belief in other Buddhas is missing.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-11-buddhism-2-6-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Buddha is the founder of Buddhism.",
-                        "feedback": "Makes a general statement about the Buddha without describing any event in his life.",
+                        "answer": "The Buddha is very important to Buddhists.",
+                        "feedback": "Meets the 1-mark row: a general statement that does not say what the title means.",
                         "band": 1
                       }
                     ],
@@ -12205,54 +12205,55 @@
                   },
                   {
                     "id": "prompt-sr2-11-hinduism-2-9-n0-n1",
-                    "question": "Analyse the relationship between Atman and Brahman, including how different schools of Hindu thought interpret it.",
+                    "question": "Analyse how the Upanishads use images and dialogue, such as salt dissolved in water, to define Atman and Brahman.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses the relationship between Atman and Brahman in depth, explaining the teaching of identity and the teaching of distinction or qualified relationship in at least two schools of Hindu thought, using accurate terminology throughout\n5 marks: Analyses the relationship between Atman and Brahman, explaining the difference between identity and distinction in at least two schools of Hindu thought, using relevant terminology\n4 marks: Explains the relationship between Atman and Brahman, with some reference to differing interpretations, using some terminology\n3 marks: Describes Atman and Brahman, with limited reference to how they relate\n2 marks: Makes general statements about Atman or Brahman\n1 mark: Makes statement(s) about Hindu beliefs",
+                    "markingCriteria": "6 marks: Analyses in depth how images and dialogue in the Upanishads define Atman and Brahman, with accurate and detailed reference to at least two examples; Uses accurate terminology throughout\n5 marks: Analyses how images or dialogue in the Upanishads define Atman and Brahman, with accurate reference to two examples; Uses relevant terminology\n4 marks: Explains how an image or dialogue helps to define Atman or Brahman, with some detail; Uses some terminology\n3 marks: Describes an image or dialogue from the Upanishads, with limited reference to Atman or Brahman\n2 marks: Makes general statements about Atman, Brahman or the Upanishads\n1 mark: Makes a statement about Hindu belief",
                     "keywords": [
-                      "Atman",
-                      "Brahman",
-                      "Hindu thought",
-                      "Advaita Vedanta",
-                      "Dvaita Vedanta",
-                      "Vishishtadvaita"
+                      "Atman and Brahman",
+                      "Chandogya Upanishad",
+                      "salt in water",
+                      "Katha Upanishad",
+                      "neti neti",
+                      "tat tvam asi"
                     ],
                     "linkedOutcomes": [
                       "P3",
                       "P4"
                     ],
                     "markerNotes": [
-                      "The top band separates the schools clearly: Advaita teaches identity, Dvaita teaches distinction, and Vishishtadvaita teaches that the self is part of Brahman but not identical to it.",
-                      "Do not present one school as the only correct view; a strong answer shows that the interpretation is contested within Hindu thought.",
-                      "Quoting Upanishadic teaching without explaining its meaning is a 3-mark feature."
+                      "Analyse asks what each image does. For the salt, the point is that Brahman is present everywhere but cannot be seen.",
+                      "Useful examples include the salt and the banyan seed (Chandogya 6:12-13), the chariot (Katha 1:3) and 'neti neti' (Brihadaranyaka 2:3:6).",
+                      "Comparing schools such as Advaita and Dvaita is not required. Credit it only where it helps to explain an image."
                     ],
                     "commonStudentErrors": [
-                      "Presenting Advaita identity as the view of all Hindus.",
-                      "Describing Atman and Brahman without saying how they relate to each other."
+                      "Retelling the story of Shvetaketu without saying what it teaches about Atman or Brahman.",
+                      "Treating the images as literal, for example saying that Brahman is salt.",
+                      "Writing a general account of the schools of Vedanta that never refers to an image or dialogue."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-11-hinduism-2-9-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Atman is the individual self, and Brahman is the ultimate reality. The Upanishads, which conclude the Vedas, make their relationship a central question of Hindu thought. The Chandogya Upanishad teaches the identity of Atman and Brahman, expressed in the phrase tat tvam asi, traditionally rendered as ‘you are that’. Advaita Vedanta, associated with Shankara, takes this identity to be the true nature of reality, so the apparent separation of the individual self is understood as a product of ignorance. Dvaita Vedanta, associated with Madhva, holds that Atman and Brahman are distinct, so the individual remains separate from God, even in liberation. Vishishtadvaita, associated with Ramanuja, takes a middle position: the individual self is part of Brahman, but it is not identical to it. The schools therefore differ on the relationship, while all treat it as central to the path to liberation.",
-                        "feedback": "Sets out identity (Advaita), distinction (Dvaita) and qualified relationship (Vishishtadvaita) with accurate school names, which is the sustained top-band answer.",
+                        "answer": "The Upanishads teach that Atman, the inner self, and Brahman, the ultimate reality, cannot be seen or described like ordinary things. They therefore define them through dialogue and images that lead the learner to the idea.\n\nIn the Chandogya Upanishad, Uddalaka asks his son Shvetaketu to dissolve salt in water and taste it from different parts of the bowl. The salt cannot be seen, yet it is everywhere. The image defines Brahman as a hidden presence in all things. It is followed by the words 'tat tvam asi', 'you are that', which connect this reality to the boy's own Atman. Because he finds the answer by tasting, the dialogue shows that such knowledge must be realised, not only heard.\n\nThe Katha Upanishad uses a different image. Atman is the rider in a chariot, while the body is the chariot, the intellect the driver and the senses the horses. This separates the self from the body and mind.\n\nOther passages point to the limits of language. In the Brihadaranyaka Upanishad, Brahman is described as 'neti neti', 'not this, not that'. Together the images suggest what Atman and Brahman are, while warning that no description is complete.",
+                        "feedback": "Meets the 6-mark row: several examples are analysed for what they show about Atman and Brahman, with accurate references and a clear overall point.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-11-hinduism-2-9-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Atman and Brahman are linked in the Upanishads. Advaita Vedanta teaches that Atman and Brahman are the same, so realising this identity leads to liberation. Dvaita Vedanta teaches that they are different, so the individual remains separate from God. Hindus therefore have different understandings of how the self relates to ultimate reality.",
-                        "feedback": "Explains two positions and their effect on liberation, but does not analyse the reasons for the difference in depth.",
+                        "answer": "In the Chandogya Upanishad a father tells his son to put salt in water. The son cannot see the salt but he can taste it in every part. This explains that Brahman is in everything even though people cannot see it. The father then says 'you are that', so Atman is linked to Brahman.",
+                        "feedback": "Meets the 4-mark row: one image is explained accurately, but a second example and closer analysis are needed.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-hinduism-2-9-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Atman is the self and Brahman is the big reality. Some Hindus think they are the same thing.",
-                        "feedback": "Makes broad statements about the relationship with no named school or source.",
+                        "answer": "Atman is the soul and Brahman is the ultimate reality. The Upanishads teach about them.",
+                        "feedback": "Meets the 2-mark row: general statements about the terms, with no image or dialogue.",
                         "band": 2
                       }
                     ],
@@ -12320,17 +12321,17 @@
                   },
                   {
                     "id": "prompt-sr2-11-hinduism-2-10-n0-n1",
-                    "question": "Examine how Hindu devotees understand the many Gods and Goddesses as expressions of one ultimate reality, with reference to at least two named deities.",
+                    "question": "Examine how the avatars of Vishnu, such as Rama and Krishna, show the link between the Gods of Hinduism and dharma.",
                     "verb": "EXAMINE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Examines in depth how deities may be understood as expressions of Brahman, with accurate reference to at least two named deities and to the range of Hindu interpretations, using accurate terminology throughout\n5 marks: Examines how deities may be understood as expressions of Brahman, with accurate reference to two named deities, using relevant terminology\n4 marks: Explains the idea of many deities within one ultimate reality, with reference to named deities, using some terminology\n3 marks: Describes named deities and their roles, with limited reference to Brahman\n2 marks: Makes general statements about Hindu deities\n1 mark: Makes statement(s) about Hindu worship",
+                    "markingCriteria": "6 marks: Examines in depth how the avatars of Vishnu show the link between the Gods and dharma, with accurate and detailed reference to at least two avatars; Uses accurate terminology throughout\n5 marks: Examines how the avatars of Vishnu show the link between the Gods and dharma, with accurate reference to two avatars; Uses relevant terminology\n4 marks: Explains a link between an avatar of Vishnu and dharma, with some detail; Uses some terminology\n3 marks: Describes one or more avatars of Vishnu, with limited reference to dharma\n2 marks: Makes general statements about Vishnu or his avatars\n1 mark: Makes a statement about Hindu belief",
                     "keywords": [
-                      "Gods and Goddesses",
-                      "Brahman",
-                      "avatars",
-                      "Devi",
-                      "Vishnu",
-                      "Shiva"
+                      "avatars of Vishnu",
+                      "dharma and adharma",
+                      "Rama",
+                      "Krishna",
+                      "Bhagavad Gita",
+                      "Ramayana"
                     ],
                     "linkedOutcomes": [
                       "P3",
@@ -12338,36 +12339,38 @@
                       "P5"
                     ],
                     "markerNotes": [
-                      "The top band uses at least two named deities as evidence for a wider argument about how Hindus understand one ultimate reality.",
-                      "Show that the interpretation varies: some devotees treat a chosen deity as the highest form of Brahman, while others see deities as distinct beings."
+                      "The top band moves from what each avatar does to what it shows about dharma, for example Rama as the model of duty and Krishna as the teacher of it.",
+                      "The Bhagavad Gita (4:7-8) gives the reason for the avatars: Krishna says he comes into being when dharma declines.",
+                      "Accept other avatars, such as Narasimha. Credit answers that note differences, for example that many Vaishnavas worship Krishna as the supreme God himself."
                     ],
                     "commonStudentErrors": [
-                      "Listing deities with their roles but never relating them to Brahman.",
-                      "Stating that all Hindus worship the same god under different names."
+                      "Retelling the story of the Ramayana without linking Rama's choices to dharma.",
+                      "Describing an avatar as a separate God who replaces Vishnu.",
+                      "Discussing the Trimurti in general and mentioning the avatars only in passing."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-11-hinduism-2-10-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Hinduism includes many Gods and Goddesses, yet many Hindus understand them as expressions of Brahman, the one ultimate reality. Vishnu is worshipped as the preserver who descends in avatars such as Rama and Krishna to restore dharma, while Shiva is worshipped as a supreme deity by many devotees and, in the Trimurti, as the transformer. Devi, the Goddess, is worshipped in forms such as Durga and Kali, while Lakshmi and Saraswati are honoured for prosperity and learning. Some devotees treat their chosen deity as the highest expression of Brahman. Others see the deities as distinct beings who serve or reflect the one reality. Together these views show that the many Gods and Goddesses are understood in different ways, while the idea of one Brahman remains widely influential.",
-                        "feedback": "Uses several named deities to argue how they relate to Brahman and shows the range of interpretations, which is the sustained top-band answer.",
+                        "answer": "Vishnu is worshipped as the preserver of the universe, and his avatars show that Hindu belief links the Gods directly to dharma. In the Bhagavad Gita, Krishna says that he comes into being whenever dharma declines, to protect the good and restore right order. An avatar is therefore God acting within the world, not only ruling from beyond it.\n\nRama and Krishna show this in different ways. In the Ramayana, Rama accepts fourteen years of exile so that his father's promise is kept, and later defeats the demon king Ravana. For many Hindus he is the ideal son and king, so he teaches dharma through example. Krishna teaches it through instruction. In the Mahabharata he guides the warrior Arjuna, telling him to do his duty without attachment to the results.\n\nDevotees do not all understand the avatars alike. Many Vaishnavas worship Krishna as the supreme God himself, and some of Rama's actions, such as sending Sita away, are still debated. Even so, both avatars present dharma as something the divine upholds and humans can follow.",
+                        "feedback": "Meets the 6-mark row: two avatars are examined in detail, the link to dharma is developed for each, and differences in devotion are recognised.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-11-hinduism-2-10-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Hindus worship many deities, including Vishnu and Shiva. Some people see each deity as a separate god, while others see all the deities as forms of Brahman. Devotees often choose a deity such as Krishna or Lakshmi for personal devotion, which shows that different deities have different roles.",
-                        "feedback": "Explains the two broad views and names deities, but has limited depth on how each view is held.",
+                        "answer": "Vishnu comes to earth as avatars when dharma is in danger. Rama was an avatar who obeyed his father and went into exile, which shows that a person should do their duty. He also defeated Ravana, which restored good over evil. This explains why many Hindus see Rama as an example of dharma.",
+                        "feedback": "Meets the 4-mark row: the link to dharma is explained through one avatar with some detail, but a second avatar is not examined.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-hinduism-2-10-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Hinduism has many gods like Shiva and Vishnu. People worship them in temples and at home.",
-                        "feedback": "Makes general statements about deities with no argument about how they relate to Brahman.",
+                        "answer": "Vishnu has avatars like Rama and Krishna. Hindus pray to them.",
+                        "feedback": "Meets the 2-mark row: general statements that name two avatars without a link to dharma.",
                         "band": 2
                       }
                     ],
@@ -19062,53 +19065,55 @@
                   },
                   {
                     "id": "prompt-sr2-11-judaism-2-20-n0-n1",
-                    "question": "Analyse how Shabbat expresses the covenant between God and the Jewish people.",
+                    "question": "Analyse how Shabbat strengthens family and community life for Jewish adherents.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses with sustained reasoning how Shabbat expresses the covenant between God and the Jewish people, using accurate and detailed examples, such as the creation and Exodus themes; Uses precise terminology throughout\n5 marks: Analyses how Shabbat expresses the covenant between God and the Jewish people, with clear and relevant examples; Uses relevant terminology\n4 marks: Explains how Shabbat relates to the covenant, with some reference to belief or observance; Uses relevant terminology\n3 marks: Describes Shabbat and its connection to the covenant in general terms; Uses some terminology\n2 marks: Makes general statements about Shabbat; Uses limited terminology\n1 mark: Makes statements about Judaism",
+                    "markingCriteria": "6 marks: Analyses with sustained reasoning how Shabbat strengthens both family and community life, using accurate and detailed examples of its observance; Uses precise terminology throughout\n5 marks: Analyses how Shabbat strengthens family and community life, with clear and relevant examples; Uses relevant terminology\n4 marks: Explains how Shabbat strengthens family or community life, with some reference to observance; Uses relevant terminology\n3 marks: Describes Shabbat observance and makes a general link to family or community life; Uses some terminology\n2 marks: Makes general statements about Shabbat; Uses limited terminology\n1 mark: Makes a statement about Judaism",
                     "keywords": [
-                      "Shabbat",
-                      "covenant",
-                      "Jewish people",
-                      "sign of the covenant",
-                      "creation",
-                      "Exodus"
+                      "Shabbat observance",
+                      "family life",
+                      "Jewish community",
+                      "Shabbat candles",
+                      "Kiddush",
+                      "synagogue services"
                     ],
                     "linkedOutcomes": [
                       "P4",
                       "P5"
                     ],
                     "markerNotes": [
-                      "Reward the link between the sign of the covenant and the two themes of creation and liberation from Egypt.",
-                      "Look for the point that observance renews the relationship with God each week."
+                      "The top band shows how particular observances strengthen relationships, for example how rest from work frees time for a shared meal, rather than listing customs.",
+                      "Both family and community are needed for the top rows, though they need not be treated equally.",
+                      "Strong answers recognise that observance differs between Orthodox, Conservative and Progressive Jews and between households."
                     ],
                     "commonStudentErrors": [
-                      "Describing Shabbat's rules without linking them to the covenant.",
-                      "Stating that all Jewish movements observe Shabbat in exactly the same way."
+                      "Explaining what Shabbat says about creation and the Covenant without returning to family and community life.",
+                      "Listing Shabbat customs with no analysis of their effect.",
+                      "Assuming that all Jewish families keep Shabbat in the same way."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-11-judaism-2-20-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Shabbat expresses the covenant between God and the Jewish people by making the relationship visible in time. The Torah describes Shabbat as a sign of the covenant, so when Jews keep the day they affirm that they belong to God's covenant. The seventh-day rest is linked to creation, when God rested after making the world, so Shabbat connects the covenant to the order of creation. Deuteronomy adds that Shabbat recalls the Exodus from slavery in Egypt, so the covenant is also a bond of freedom and obligation. Weekly observance, through candles, kiddush, shared meals and synagogue worship, renews this bond for each generation. Some Jewish movements apply the restrictions on work more flexibly than others, but most recognise that the day marks a special relationship with God. Shabbat therefore expresses the covenant as a regular, shared commitment that connects the Jewish people to God and to their own history.",
-                        "feedback": "Analyses how Shabbat expresses the covenant, linking the sign of the covenant with creation and Exodus themes in sustained reasoning.",
+                        "answer": "Shabbat strengthens family life by setting aside regular time each week. It begins at sunset on Friday, when candles are lit, often by the mother of the household. The family then shares a meal that opens with Kiddush, the blessing over wine, and includes challah. In many homes parents bless their children. These actions make the home a place of worship, so that children learn Jewish belief by taking part. In observant homes, work, travel and often phones are put aside, which removes the usual distractions from family relationships.\n\nShabbat also strengthens the community. Families gather at the synagogue for prayer and the weekly Torah reading, so adherents hear the same portion as other Jews around the world. Because Orthodox Jews do not drive on Shabbat, many live within walking distance of a synagogue, which helps to create close neighbourhoods. Inviting guests to a meal extends this care to visitors and people who live alone.\n\nThe effect depends on how Shabbat is kept. Some Progressive families drive to services or observe only the Friday night meal, and some Jews do not observe it at all. Even so, its weekly rhythm gives families and communities a shared time that ordinary life rarely provides.",
+                        "feedback": "Meets the 6-mark row: links specific observances to their effect on both family and community, and recognises differences in practice.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-11-judaism-2-20-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Shabbat expresses the covenant because it is a sign that Jews keep with God. Jews rest on the seventh day, as God did at creation. Families light candles and share a meal together, which keeps the covenant alive in the home.",
-                        "feedback": "Explains the link to the covenant and creation with some reference to observance, but does not analyse the Exodus theme or the wider meaning.",
+                        "answer": "Shabbat strengthens families because they stop work and eat together on Friday night. They light candles, say Kiddush and share challah. This gives parents time to teach their children about Judaism. Many families also go to the synagogue, where they meet other Jews.",
+                        "feedback": "Meets the 4-mark row: explains the effect on family life with accurate examples, but community life is only mentioned.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-judaism-2-20-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Shabbat is important to Jews because God rested on the seventh day.",
-                        "feedback": "Makes a general statement about Shabbat with no link to the covenant between God and the Jewish people.",
+                        "answer": "Shabbat is the Jewish day of rest. Families have a special meal.",
+                        "feedback": "Meets the 2-mark row: general statements with no explanation of how family or community is strengthened.",
                         "band": 2
                       }
                     ],
@@ -19142,10 +19147,9 @@
                     "keywords": [
                       "origins of the universe",
                       "religion of ancient origin",
-                      "creation",
-                      "cosmic order",
-                      "sacred",
-                      "adherents"
+                      "Five Suns",
+                      "sacrifice of the gods",
+                      "cosmic order"
                     ],
                     "linkedOutcomes": [
                       "P1",
@@ -19155,7 +19159,7 @@
                     "markerNotes": [
                       "The strongest answers show a cause-and-effect link: a belief about how the cosmos began, and what that belief means for how the religion is understood as a whole.",
                       "A description of a creation story is not enough on its own; the answer must say how the belief defines the religion's nature.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Aztec religion as one example."
                     ],
                     "commonStudentErrors": [
                       "Retelling a creation story without saying how it shapes the religion.",
@@ -19166,24 +19170,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-1-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "In ancient Egyptian religion, beliefs about the origins of the universe define its nature. In one account, the creator god Atum emerged from Nun, the primordial waters, so the cosmos was understood as a created order. Maintaining ma'at, the cosmic order established at creation, was the task of the king and temple rituals, giving the religion a sacred and political character that adherents shared.",
-                        "feedback": "Meets the 3-mark row: explains how the creation belief shapes the religion's nature through the king's role in maintaining ma'at, with accurate terminology.",
+                        "answer": "Aztec accounts taught that four earlier worlds, or suns, had been destroyed and that people lived under the fifth. In one version, the god Nanahuatzin leapt into a fire at Teotihuacan to become the sun, and the other gods gave their lives so that it would move. Because the universe began with sacrifice and could end, the religion was centred on repaying the gods. Offerings, including blood, were therefore understood as helping to keep the cosmic order going.",
+                        "feedback": "Meets the 3-mark row: explains how the account of the fifth sun makes sacrifice and repayment central to the religion, with accurate terms.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-1-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The ancient Egyptian religion believed that the god Atum created the world. This belief about the origins of the universe shows that the religion saw the world as ordered, which connects to its nature.",
-                        "feedback": "Meets the 2-mark row: describes the creation belief and gestures at a link to the religion's nature, but the link is asserted rather than explained.",
+                        "answer": "The Aztecs believed that the world had been created five times and that a god jumped into a fire to become the sun. This shows that sacrifice was important in their religion.",
+                        "feedback": "Meets the 2-mark row: describes the belief and links it to the religion, but does not explain why sacrifice was needed.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-1-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The religion had gods who made the world.",
-                        "feedback": "Meets the 1-mark row: a general statement with no explanation of how the belief defines the religion.",
+                        "answer": "The Aztecs had stories about how the world began.",
+                        "feedback": "Meets the 1-mark row: a general statement that names no belief about the origins of the universe.",
                         "band": 1
                       }
                     ],
@@ -19198,10 +19202,10 @@
                     "keywords": [
                       "origins of the universe",
                       "religion of ancient origin",
-                      "adherents",
-                      "cosmic order",
-                      "morality",
-                      "sacred"
+                      "Dao",
+                      "yin and yang",
+                      "wu wei",
+                      "Daodejing"
                     ],
                     "linkedOutcomes": [
                       "P4",
@@ -19211,7 +19215,7 @@
                     "markerNotes": [
                       "Top answers trace a chain from the belief to a practical understanding: order, moral conduct and the believer's place in the cosmos.",
                       "Discuss asks for more than description. Note where the link is strong and where it depends on the evidence available.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Taoism as one example."
                     ],
                     "commonStudentErrors": [
                       "Describing the creation story and stopping before any discussion of how adherents understood the world.",
@@ -19223,24 +19227,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-1-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "In ancient Egyptian religion, the creator god Atum was understood to have emerged from Nun, the primordial waters, bringing an ordered cosmos out of chaos. This belief about the origins of the universe shaped adherents' understanding of order: ma'at, the cosmic order established at creation, had to be upheld through conduct and temple rituals. Morality was therefore seen as participation in that order rather than as rules alone. The same account gave a sense of place, since humans lived within a world the gods had ordered, and the king, as living god, kept the sacred order of the land in balance. Limits remain, because official cosmologies such as the Heliopolis account were not the only versions known, and popular practice may have varied across society. Even so, the origins of the universe gave adherents a shared framework for understanding order, morality and their place in the world.",
-                        "feedback": "Meets the 6-mark row: discusses the chain from creation to order, morality and place, with accurate terms such as cosmic order and sacred, and notes the limits of the evidence.",
+                        "answer": "In Taoism, the universe is not made by a creator god who gives commands. The Daodejing says that the Dao gives birth to one, one to two, two to three, and three to the ten thousand things, meaning everything that exists. Many commentators link this to the forces of yin and yang.\n\nThis belief shapes how adherents understand order. Because all things come from the Dao, order is already present in nature, in the balance of yin and yang, and does not have to be forced on the world. Morality follows from this. The ideal is wu wei, acting without selfish striving, and the Daodejing praises humility and simplicity and criticises greed and war. Humans also have a modest place: they are one part of nature and are meant to live in harmony with it, not to rule it.\n\nThe link has limits. The passage can be read as describing how things depend on the Dao, not as a story of beginnings. Later Taoist communities also followed written precepts and worshipped many deities, so moral guidance did not come from this belief alone. Even so, the idea that everything comes from the Dao gives order, morality and human life a shared basis.",
+                        "feedback": "Meets the 6-mark row: discusses order, morality and human place in turn, uses precise terms and weighs the limits of the link.",
                         "band": 5
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-1-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Adherents of this ancient Egyptian religion believed the universe was created by Atum, and this shaped how they understood order. They saw the world as ordered by the gods, so they thought they should behave in ways that kept things balanced. This linked the origins of the universe to morality in everyday life, although it says less about how they saw their place in the world.",
-                        "feedback": "Meets the 4-mark row: discusses a link between the creation belief, order and morality, but place in the world is only touched on and the support is brief.",
+                        "answer": "Taoists believe that everything comes from the Dao. This means that nature already has its own order, shown in the balance of yin and yang. Adherents should live in harmony with nature and act without forcing things, which is called wu wei. This links the origin of the universe to how people should behave.",
+                        "feedback": "Meets the 4-mark row: discusses a clear link from origins to order and conduct, with some detail, but the place of humans is not developed.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-1-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The religion had a creation story where a god made the world. Adherents believed in it and followed its rules.",
-                        "feedback": "Meets the 2-mark row: makes general statements about the origins of the universe with no discussion of how they shape understanding.",
+                        "answer": "Taoists believe in the Dao. They like nature and try to live a balanced life.",
+                        "feedback": "Meets the 2-mark row: general statements about the religion, with no account of the origins of the universe.",
                         "band": 2
                       }
                     ],
@@ -19261,9 +19265,10 @@
                     "keywords": [
                       "principal beliefs",
                       "religion of ancient origin",
-                      "adherents",
-                      "belief system",
-                      "identity"
+                      "kami",
+                      "ritual purity",
+                      "harae",
+                      "shrine worship"
                     ],
                     "linkedOutcomes": [
                       "P1",
@@ -19273,7 +19278,7 @@
                     "markerNotes": [
                       "Explain asks for the reason a belief matters. Name the belief, then show how it shapes what adherents do or how they understand themselves.",
                       "A list of beliefs with no link to practice or identity stays in the 2-mark row.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Shinto as one example."
                     ],
                     "commonStudentErrors": [
                       "Listing gods or beliefs without saying why they are central.",
@@ -19284,24 +19289,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-2-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The principal beliefs of ancient Egyptian religion, such as the divine order of the cosmos and the role of the gods in sustaining it, are central because they form the belief system that gives the rituals of the religion their meaning. The practice of adherents, from temple offerings to festivals, expresses those beliefs, so the religion's identity rests on them.",
-                        "feedback": "Meets the 3-mark row: explains why the beliefs are central to identity and practice, with accurate terms such as belief system.",
+                        "answer": "A principal belief of Shinto is that kami, sacred powers or spirits, are present in the world, for example in mountains, trees and ancestors. This belief is central because it leads adherents to treat certain places as sacred and to visit shrines to give thanks and make requests. A related belief is that impurity separates people from the kami. This is why worshippers rinse their hands and mouth before approaching a shrine, and why priests perform purification rites, or harae.",
+                        "feedback": "Meets the 3-mark row: explains why two beliefs are central by linking each to practice, with accurate terms.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-2-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Beliefs about the gods are important to adherents because they guide how people worship.",
-                        "feedback": "Meets the 2-mark row: describes a belief and a general link to practice, without explaining why it is central.",
+                        "answer": "People who follow Shinto believe in kami, which are spirits in nature. They visit shrines to pray to them.",
+                        "feedback": "Meets the 2-mark row: describes a belief and makes a general link to practice, without explaining why the belief is central.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-2-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The religion had many beliefs about gods and the afterlife.",
-                        "feedback": "Meets the 1-mark row: a general statement about the religion's beliefs with no explanation.",
+                        "answer": "Shinto is a religion from Japan with its own beliefs.",
+                        "feedback": "Meets the 1-mark row: a general statement that names no belief.",
                         "band": 1
                       }
                     ],
@@ -19316,10 +19321,10 @@
                     "keywords": [
                       "principal beliefs",
                       "religion of ancient origin",
-                      "adherents",
-                      "society",
-                      "popular religion",
-                      "belief system"
+                      "Norse gods",
+                      "Valhalla and Hel",
+                      "regional differences",
+                      "place-name evidence"
                     ],
                     "linkedOutcomes": [
                       "P2",
@@ -19328,8 +19333,8 @@
                     ],
                     "markerNotes": [
                       "Assess needs a reasoned verdict on how far the beliefs were shared. A balanced answer names both shared core ideas and differences between groups.",
-                      "Note the source limits: much evidence comes from elite tombs and temples, so claims about ordinary adherents should be qualified.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Note the source limits. For Norse religion, most written accounts were recorded by Christian writers after conversion, so claims about ordinary adherents should be qualified.",
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Nordic religion as one example."
                     ],
                     "commonStudentErrors": [
                       "Asserting that every member of the society shared exactly the same beliefs.",
@@ -19341,24 +19346,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-2-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The principal beliefs of ancient Egyptian religion were shared to a considerable extent across the belief system as a whole. Core ideas, such as ma'at as the cosmic order maintained by the king and the gods, and the belief that the dead were judged after death, appeared across texts and state temples, which carried out the official cult throughout the land and across society. However, the sharing was limited. Elite tombs and texts, with their elaborate afterlife provision, reflected beliefs and resources most of the population could not access, and popular religion, including household devotion and local cults, often focused on protection and immediate needs. Much of the evidence comes from tombs and temples, so conclusions about ordinary adherents must be cautious. On balance, the principal beliefs formed a shared framework, but their expression differed between elites, officials and ordinary adherents.",
-                        "feedback": "Meets the 6-mark row: assesses how far the beliefs were shared, weighs consistency against differences between groups and qualifies the evidence.",
+                        "answer": "The principal beliefs of Nordic religion were shared in outline but not in detail. Across Scandinavia and Iceland people honoured gods such as Odin, Thor and Freyr, and believed that offerings kept good relations with them. Thor's hammer pendants have been found in many regions, which suggests that devotion to him was widespread.\n\nThere were, however, clear differences. Place names suggest that some gods were honoured more in certain areas; names linked to Ull, for example, are found mainly in parts of Norway and Sweden. Social position also mattered. Odin was closely connected with kings, warriors and poets, while farmers had good reason to turn to Thor and Freyr for weather and crops. Beliefs about death varied too. Some poems describe slain warriors in Valhalla, but others speak of Hel, or of the dead living on in burial mounds.\n\nThe evidence limits any judgement. There was no single scripture, and most written accounts, including Snorri Sturluson's, were recorded after conversion to Christianity. They say more about leaders and poets than about slaves or poor farmers.\n\nOverall, the beliefs were shared to a moderate extent: the same gods were widely known, but which of them mattered most depended on region and status.",
+                        "feedback": "Meets the 6-mark row: weighs shared gods against regional, social and afterlife differences, notes the source limits and reaches a supported judgement.",
                         "band": 5
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-2-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The principal beliefs of ancient Egyptian religion were shared by many adherents, since the gods and ma'at were central to the state. However, ordinary people may have followed local cults and personal devotion rather than the official beliefs of the temples and elites, so the beliefs were not shared in exactly the same way across society.",
-                        "feedback": "Meets the 4-mark row: discusses whether the beliefs were shared and gives one difference between groups, but the judgement is not sustained.",
+                        "answer": "Most Norse people knew the same gods, such as Odin and Thor, and made offerings to them. However, there were differences. Warriors and kings were more connected to Odin, while farmers often looked to Thor for good weather. People also had different ideas about the afterlife, as not everyone was thought to go to Valhalla. The beliefs were shared, but not by everyone in the same way.",
+                        "feedback": "Meets the 4-mark row: discusses shared beliefs and some differences with examples, but the evidence is not weighed.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-2-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The religion had principal beliefs about gods and the afterlife that everyone followed.",
-                        "feedback": "Meets the 2-mark row: a general statement with no assessment of how far the beliefs were shared and no evidence.",
+                        "answer": "The Vikings believed in gods like Thor and Odin. They were brave warriors.",
+                        "feedback": "Meets the 2-mark row: general statements about belief and society, with no comment on how far beliefs were shared.",
                         "band": 2
                       }
                     ],
@@ -19378,11 +19383,11 @@
                     "markingCriteria": "3 marks: Outlines the forms of supernatural powers and deities in the religion, with accurate examples; Integrates relevant terminology\n2 marks: Identifies forms of supernatural powers and deities with limited detail; Uses some terminology\n1 mark: Makes general statements about gods or the religion",
                     "keywords": [
                       "supernatural powers",
-                      "deities",
                       "religion of ancient origin",
-                      "natural forces",
-                      "cult",
-                      "adherents"
+                      "kami",
+                      "Amaterasu",
+                      "sacred mountains",
+                      "deified ancestors"
                     ],
                     "linkedOutcomes": [
                       "P1",
@@ -19391,7 +19396,7 @@
                     ],
                     "markerNotes": [
                       "Outline asks for the main features in a clear sequence. Name each form and give one example, rather than a list of gods with no structure.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Shinto as one example."
                     ],
                     "commonStudentErrors": [
                       "Naming several gods without saying what form of supernatural power each represents.",
@@ -19402,24 +19407,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-3-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "In ancient Egyptian religion, supernatural powers and deities took several forms. Major gods such as Ra, the sun god, and Osiris, ruler of the afterlife, held specific cosmic roles. Natural forces, including the Nile's annual flood, were seen as expressions of divine power, and the king was regarded as a divine figure in his own right. The cult of each deity, served by temple priests, made these powers accessible to adherents.",
-                        "feedback": "Meets the 3-mark row: outlines three forms of supernatural power with accurate examples and uses correct terminology.",
+                        "answer": "In Shinto, supernatural powers are known as kami, and they take several forms. Some are deities named in early texts such as the Kojiki, including Amaterasu, the sun goddess. Others are powers in nature, found in mountains, waterfalls, unusual rocks and old trees. Mount Fuji, for example, is honoured as sacred. Humans can also become kami after death, as the scholar Sugawara no Michizane did when he was honoured as Tenjin. Emperors were traditionally held to descend from Amaterasu.",
+                        "feedback": "Meets the 3-mark row: outlines several distinct forms, each with an accurate example and relevant terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-3-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The religion had gods such as Ra and Osiris, and people worshipped them at temples.",
-                        "feedback": "Meets the 2-mark row: identifies forms of deities with limited detail and no account of other forms of power.",
+                        "answer": "Shinto has many kami. Some are gods, such as the sun goddess, and some are spirits in nature.",
+                        "feedback": "Meets the 2-mark row: identifies two forms with limited detail.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-3-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Ancient Egyptians believed in many gods.",
-                        "feedback": "Meets the 1-mark row: a general statement about gods without any outline of their forms.",
+                        "answer": "Shinto has lots of gods and spirits.",
+                        "feedback": "Meets the 1-mark row: a general statement that does not separate the forms.",
                         "band": 1
                       }
                     ],
@@ -19433,11 +19438,11 @@
                     "markingCriteria": "6 marks: Examines in a sustained way how the relationship between supernatural powers and deities and humans shaped moral expectations, with accurate and detailed examples of how adherents were expected to act; Integrates precise terminology\n5 marks: Examines how relationships with supernatural powers and deities shaped moral expectations, with relevant examples; Uses relevant terminology\n4 marks: Explains a relationship between deities and moral expectations, with some supporting detail; Uses relevant terminology\n3 marks: Describes supernatural powers and deities and makes a general link to moral expectations; Uses some terminology\n2 marks: Makes general statements about deities or moral expectations; Uses limited terminology\n1 mark: Makes a statement about the religion",
                     "keywords": [
                       "supernatural powers",
-                      "deities",
                       "religion of ancient origin",
                       "moral expectations",
-                      "adherents",
-                      "cosmic order"
+                      "atua",
+                      "tapu and noa",
+                      "mana"
                     ],
                     "linkedOutcomes": [
                       "P4",
@@ -19446,8 +19451,8 @@
                     ],
                     "markerNotes": [
                       "Examine asks for a closer look at the link. Strong answers show how the belief about the gods led to specific expectations for conduct.",
-                      "Note who the sources describe. Many moral teachings survive in texts written for officials, so expectations for ordinary adherents need qualification.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Note who the sources describe. Many accounts of traditional Māori religion were written down after European contact, and practice differed between iwi, so claims should be qualified.",
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use traditional Māori religion, an Indigenous religion from outside Australia, as one example."
                     ],
                     "commonStudentErrors": [
                       "Describing the gods without explaining how the relationship with them shaped conduct.",
@@ -19459,24 +19464,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-3-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "In ancient Egyptian religion, deities such as Ra, Osiris and the goddess Ma'at were understood as powers that sustained the cosmic order, and humans were expected to act in ways that upheld it. Ma'at, the principle of truth, justice and balance, was both a divine force and a standard of conduct, so acting justly was understood to support the cosmic order. This shaped moral expectations in several ways. Adherents were expected to speak the truth, act fairly and honour the gods through offerings and ritual, since the gods' favour was linked to the stability of the land. The belief that the dead were judged in the Hall of Two Truths, where the heart was weighed against the feather of ma'at, meant that conduct in life had consequences beyond death. Some of these expectations are most clearly stated in texts written for elites, so their reach across society is less certain. Nevertheless, the relationship between supernatural powers and humans gave the religion a strong moral framework.",
-                        "feedback": "Meets the 6-mark row: examines the link from deities to specific expectations with accurate examples, and qualifies how far the expectations reached ordinary adherents.",
+                        "answer": "In traditional Māori religion, people, the natural world and the atua, or gods, were related through whakapapa, or genealogy. Tāne was linked to the forest and Tangaroa to the sea. Because humans were relatives of the atua and of the world around them, they were expected to behave with respect, not simply to take what they wanted.\n\nThis shaped conduct in practical ways. Fishers returned the first catch to Tangaroa, and bird hunters offered the first bird to Tāne. These offerings expressed gratitude and recognised that food came from the atua. Traditions about people who ignored such duties, and were punished, taught that carelessness had consequences.\n\nTapu also set limits. A person, place or object that was tapu was under the influence of the atua and could not be treated as ordinary, or noa. People were expected to observe these restrictions, including a rāhui that closed an area for a time, for example after a death. Chiefs and tohunga, whose mana came from the atua, carried stricter tapu, so expectations were not the same for everyone.\n\nPractices differed between iwi, and many written accounts date from after European contact. Even so, the relationship with the atua clearly made respect, restraint and giving back central expectations.",
+                        "feedback": "Meets the 6-mark row: shows how kinship with the atua, offerings and tapu each led to specific expectations, and qualifies the evidence.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-3-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "In this ancient Egyptian religion, the gods were believed to support ma'at, so people were expected to act justly and honestly. Adherents who behaved well were thought to be in harmony with the gods, which set moral expectations for daily life.",
-                        "feedback": "Meets the 4-mark row: explains one relationship between deities and expected conduct, with some supporting detail but little examination.",
+                        "answer": "Māori believed that atua such as Tangaroa, god of the sea, were connected to people and nature. Because the fish belonged to Tangaroa, fishers gave back their first catch. Some places were tapu, so people had to keep away from them. This meant that people were expected to show respect to the gods and to nature.",
+                        "feedback": "Meets the 4-mark row: explains the relationship and gives supporting examples, but the expectations are not examined closely.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-3-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Egyptian gods were powerful, and people wanted to keep them happy.",
-                        "feedback": "Meets the 2-mark row: a general statement about the gods with no link to moral expectations.",
+                        "answer": "Māori had many gods, such as the god of the sea. People had to respect them.",
+                        "feedback": "Meets the 2-mark row: general statements about deities and conduct, with no example.",
                         "band": 2
                       }
                     ],
@@ -19495,12 +19500,11 @@
                     "totalMarks": 3,
                     "markingCriteria": "3 marks: Describes ONE ritual of the religion, its purpose and its participants, with accurate detail; Integrates relevant terminology\n2 marks: Outlines a ritual and identifies its purpose or participants, with limited detail; Uses some terminology\n1 mark: Makes general statements about rituals or the religion",
                     "keywords": [
-                      "rituals",
                       "religion of ancient origin",
-                      "purpose",
-                      "adherents",
-                      "offerings",
-                      "sacred space"
+                      "Norse blót",
+                      "animal sacrifice",
+                      "sacrificial feast",
+                      "local chieftain"
                     ],
                     "linkedOutcomes": [
                       "P3",
@@ -19509,7 +19513,7 @@
                     ],
                     "markerNotes": [
                       "Describe asks for features, not a list. Name one ritual, then give its purpose and who took part, with specific detail.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Nordic religion as one example."
                     ],
                     "commonStudentErrors": [
                       "Describing a general practice of worship rather than one identifiable ritual.",
@@ -19520,24 +19524,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-4-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Among the rituals of ancient Egyptian religion, the daily temple offering was central. Priests, acting on behalf of the king, approached the cult statue of a god in its sacred space, presented food and drink, and performed purification and dressing rites. Its purpose was to sustain the god and maintain ma'at. Ordinary adherents were not usually present in the inner sanctuary, but made offerings through household shrines.",
-                        "feedback": "Meets the 3-mark row: describes one ritual, its purpose and its participants with accurate detail and relevant terms.",
+                        "answer": "The blót was a sacrificial ritual in Nordic religion. Its purpose was to keep good relations with the gods and to ask for peace, good harvests or victory. A chieftain or king often led it, and farmers from the district attended. According to a later Icelandic saga, animals such as horses were killed and their blood was sprinkled on the walls and the people. The meat was then cooked and shared at a feast, with toasts to Odin, Njord and Freyr.",
+                        "feedback": "Meets the 3-mark row: describes one ritual, its purpose and its participants, with accurate detail.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-4-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "A ritual in ancient Egyptian religion was offerings to the gods at temples, done to keep the gods happy.",
-                        "feedback": "Meets the 2-mark row: outlines a ritual and its purpose, but the participants are not identified and detail is limited.",
+                        "answer": "The blót was a Viking sacrifice. Animals were killed and offered to the gods to ask for good harvests.",
+                        "feedback": "Meets the 2-mark row: outlines the ritual and its purpose, but does not say who took part.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-4-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Egyptians had rituals to worship their gods.",
-                        "feedback": "Meets the 1-mark row: a general statement about rituals with no specific ritual described.",
+                        "answer": "The Vikings made sacrifices to their gods.",
+                        "feedback": "Meets the 1-mark row: a general statement about ritual.",
                         "band": 1
                       }
                     ],
@@ -19550,12 +19554,12 @@
                     "totalMarks": 6,
                     "markingCriteria": "6 marks: Analyses in a sustained way how the ritual reinforces shared beliefs and social order, showing the mechanisms through which it does so, with detailed and accurate examples; Integrates precise terminology\n5 marks: Analyses how the ritual reinforces shared beliefs and social order, with relevant examples; Uses relevant terminology\n4 marks: Explains how the ritual is linked to shared beliefs or social order, with some supporting detail; Uses relevant terminology\n3 marks: Describes a ritual and makes a general link to shared beliefs or social order; Uses some terminology\n2 marks: Makes general statements about rituals or community life; Uses limited terminology\n1 mark: Makes a statement about the religion",
                     "keywords": [
-                      "rituals",
                       "religion of ancient origin",
                       "shared beliefs",
                       "social order",
-                      "community",
-                      "adherents"
+                      "New Fire Ceremony",
+                      "52-year cycle",
+                      "Templo Mayor"
                     ],
                     "linkedOutcomes": [
                       "P2",
@@ -19565,7 +19569,7 @@
                     "markerNotes": [
                       "Analyse asks for how the ritual works. Strong answers identify the parts of the ritual and show how each one reinforces belief or hierarchy.",
                       "Note the limits: a ritual's effect depends on how the community understood it, which the sources may not fully show.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Aztec religion as one example."
                     ],
                     "commonStudentErrors": [
                       "Describing the ritual's steps without analysing what they reinforce.",
@@ -19577,24 +19581,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-4-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Public festivals in ancient Egyptian religion were rituals that reinforced shared beliefs and social order. During the Opet festival at Thebes, the statue of the god Amun was carried from Karnak to Luxor, so that the god's presence and renewed power were visible to the people of Thebes, the community that gathered for it. The ritual reinforced shared beliefs because the procession made concrete the teaching that the king received legitimacy from the gods and that the cosmos was ordered by their power. It also reinforced social order: the king took part, priests organised the procession, and ordinary people gathered to watch, so roles within society were displayed and affirmed. The festival linked the sacred and the political. Its effect depended on adherents accepting these meanings, so it is not clear how every adherent understood it. Even so, the public and shared nature of the procession made it an effective means of reinforcing belief and hierarchy together.",
-                        "feedback": "Meets the 6-mark row: analyses how the procession reinforced both belief and social order, using a specific ritual with accurate detail, and notes the limits of the evidence.",
+                        "answer": "The Aztec New Fire Ceremony was held every 52 years, when the ritual and solar calendars came back into line. It reinforced shared beliefs by acting them out. Aztecs believed that the present world could be destroyed, as earlier ones had been. In the last days of the cycle, households put out their fires, threw away old goods and fasted. The darkness made the danger to the world something that everyone felt.\n\nThe next stage reinforced social order. Priests went to the Hill of the Star, near the capital, and watched the night sky. When the expected stars rose, a fire was kindled on the chest of a sacrificial victim. Only the priests could show that the world would continue, so the ritual displayed their authority and the people's dependence on them. The new fire was carried first to the main temple in Tenochtitlan, then to other temples and schools, and last to homes. This order of sharing placed gods, state and household in a clear ranking.\n\nThe effect on ordinary people is harder to judge, because the main accounts were written after the Spanish conquest. Still, archaeologists have found dumps of household goods that may come from the ceremony, which suggests that families outside the elite took part.",
+                        "feedback": "Meets the 6-mark row: analyses each stage for how it reinforces belief or hierarchy, with accurate detail and a comment on the evidence.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-4-n0-n1-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Opet festival was a ritual in which the statue of Amun was carried through the city. It showed that the god was important, and it brought the community together, which helped people share the same beliefs about the gods.",
-                        "feedback": "Meets the 4-mark row: explains a link between the ritual and shared beliefs, with some supporting detail, but social order is not analysed.",
+                        "answer": "Every 52 years the Aztecs held the New Fire Ceremony. All fires were put out, and priests lit a new one on a hill. This reinforced the belief that the world could end if the gods were not honoured. The fire was then taken to the temples and homes, which showed that the priests were important in society.",
+                        "feedback": "Meets the 4-mark row: explains links to both belief and social order, with some detail, but the stages are not analysed.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-4-n0-n1-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Egyptian festivals were big events where people gathered and celebrated the gods.",
-                        "feedback": "Meets the 2-mark row: a general statement about festivals with no analysis of how the community was reinforced.",
+                        "answer": "The Aztecs had big ceremonies with priests. Everyone in the community joined in.",
+                        "feedback": "Meets the 2-mark row: general statements about ritual and community, with no named ritual.",
                         "band": 2
                       }
                     ],
@@ -19613,11 +19617,11 @@
                     "totalMarks": 3,
                     "markingCriteria": "3 marks: Explains how the religion influenced the political or social organisation of the society, with accurate and relevant detail; Integrates relevant terminology\n2 marks: Describes an influence of the religion on society with limited explanation; Uses some terminology\n1 mark: Makes general statements about the religion or society",
                     "keywords": [
-                      "society",
                       "religion of ancient origin",
                       "social organisation",
-                      "kingship",
-                      "adherents"
+                      "political authority",
+                      "druids",
+                      "ban from sacrifices"
                     ],
                     "linkedOutcomes": [
                       "P2",
@@ -19626,7 +19630,8 @@
                     ],
                     "markerNotes": [
                       "Explain needs a cause-and-effect chain: the religious belief, then the institution or practice it shaped.",
-                      "Accept any religion of ancient origin the student has studied; the sample uses ancient Egyptian religion as one example."
+                      "For Celtic religion, credit answers that recognise that much of the evidence comes from outsiders such as Julius Caesar.",
+                      "Accept any religion of ancient origin listed in the syllabus that the student has studied; the samples use Celtic religion as one example."
                     ],
                     "commonStudentErrors": [
                       "Describing religious practice without showing its effect on political or social organisation.",
@@ -19637,24 +19642,24 @@
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-5-n0-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "In ancient Egyptian religion, kingship was understood as divine: the king maintained ma'at on behalf of the gods, which gave religion a direct influence on political authority. Temples employed large numbers of priests and held substantial land and resources, tying religious institutions closely to the administration of the state. Religious festivals also structured public life, bringing communities together and displaying the roles of king, priests and people.",
-                        "feedback": "Meets the 3-mark row: explains how divine kingship and temple institutions influenced political and social organisation, with accurate terminology.",
+                        "answer": "In Celtic Gaul, religion gave the druids influence over law and social life. Julius Caesar, a Roman and an outsider, wrote that druids oversaw sacrifices and also judged disputes over crimes, inheritance and boundaries. Those who rejected a judgement could be banned from sacrifices. Because this cut them off from the gods, others avoided them, so religious authority helped to enforce decisions. Druids were also excused from war and taxes, which placed them among the most privileged groups in society.",
+                        "feedback": "Meets the 3-mark row: explains how religious authority shaped law and social rank, with accurate detail and attention to the source.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-5-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The religion influenced society because the king was seen as a god, so people obeyed him.",
-                        "feedback": "Meets the 2-mark row: describes an influence on society with limited explanation and no account of the institutions involved.",
+                        "answer": "The druids were Celtic religious leaders. They also acted as judges, so they had power in society.",
+                        "feedback": "Meets the 2-mark row: describes an influence, but does not explain how religion gave the druids this power.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-11-religions-of-ancient-origin-1-5-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The religion was important to people in ancient Egypt.",
-                        "feedback": "Meets the 1-mark row: a general statement about the religion with no influence identified.",
+                        "answer": "Religion was a big part of life for the Celts.",
+                        "feedback": "Meets the 1-mark row: a general statement with no influence described.",
                         "band": 1
                       }
                     ],
@@ -22282,17 +22287,16 @@
                 "prompts": [
                   {
                     "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-5-n0",
-                    "question": "Describe two ways in which the Dreaming shapes Aboriginal spirituality.",
+                    "question": "Describe how songlines show that Aboriginal spirituality is determined by the Dreaming.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Describes two distinct ways the Dreaming shapes Aboriginal spirituality, with accurate and specific detail; Integrates relevant terminology\n3 marks: Describes two ways the Dreaming shapes Aboriginal spirituality, with some detail; Uses relevant terminology\n2 marks: Outlines one way the Dreaming shapes Aboriginal spirituality, or makes general statements about the Dreaming\n1 mark: Makes a general statement about the Dreaming or Aboriginal spirituality",
+                    "markingCriteria": "4 marks: Describes in detail how songlines show that Aboriginal spirituality is determined by the Dreaming, with accurate and specific detail; Integrates relevant terminology\n3 marks: Describes how songlines link the Dreaming to Aboriginal spirituality, with some detail; Uses relevant terminology\n2 marks: Outlines a feature of songlines or of the Dreaming, with limited detail; Uses some terminology\n1 mark: Makes a general statement about the Dreaming or Aboriginal spirituality",
                     "keywords": [
-                      "Aboriginal spirituality",
-                      "Dreaming",
-                      "ancestral beings",
-                      "Country",
-                      "kinship",
-                      "Aboriginal law"
+                      "songlines",
+                      "the Dreaming",
+                      "Ancestral Beings",
+                      "Seven Sisters",
+                      "custodianship of Country"
                     ],
                     "linkedOutcomes": [
                       "H1",
@@ -22300,38 +22304,38 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "Two ways are needed for the top row, and each should be developed, such as the link to Country or the role of the Dreaming in law and kinship.",
-                      "The Dreaming is a living framework for Aboriginal spirituality, so answers that describe it only as past stories stay in the lower rows.",
-                      "A stated way that is not linked to spiritual life or responsibility does not reach the 3-mark row."
+                      "Songlines follow the journeys of Ancestral Beings across Country. The link to the Dreaming is needed for the top rows, not only the idea of a route or map.",
+                      "The Seven Sisters is a well-known example shared publicly by its custodians, including Martu, Anangu and Ngaanyatjarra people. Accept any publicly shared example.",
+                      "Languages and nations have their own names and stories, and some knowledge is restricted. Answers should not suggest that one songline belongs to all Aboriginal people."
                     ],
                     "commonStudentErrors": [
-                      "Describing Dreaming stories without saying how they shape spiritual life or responsibility.",
-                      "Treating the Dreaming as a doctrine like a religion's creed, rather than a framework linking people, ancestral beings and Country.",
-                      "Giving two examples of the same idea instead of two distinct ways."
+                      "Describing songlines only as maps for finding water or crossing the desert.",
+                      "Writing about the Dreaming as something that finished long ago.",
+                      "Giving a general account of kinship or Country without referring to songlines."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-5-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Dreaming shapes Aboriginal spirituality by linking people to Country. Dreaming stories describe the actions of ancestral beings who created the land and its features, so places are understood as sacred and people are responsible for caring for them. The Dreaming also establishes Aboriginal law, which governs kinship and determines who holds spiritual knowledge and the obligations that go with it. Through these two connections, the Dreaming gives Aboriginal spirituality its structure and continuity.",
-                        "feedback": "Meets the 4-mark row: it describes two distinct ways, responsibility for Country and law governing kinship and knowledge, with accurate terms such as ancestral beings and Aboriginal law.",
+                        "answer": "Songlines are paths across Country that follow the journeys of Ancestral Beings in the Dreaming. As the beings travelled, they formed features such as rock holes and hills and left law for people to follow. The Seven Sisters songline, for example, crosses the Western and Central Deserts and tells of sisters fleeing a male Ancestral Being. Its custodians keep the story alive through song, dance, painting and care for the sites. Their spirituality is therefore determined by the Dreaming, because it sets out where they belong, what they must look after and which stories they may share.",
+                        "feedback": "Meets the 4-mark row: describes songlines in detail with a named example and shows how the Dreaming determines belief and responsibility.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-5-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Dreaming is important to Aboriginal spirituality because it tells stories about ancestral beings and the land. People learn these stories and they affect how they live.",
-                        "feedback": "Meets the 2-mark row: it outlines one role of the Dreaming, but the effect on spiritual life is general and no second way is described.",
+                        "answer": "Songlines are paths across the land. They come from Dreaming stories and are passed on through songs.",
+                        "feedback": "Meets the 2-mark row: outlines features of songlines, but does not describe how they show the Dreaming shaping spirituality.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-5-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "The Dreaming is an important part of Aboriginal culture.",
-                        "feedback": "Meets the 1-mark row: a general statement about the Dreaming that does not explain its effect on spirituality.",
+                        "answer": "The Dreaming is very important to Aboriginal people.",
+                        "feedback": "Meets the 1-mark row: a general statement with no reference to songlines.",
                         "band": 1
                       }
                     ],
@@ -23182,17 +23186,17 @@
                 "prompts": [
                   {
                     "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-12-n0",
-                    "question": "Outline two broad changes in religious adherence in Australia since 1945, as shown in census data.",
+                    "question": "Outline how the balance between Christian denominations in Australia has changed since 1945, using census data.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Outlines two broad changes in religious adherence in Australia since 1945, as shown in census data, with accurate detail; Integrates relevant terminology\n3 marks: Outlines two changes in religious adherence in Australia since 1945 using census data, with some detail; Uses relevant terminology\n2 marks: Outlines one change in religious adherence shown by census data, with limited detail; Uses some terminology\n1 mark: Makes a general statement about religion in Australia",
+                    "markingCriteria": "4 marks: Outlines changes in the balance between Christian denominations since 1945, with accurate census data for at least two denominations or groups; Integrates relevant terminology\n3 marks: Outlines a change in the balance between Christian denominations since 1945, with some census data; Uses relevant terminology\n2 marks: Identifies a change in one Christian denomination, with limited detail; Uses some terminology\n1 mark: Makes a general statement about Christianity or religion in Australia",
                     "keywords": [
-                      "changing patterns of religious adherence",
+                      "Christian denominations",
                       "census data",
-                      "Christianity",
-                      "no religion",
-                      "secularism",
-                      "immigration"
+                      "Anglican decline",
+                      "Catholic growth",
+                      "Uniting Church",
+                      "religious adherence"
                     ],
                     "linkedOutcomes": [
                       "H3",
@@ -23200,38 +23204,38 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band names two specific trends, such as the declining share of Christian affiliation and the growth of no religion, and ties each one to census data.",
-                      "Accurate figures can support a trend, but they are not required and should not be guessed.",
-                      "A trend stated without the census evidence behind it stays in the lower rows."
+                      "Useful census figures: Anglican 39.0% (1947) and 9.8% (2021); Catholic 20.9% (1947), 27.3% (1991) and 20.0% (2021). Accept rounded figures.",
+                      "The change in order is the key point: Anglicans were the largest denomination in 1947, and Catholics were ahead by the 1986 Census.",
+                      "Reasons such as post-war migration may be mentioned, but outline does not require a full explanation."
                     ],
                     "commonStudentErrors": [
-                      "Quoting guessed or inaccurate census percentages.",
-                      "Describing religion in Australia in general without identifying a pattern in the census data.",
-                      "Treating Christianity's position as the only change, with no mention of the growth of other categories."
+                      "Writing about the fall in Christianity as a whole, or the growth of no religion, without comparing denominations.",
+                      "Giving percentages without saying which census they come from.",
+                      "Saying that the Catholic share has grown in every census since 1945."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-12-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Census data show that the proportion of Australians identifying with Christianity has declined steadily over time, while the proportion reporting no religion has steadily increased. These changing patterns of religious adherence reflect secularism and changing church loyalty, although Christianity remains the largest single affiliation. Recent immigration has also added adherents of Buddhism, Islam and Hinduism, largely from Asia, so census data record greater religious diversity over time. Together, these trends show that religious identity in Australia has become more varied and less institutional.",
-                        "feedback": "Meets the 4-mark row: it outlines two clear trends from census data, the decline in Christian affiliation and the growth of no religion, with accurate terms.",
+                        "answer": "In the 1947 Census, 39 per cent of Australians were Anglican and about 21 per cent were Catholic, so Anglicans were clearly the largest denomination. The Anglican share then fell steadily. The Catholic share rose, helped by post-war migration from countries such as Italy, and by 1986 Catholics outnumbered Anglicans. In 1977 most Methodists and Congregationalists and many Presbyterians joined to form the Uniting Church, which changed how Protestants were counted. By 2021 both main groups had declined, but Catholics, at 20 per cent, were about twice as large a group as Anglicans, at 9.8 per cent.",
+                        "feedback": "Meets the 4-mark row: outlines the shift from Anglican to Catholic as the largest group with accurate census figures and terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-12-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Census data show that more Australians now report no religion than in the past.",
-                        "feedback": "Meets the 2-mark row: it outlines one change shown by census data, but does not describe a second change or explain the pattern.",
+                        "answer": "The Anglican Church used to be the largest church in Australia, but it has become much smaller.",
+                        "feedback": "Meets the 2-mark row: one change is identified, but there is no census data.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-12-religion-and-belief-systems-in-australia-post-1945-1-12-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Religion in Australia has changed over time.",
-                        "feedback": "Meets the 1-mark row: a general statement about religion that does not describe a pattern shown by census data.",
+                        "answer": "There are many different churches in Australia.",
+                        "feedback": "Meets the 1-mark row: a general statement with no change outlined.",
                         "band": 1
                       }
                     ],
@@ -24447,55 +24451,53 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-23a-n1",
-                    "question": "Outline ONE contribution of Nagarjuna to the development of Buddhist philosophy.",
+                    "question": "Outline ONE contribution of Asoka to the development and expression of Buddhism.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "keywords": [
-                      "contribution",
-                      "Nagarjuna",
-                      "Madhyamaka",
-                      "emptiness",
-                      "Middle Way",
-                      "Mahayana"
+                      "Emperor Asoka",
+                      "rock and pillar edicts",
+                      "Buddhist stupas",
+                      "Mahinda",
+                      "spread of Buddhism"
                     ],
                     "linkedOutcomes": [
                       "H1",
                       "H8"
                     ],
                     "markerNotes": [
-                      "Name the contribution precisely. Naming Nagarjuna alone, or saying he wrote about Buddhism, gets no contribution mark.",
-                      "Madhyamaka and emptiness are the expected content. The Middle Way is the term that shows understanding of what the school is.",
-                      "Credit the named contribution, not a list of Nagarjuna's works; the top band needs the Madhyamaka argument explained."
+                      "Accept any one contribution, such as support for missions beyond India, the building of stupas, or edicts that promoted dhamma.",
+                      "The mission of Mahinda to Sri Lanka comes from later Buddhist chronicles, so 'according to tradition' is a sound way to present it."
                     ],
                     "commonStudentErrors": [
-                      "Describes Nagarjuna's life or dates without stating what he contributed.",
-                      "Confuses Madhyamaka with the Yogacara school associated with Vasubandhu.",
-                      "Writes about Nagarjuna's contribution as a list of unrelated teachings with no single contribution outlined."
+                      "Listing several contributions briefly instead of outlining one.",
+                      "Saying that Asoka founded Buddhism, when he ruled in the third century BCE, well after the Buddha.",
+                      "Retelling the Kalinga war without linking it to a contribution to Buddhism."
                     ],
-                    "markingCriteria": "3 marks: Outlines ONE contribution of Nagarjuna to the development of Buddhist philosophy, with reference to Madhyamaka; Integrates relevant terminology\n2 marks: Identifies a contribution of Nagarjuna to Buddhist philosophy with limited explanation; Uses some terminology\n1 mark: Makes statements about Nagarjuna or Buddhism without identifying a contribution",
+                    "markingCriteria": "3 marks: Outlines ONE contribution of Asoka to the development and expression of Buddhism, with accurate detail; Integrates relevant terminology\n2 marks: Identifies a contribution of Asoka to Buddhism, with limited detail; Uses some terminology\n1 mark: Makes a general statement about Asoka or Buddhism",
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-23a-n1-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The main contribution of Nagarjuna was the development of Madhyamaka, the Middle Way school of Mahayana Buddhism. In his teachings he argued that all phenomena lack inherent existence, which is known as emptiness, and this influenced Buddhist philosophy for centuries. His reasoning, set out in the Mulamadhyamakakarika, showed that concepts depend on other things and so lack a fixed essence.",
-                        "feedback": "Meets the 3-mark row: it outlines one clearly named contribution, Madhyamaka, and explains its central idea of emptiness with accurate terms.",
+                        "answer": "One contribution of Asoka, who ruled much of India in the third century BCE, was to help Buddhism spread beyond the area where it began. According to Buddhist tradition, he supported missions to other lands, and his son Mahinda, a monk, took the Dhamma to Sri Lanka. A Sangha was established there under royal patronage. Sri Lanka later became a major centre of Theravada Buddhism, so this support helped Buddhism to develop into a religion of many cultures.",
+                        "feedback": "Meets the 3-mark row: one contribution is outlined with accurate detail, and its importance for Buddhism is clear.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-23a-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Nagarjuna developed Madhyamaka, a school of Buddhist philosophy that taught about emptiness.",
-                        "feedback": "Meets the 2-mark row: it identifies a contribution with some terminology, but does not explain the teaching or its effect.",
+                        "answer": "Asoka was an emperor who became a Buddhist. He helped to spread Buddhism to other countries.",
+                        "feedback": "Meets the 2-mark row: a contribution is identified, but there is little detail on how it happened.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-23a-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Nagarjuna was an important Buddhist thinker.",
-                        "feedback": "Meets the 1-mark row: a general statement with no contribution identified.",
+                        "answer": "Asoka was a famous Buddhist king.",
+                        "feedback": "Meets the 1-mark row: a general statement with no contribution.",
                         "band": 1
                       }
                     ],
@@ -24926,55 +24928,55 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-28-n1",
-                    "question": "Describe how the teaching of interdependence informs Buddhist views on environmental ethics.",
+                    "question": "Describe Buddhist teaching on sexual ethics, referring to the third precept.",
                     "verb": "DESCRIBE",
                     "totalMarks": 4,
                     "keywords": [
-                      "environmental ethics",
-                      "interdependence",
-                      "dependent origination",
-                      "non-harm",
-                      "compassion",
-                      "ethical teachings"
+                      "third precept",
+                      "sexual misconduct",
+                      "Buddhist sexual ethics",
+                      "monastic celibacy",
+                      "craving (tanha)",
+                      "Vinaya"
                     ],
                     "linkedOutcomes": [
                       "H1",
                       "H8"
                     ],
                     "markerNotes": [
-                      "Explain the link between the doctrine of interdependence and the ethical conclusion, rather than listing environmental actions.",
-                      "Dependent origination is the doctrinal term that gives the teaching its basis. Using it accurately shows understanding.",
-                      "Be careful not to present environmental ethics as the position of all Buddhists; traditions vary."
+                      "The third precept is an undertaking to refrain from sexual misconduct. Look for the principles behind it: avoiding harm, acting with good intention and limiting craving.",
+                      "Lay and monastic expectations differ. Lay Buddhists follow the precept, while monks and nuns in most traditions are celibate under the Vinaya.",
+                      "Buddhists differ on some issues, such as same-sex relationships. Credit accurate reference to a range of views, but it is not needed for full marks."
                     ],
                     "commonStudentErrors": [
-                      "Describes environmental actions such as recycling without linking them to a Buddhist teaching.",
-                      "Says Buddhists believe nature is sacred in the same way across all traditions.",
-                      "Confuses dependent origination with reincarnation."
+                      "Presenting the third precept as a commandment from a god.",
+                      "Saying that all Buddhists must be celibate.",
+                      "Listing all five precepts without describing the teaching on sexual ethics."
                     ],
-                    "markingCriteria": "4 marks: Describes in detail how the teaching of interdependence informs Buddhist ethical teachings on environmental ethics; Integrates accurate and relevant terminology such as dependent origination and non-harm\n3 marks: Describes how interdependence informs Buddhist views on environmental ethics; Uses relevant terminology\n2 marks: Outlines a Buddhist teaching related to the environment with limited explanation; Uses some terminology\n1 mark: Makes general statements about Buddhism and the environment",
+                    "markingCriteria": "4 marks: Describes Buddhist teaching on sexual ethics in detail, with accurate reference to the third precept and the principles behind it; Integrates relevant terminology\n3 marks: Describes Buddhist teaching on sexual ethics, with some reference to the third precept; Uses relevant terminology\n2 marks: Outlines a Buddhist teaching related to sexual ethics, with limited detail; Uses some terminology\n1 mark: Makes a general statement about Buddhism or ethics",
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-28-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Buddhist ethical teachings on environmental ethics are grounded in dependent origination, the teaching that all phenomena arise in interdependence. Because no being exists in isolation, harm to the natural world is understood as harm to the web of life on which humans also depend. Many Buddhists draw on compassion for all sentient beings and the principle of non-harm, which some extend to animals, forests and water. The emphasis on interdependence also encourages restraint in consumption, which some Buddhists link to mindfulness in everyday life.",
-                        "feedback": "Meets the 4-mark row: it describes in detail how interdependence grounds the ethical conclusion, with accurate terms such as dependent origination and non-harm.",
+                        "answer": "The third precept is an undertaking to refrain from sexual misconduct. Early texts describe misconduct as including adultery and relations with people who are under the protection of others. Many teachers today explain it as avoiding any sexual behaviour that causes harm, such as coercion, deceit or betrayal. The teaching rests on ahimsa, or non-harm, and on the Second Noble Truth, which says that craving leads to dukkha. It is a voluntary training, not a command from a god. For monks and nuns the standard is stricter, as in most traditions the Vinaya requires them to be celibate.",
+                        "feedback": "Meets the 4-mark row: the precept is described accurately, with its underlying principles and the difference between lay and monastic practice.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-28-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Buddhism teaches that everything is connected, so harming nature also harms people. Buddhists try to avoid harming living things.",
-                        "feedback": "Meets the 2-mark row: it outlines a teaching related to the environment with limited explanation and few terms.",
+                        "answer": "Buddhists follow the third precept, which says they should avoid sexual misconduct such as cheating on a partner.",
+                        "feedback": "Meets the 2-mark row: the teaching is outlined with one example, but the principles behind it are missing.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-28-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Buddhists care about animals and the environment.",
-                        "feedback": "Meets the 1-mark row: a general statement about Buddhism with no teaching explained.",
+                        "answer": "Buddhists believe in being good to other people.",
+                        "feedback": "Meets the 1-mark row: a general statement that does not address sexual ethics.",
                         "band": 1
                       }
                     ],
@@ -25346,54 +25348,53 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-23c-n1",
-                    "question": "Outline the significance of meditation for an individual Buddhist.",
+                    "question": "Outline the significance of making offerings at temple puja for an individual Buddhist.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "keywords": [
-                      "individual",
-                      "meditation",
-                      "insight",
-                      "mindfulness",
-                      "vipassana"
+                      "temple puja",
+                      "flowers, candles and incense",
+                      "anicca (impermanence)",
+                      "Three Jewels",
+                      "making merit"
                     ],
                     "linkedOutcomes": [
                       "H1",
                       "H4"
                     ],
                     "markerNotes": [
-                      "Name a specific significance, such as developing insight or mindfulness, rather than saying meditation is good.",
-                      "Vipassana and samatha are the terms that show accurate knowledge of Buddhist meditation.",
-                      "Do not describe the community here; the question is about the individual."
+                      "Temple puja is one of the practices listed in the syllabus. Outline asks what the offerings mean for the person, not a full account of the ceremony.",
+                      "Common meanings: flowers for impermanence, light for the Buddha's wisdom and incense for the spread of good conduct. Meanings vary between traditions."
                     ],
                     "commonStudentErrors": [
-                      "Describes how Buddhists sit or posture in meditation without stating its significance.",
-                      "Claims meditation brings immediate enlightenment for every practitioner.",
-                      "Confuses meditation with prayer to a deity."
+                      "Describing the steps of puja without saying what they mean for the person.",
+                      "Saying that offerings are gifts to a god who will answer prayers in return.",
+                      "Writing about the community when the question asks about the individual."
                     ],
-                    "markingCriteria": "3 marks: Outlines the significance of meditation for an individual Buddhist with clear detail, such as reference to insight or mindfulness; Integrates relevant terminology\n2 marks: Identifies a significance of meditation for an individual Buddhist with limited explanation; Uses some terminology\n1 mark: Makes statements about meditation or Buddhist practice",
+                    "markingCriteria": "3 marks: Outlines the significance of making offerings at temple puja for an individual Buddhist, with clear detail on what the offerings mean; Integrates relevant terminology\n2 marks: Identifies a significance of offerings or temple puja for an individual Buddhist, with limited detail; Uses some terminology\n1 mark: Makes a general statement about temple puja or Buddhist practice",
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-23c-n1-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "For an individual Buddhist, meditation holds significance because it develops mindfulness and concentration, which are the basis for insight into the nature of reality. Through practices such as vipassana, a practitioner may gain insight into impermanence and non-self, and so move towards liberation.",
-                        "feedback": "Meets the 3-mark row: it outlines a clear significance, insight into the nature of reality, with accurate terms such as vipassana.",
+                        "answer": "Making offerings at temple puja helps an individual Buddhist turn belief into action. Flowers will soon wither, so offering them is a reminder of anicca, or impermanence. A candle can represent the light of the Buddha's wisdom. By bowing and giving in front of the Buddha image, the person shows respect for the Three Jewels and practises generosity instead of attachment. Many Buddhists also believe that this makes merit, which supports a better rebirth and progress on the path.",
+                        "feedback": "Meets the 3-mark row: the meaning of the offerings for the individual is outlined with accurate detail and terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-23c-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Meditation is important to an individual Buddhist because it helps calm the mind. It can also help with insight.",
-                        "feedback": "Meets the 2-mark row: it identifies a significance with limited explanation and few terms.",
+                        "answer": "Buddhists offer flowers and incense at the temple. This helps a person to show respect to the Buddha.",
+                        "feedback": "Meets the 2-mark row: a significance is identified, but the meaning of the offerings is not developed.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-23c-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Buddhists sit quietly and meditate.",
-                        "feedback": "Meets the 1-mark row: a statement about practice with no significance stated.",
+                        "answer": "Buddhists go to the temple to do puja.",
+                        "feedback": "Meets the 1-mark row: a general statement with no significance.",
                         "band": 1
                       }
                     ],
@@ -25401,54 +25402,55 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-23c-n2",
-                    "question": "Analyse how meditation sustains both individual Buddhists and the wider Buddhist community, including monastic and lay adherents.",
+                    "question": "Analyse the significance of Wesak for both the individual and the Buddhist community, including monastic and lay adherents.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "keywords": [
-                      "individual",
-                      "Buddhist community",
-                      "sangha",
-                      "meditation",
-                      "ethical conduct"
+                      "Wesak",
+                      "birth, enlightenment and parinirvana",
+                      "bathing the Buddha",
+                      "dana (giving)",
+                      "Three Jewels",
+                      "monastic and lay adherents"
                     ],
                     "linkedOutcomes": [
                       "H2",
                       "H4"
                     ],
                     "markerNotes": [
-                      "The dot point requires both the individual and the community, so the top band must show the significance of meditation for each, not only for the community.",
-                      "Strong answers link meditation to ethical conduct and to the sangha, and recognise that monastic and lay practice differ.",
-                      "Describing meditation methods without analysing their significance stays in the lower bands."
+                      "The top band links what adherents do at Wesak to its meaning, for example dana to monastics as both a personal act of merit and a bond between lay and monastic members.",
+                      "Practice varies. Theravada Buddhists mark the birth, enlightenment and parinirvana together, while many Mahayana communities mark these events on separate days.",
+                      "Both the individual and the community are needed for the two top rows."
                     ],
                     "commonStudentErrors": [
-                      "Lists meditation techniques without linking them to the community.",
-                      "Says only monks and nuns meditate, ignoring lay practice.",
-                      "States that all Buddhist traditions give meditation the same role."
+                      "Listing Wesak customs such as lanterns and processions without analysing what they mean.",
+                      "Treating Wesak as the Buddha's birthday only, without recognising that many Buddhists also mark his enlightenment and parinirvana.",
+                      "Discussing the community and leaving out the individual adherent."
                     ],
-                    "markingCriteria": "6 marks: Analyses the significance of meditation for both the individual and the Buddhist community with sustained reasoning; Integrates relevant terminology such as samatha, vipassana and sangha\n5 marks: Analyses how meditation shapes the individual and the Buddhist community with sound reasoning; Uses relevant terminology\n4 marks: Analyses the significance of meditation for the individual or the community with some reasoning; Uses relevant terminology\n3 marks: Describes meditation practices and their role for Buddhists with limited analysis; Uses some terminology\n2 marks: Makes general statements about meditation and the Buddhist community\n1 mark: Makes statements about Buddhist practice",
+                    "markingCriteria": "6 marks: Analyses the significance of Wesak for both the individual and the Buddhist community with sustained reasoning, including monastic and lay adherents; Integrates accurate and relevant terminology\n5 marks: Analyses the significance of Wesak for the individual and the Buddhist community with sound reasoning; Uses relevant terminology\n4 marks: Explains the significance of Wesak for the individual or the community, with some detail; Uses relevant terminology\n3 marks: Describes how Wesak is celebrated, with limited reference to its significance; Uses some terminology\n2 marks: Makes general statements about Wesak\n1 mark: Makes a statement about Buddhist practice",
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-23c-n2-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Meditation has significance for both the individual and the Buddhist community because it links personal development with the shared life of the sangha. For the individual, samatha, which calms the mind, and vipassana, which develops insight into impermanence and non-self, build the concentration and wisdom needed for liberation. Meditation is also closely tied to ethical conduct, because a calm and mindful mind is better able to act with compassion towards others. Within the community, monastics often devote long periods to formal meditation, and their discipline provides teachers and models of practice for lay adherents. Lay people also meditate at home or on retreat, and this practice sustains the Dharma in everyday life. Some traditions emphasise meditation more for monastics, and adherents do not all practise it in the same way, so its significance is shaped by tradition as well as by the individual.",
-                        "feedback": "Meets the 6-mark row: it analyses significance for both the individual and the community, linking meditation to ethical conduct and the sangha, and recognises variation between traditions.",
+                        "answer": "Wesak honours the Buddha, and in Theravada tradition it marks his birth, enlightenment and parinirvana on one full moon day, usually in May. Its significance lies in linking each adherent, and the whole community, to these events.\n\nFor the individual, Wesak is a time of renewal. Many lay Buddhists go to the temple, chant, listen to teachings and commit themselves again to the Three Jewels. Some keep eight precepts for the day, which gives them a short experience of monastic discipline. In many places adherents pour water over an image of the infant Buddha, a sign of cleansing the mind of greed, hatred and delusion. These acts turn respect for the Buddha into a decision to follow his path.\n\nFor the community, Wesak makes the Sangha visible. Lay adherents give food and robes to monks and nuns, who teach and lead the chanting in return. This exchange shows that each group depends on the other. Processions and lanterns bring families together and pass the story of the Buddha on to children. In Australia, public celebrations also allow Buddhists of different cultural backgrounds to share their faith with others.\n\nThe date and customs vary, as many Mahayana communities mark the three events separately. Even so, Wesak connects personal practice with a shared identity based on the Buddha's life.",
+                        "feedback": "Meets the 6-mark row: links specific practices to their meaning for individuals, lay people and monastics, and recognises variation.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-23c-n2-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Meditation is significant for the individual because it develops calm and insight, which support ethical conduct. Monastics practise meditation intensively, and this gives teaching and example to lay people, so the wider Buddhist community also benefits.",
-                        "feedback": "Meets the 4-mark row: it analyses significance for the individual and the community with some reasoning, though the link between the two is brief.",
+                        "answer": "Wesak is significant because it celebrates the Buddha's birth, enlightenment and death. People go to the temple, listen to monks and give them food. This gives lay people merit and shows respect for the monks. It also brings the community together, because families celebrate with lanterns and share the story of the Buddha.",
+                        "feedback": "Meets the 4-mark row: explains the significance for the community with some detail, but the meaning for the individual is not developed.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-23c-n2-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Meditation is an important practice for Buddhists. Monks and nuns meditate in temples.",
-                        "feedback": "Meets the 2-mark row: general statements about meditation, with no analysis of its significance for the individual or the community.",
+                        "answer": "Wesak is a Buddhist festival about the Buddha. People decorate the temples and have a good time.",
+                        "feedback": "Meets the 2-mark row: general statements about the festival with no significance explained.",
                         "band": 2
                       }
                     ],
@@ -27071,54 +27073,53 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-24c-n1",
-                    "question": "Outline the significance of the Eucharist for an individual Christian.",
+                    "question": "Outline the significance of receiving the Eucharist during Sunday worship for an individual Christian.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
                     "keywords": [
-                      "individual",
-                      "Eucharist",
+                      "Sunday worship",
                       "Holy Communion",
-                      "grace",
-                      "Last Supper"
+                      "Last Supper",
+                      "remembrance of Christ",
+                      "sacrament"
                     ],
                     "linkedOutcomes": [
                       "H1",
                       "H4"
                     ],
                     "markerNotes": [
-                      "Name a specific significance, such as grace or remembrance of the Last Supper, for the individual believer.",
-                      "Holy Communion and Eucharist are both accepted names; using them accurately shows knowledge of the practice.",
-                      "Different traditions understand Christ's presence differently; a good answer does not assume one view."
+                      "Sunday worship is the practice listed in the syllabus. The Eucharist should be treated as part of that worship, not as a separate practice.",
+                      "Accept the terms used by different churches, such as Mass, Holy Communion or the Lord's Supper. Not all churches celebrate it every Sunday."
                     ],
                     "commonStudentErrors": [
-                      "Describes what happens in the service without stating the significance for the individual.",
-                      "Says the Eucharist is only a symbol for every Christian tradition.",
-                      "Confuses the Eucharist with baptism."
+                      "Describing what happens during the service without saying what it means for the person.",
+                      "Saying that all Christians understand the presence of Christ in the bread and wine in the same way.",
+                      "Writing about the community when the question asks about the individual."
                     ],
-                    "markingCriteria": "3 marks: Outlines the significance of the Eucharist for an individual Christian, with specific detail, such as reference to grace or remembrance; Integrates relevant terminology such as Holy Communion and Last Supper\n2 marks: Identifies a significance of the Eucharist for an individual Christian with limited explanation; Uses some terminology\n1 mark: Makes statements about Christian worship or practice",
+                    "markingCriteria": "3 marks: Outlines the significance of receiving the Eucharist during Sunday worship for an individual Christian, with specific detail; Integrates relevant terminology\n2 marks: Identifies a significance of the Eucharist for an individual Christian, with limited detail; Uses some terminology\n1 mark: Makes a general statement about Christian worship",
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-24c-n1-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "For an individual Christian, the significance of the Eucharist, also called Holy Communion, lies in its remembrance of the Last Supper and its thanks for Christ's sacrifice. Many believers receive grace through taking part, which strengthens their relationship with God. Christian traditions differ on how Christ is present in the bread and wine.",
-                        "feedback": "Meets the 3-mark row: it outlines the significance for the individual, with reference to grace, and integrates Holy Communion and Last Supper accurately.",
+                        "answer": "Receiving the Eucharist during Sunday worship reminds an individual Christian of the Last Supper and of Christ's death and resurrection, which Christians celebrate on Sundays. For Catholic and Orthodox Christians it is a sacrament in which they receive Christ himself, and so receive grace for the week ahead. In many Protestant churches the emphasis is on remembrance and thanksgiving. In each case the person responds in faith and renews a personal relationship with God.",
+                        "feedback": "Meets the 3-mark row: outlines the significance for the individual within Sunday worship, with accurate terms and recognition of different traditions.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-24c-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Eucharist is a meal where Christians remember Jesus. It is important to individual Christians.",
-                        "feedback": "Meets the 2-mark row: it identifies a significance with limited explanation and few terms.",
+                        "answer": "At church on Sunday, Christians have bread and wine to remember Jesus. This helps a person feel close to God.",
+                        "feedback": "Meets the 2-mark row: identifies a significance with limited detail.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-24c-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Christians take communion in church.",
-                        "feedback": "Meets the 1-mark row: a statement about practice with no significance stated.",
+                        "answer": "Many Christians go to church on Sunday.",
+                        "feedback": "Meets the 1-mark row: a general statement with no significance.",
                         "band": 1
                       }
                     ],
@@ -27126,54 +27127,55 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-24c-n2",
-                    "question": "Analyse how the Eucharist sustains both individual Christians and the wider Christian community.",
+                    "question": "Analyse the significance of gathering for Saturday or Sunday worship, including prayer, Scripture and the Eucharist, for both the individual and the Christian community.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
                     "keywords": [
-                      "Christian community",
+                      "Saturday or Sunday worship",
+                      "Liturgy of the Word",
                       "Eucharist",
-                      "Holy Communion",
-                      "sacrament",
-                      "unity"
+                      "resurrection of Jesus",
+                      "Body of Christ",
+                      "individual and community"
                     ],
                     "linkedOutcomes": [
                       "H2",
                       "H4"
                     ],
                     "markerNotes": [
-                      "The dot point requires both the individual and the community, so the top band must show the significance of the Eucharist for each, not only for the community.",
-                      "Strong answers link the shared meal to unity and identity, and recognise that churches differ over who may take part.",
-                      "Describing the service without analysing its effect on the community stays in the lower bands."
+                      "The top band takes parts of worship, such as Scripture, prayer or the Eucharist, and analyses what each means for the person and for the gathered community.",
+                      "Most Christians gather on Sunday, the day of the resurrection. Seventh-day Adventists worship on Saturday, the Sabbath. Either is acceptable.",
+                      "Worship differs: the Eucharist is central to Catholic, Orthodox and many Anglican services, while preaching is the focus in many Protestant churches."
                     ],
                     "commonStudentErrors": [
-                      "Describes the order of the Eucharist service without analysing its effect on the community.",
-                      "Says all Christian churches share the Eucharist in the same way.",
-                      "Presents the Eucharist only as a personal devotion, ignoring its communal meaning."
+                      "Describing the order of a service without analysing its significance.",
+                      "Writing only about the Eucharist and ignoring the rest of worship.",
+                      "Assuming that every church worships in the same way or on the same day."
                     ],
-                    "markingCriteria": "6 marks: Analyses the significance of the Eucharist for both the individual and the Christian community with sustained reasoning; Integrates relevant terminology such as sacrament and unity\n5 marks: Analyses how the Eucharist shapes the lives of individual Christians and the Christian community with sound reasoning; Uses relevant terminology\n4 marks: Analyses the role of the Eucharist in community life with some reasoning; Uses relevant terminology\n3 marks: Describes the Eucharist and its place in Christian community life with limited analysis; Uses some terminology\n2 marks: Makes general statements about the Eucharist and Christian community\n1 mark: Makes statements about Christian practice",
+                    "markingCriteria": "6 marks: Analyses the significance of Saturday or Sunday worship for both the individual and the Christian community with sustained reasoning, using specific parts of worship; Integrates accurate and relevant terminology\n5 marks: Analyses the significance of Saturday or Sunday worship for the individual and the Christian community with sound reasoning; Uses relevant terminology\n4 marks: Explains the significance of Saturday or Sunday worship for the individual or the community, with some detail; Uses relevant terminology\n3 marks: Describes Saturday or Sunday worship, with limited reference to its significance; Uses some terminology\n2 marks: Makes general statements about Christian worship\n1 mark: Makes a statement about Christianity",
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-24c-n2-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The Eucharist shapes the life of the Christian community because it is both a remembrance of Christ's death and resurrection and a shared meal that gathers believers together. For the individual believer, it is a personal encounter with Christ that renews faith and brings the grace of God, and many Christians describe it as a source of strength in daily life. Holy Communion is regarded by many traditions as a sacrament, a visible sign of God's grace, and its regular celebration gives the community a shared rhythm of worship. Paul's teaching in 1 Corinthians, that believers form one body because they share one bread, suggests that the meal expresses the unity of believers. In this sense the Eucharist forms the community's identity and reminds members of their responsibility to one another. Its significance is also shaped by how the community practises it: when shared across divisions it can show unity, while disputes over who may take part have sometimes divided churches. Christian traditions therefore differ in how they connect the Eucharist to community life, and an analysis should recognise both its personal and its unifying roles, along with the tensions it has caused.",
-                        "feedback": "Meets the 6-mark row: it analyses the significance of the Eucharist for the community with sustained reasoning, integrates sacrament and unity accurately, and weighs its unifying role against its tensions.",
+                        "answer": "Most Christians gather on Sunday because it is the day of Jesus' resurrection, while Seventh-day Adventists keep Saturday as the Sabbath. In both cases, regular worship matters because it joins personal faith to the life of a community.\n\nFor the individual, each part of worship has a purpose. Hearing Scripture and a sermon gives guidance that a person can apply during the week. Prayers of confession allow believers to admit wrongdoing and be assured of forgiveness. In the Eucharist, many Christians believe they receive Christ's grace, which strengthens them to live out their faith.\n\nFor the community, the same acts express unity. When people say a creed or the Lord's Prayer together, they state a shared belief. Paul teaches that those who share one bread are one body, so the Eucharist shows the Church as the Body of Christ. Gathering also leads to action, as congregations pray for people who are sick and organise support for those in need.\n\nWorship does not unite all Christians in the same way. Churches differ over who may receive the Eucharist, and many Protestant services centre on preaching. Within each tradition, however, weekly worship sustains the individual through the community and the community through its members.",
+                        "feedback": "Meets the 6-mark row: analyses several parts of worship for both the individual and the community, with accurate terms and recognition of difference.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-24c-n2-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Eucharist shapes the Christian community because it brings believers together to share a meal in remembrance of Christ. Many traditions see it as a sacrament, which strengthens the community's shared faith. However, churches differ over who may take part, and this can divide communities.",
-                        "feedback": "Meets the 4-mark row: it analyses the role of the Eucharist in community life with some reasoning, but the link between shared meal and unity is asserted rather than developed.",
+                        "answer": "Sunday worship is significant because Christians remember the resurrection of Jesus. They listen to the Bible, pray and share the Eucharist. This strengthens the community, because people worship together and share the same beliefs. It also means that they can support one another when someone needs help.",
+                        "feedback": "Meets the 4-mark row: explains the significance for the community with some detail, but the individual is not discussed.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-24c-n2-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Christians celebrate the Eucharist together in church. It is an important practice for Christians.",
-                        "feedback": "Meets the 2-mark row: general statements about the practice with no analysis of its significance for the community.",
+                        "answer": "Christians go to church on Sunday to pray and sing. It is an important day for them.",
+                        "feedback": "Meets the 2-mark row: general statements about worship with no significance explained.",
                         "band": 2
                       }
                     ],
@@ -32375,54 +32377,55 @@
                   },
                   {
                     "id": "prompt-sr2-12-judaism-1-14-n0-n1",
-                    "question": "Analyse how the synagogue service, including the reading of the Torah and the recitation of the Shema, shapes the religious life of adherents of Judaism.",
+                    "question": "Analyse the structure of a Shabbat morning synagogue service, showing the purpose of its main parts.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses how the synagogue service shapes the religious life of adherents, using specific features such as the Torah, the Shema and the minyan; Integrates accurate and relevant terminology throughout\n5 marks: Analyses the synagogue service and its effect on the religious life of adherents, with mostly relevant features; Uses accurate terminology\n4 marks: Explains some features of the synagogue service and how they affect worship; Uses relevant terminology\n3 marks: Describes features of the synagogue service with limited reference to their effect on adherents; Uses some terminology\n2 marks: Outlines a feature of the synagogue service; Uses limited terminology\n1 mark: Makes general statements about Judaism or the synagogue",
+                    "markingCriteria": "6 marks: Analyses the structure of a Shabbat morning synagogue service in detail, showing the purpose of its main parts and how they relate to one another; Integrates accurate and relevant terminology throughout\n5 marks: Analyses the structure of the service, showing the purpose of several main parts; Uses accurate terminology\n4 marks: Explains the purpose of some parts of the service, with some detail; Uses relevant terminology\n3 marks: Describes some parts of the service, with limited reference to their purpose; Uses some terminology\n2 marks: Outlines a feature of a synagogue service; Uses limited terminology\n1 mark: Makes a general statement about Judaism or the synagogue",
                     "keywords": [
-                      "Judaism",
-                      "synagogue",
-                      "Torah",
+                      "Shabbat morning service",
                       "Shema",
-                      "minyan",
-                      "community"
+                      "Amidah",
+                      "Torah reading",
+                      "haftarah",
+                      "minyan"
                     ],
                     "linkedOutcomes": [
                       "H4",
                       "H8"
                     ],
                     "markerNotes": [
-                      "Analyse means explain how the service shapes adherents' religious life, such as through shared prayer, learning and identity, not just list what happens.",
-                      "Name specific features (the Torah ark, the bimah, the Shema, the minyan) and link each one to an effect on worship or belonging."
+                      "The answer should stay on the practice itself: what the main parts are, what each is for and how they fit together. Its significance for the community is tested elsewhere.",
+                      "A traditional order is opening psalms and blessings, the Shema and its blessings, the Amidah, the Torah reading and haftarah, Musaf and closing prayers.",
+                      "Practice varies. For example, most Progressive synagogues leave out Musaf, and Orthodox synagogues count only men in the minyan."
                     ],
                     "commonStudentErrors": [
-                      "Listing features of the service without explaining how they shape adherents' religious life.",
-                      "Describing the synagogue as a building rather than analysing the service held in it.",
-                      "Confusing the recitation of the Shema, which is made up of Torah passages, with the public reading from the Torah scroll."
+                      "Listing the parts of the service in order without saying what each is for.",
+                      "Writing about why the synagogue matters to Jewish identity instead of analysing the service.",
+                      "Describing Friday night customs in the home."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-12-judaism-1-14-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "In Judaism, the synagogue service is a central expression of communal worship. Services follow a set order of prayer, and the Shema, which declares the oneness of God, is recited as a core affirmation of faith. A minyan, a quorum of ten adults (men only in Orthodox practice), is required for communal prayers such as the Kaddish and the public reading of the Torah. The Torah scrolls are kept in the ark at the front of the synagogue and are read aloud from the bimah, which links the service to the covenant and to the study of divine law. Because worshippers gather as a community, the service shapes Jewish identity and gives adherents a regular setting for prayer, learning and mutual support. Hearing the Torah read and explained week by week also shapes how adherents understand their faith and live by it. Through these features, the service turns belief into shared practice and strengthens the bond between individuals and the wider community.",
-                        "feedback": "Meets the 6-mark row: analyses how the service shapes religious life through specific features, with accurate terms used throughout.",
+                        "answer": "A Shabbat morning service is structured so that worshippers move from praise to prayer and then to learning. It opens with blessings and psalms, whose purpose is to turn attention towards God before the central prayers begin.\n\nNext comes the Shema with its blessings. The Shema declares that God is one, so it states the belief on which the rest of the service depends. It is followed by the Amidah, said standing and facing Jerusalem. On Shabbat the usual weekday requests are replaced by a blessing for the holiness of the day, which shows how the structure is shaped by the idea of rest.\n\nThe Torah reading is the high point for many congregations. The scroll is taken from the ark and carried to the bimah, and the weekly portion is read in seven sections, with a person called up for each. In prayer the people speak to God; here they listen to God's teaching. The haftarah, a reading from the Prophets, usually echoes a theme of the portion, and a sermon may explain it.\n\nTraditional services then add Musaf, which recalls the extra Shabbat offering in the Temple. Most Progressive synagogues omit it. A minyan of ten adults, counted as men only in Orthodox practice, is needed for the public Torah reading, so the structure itself requires a community.",
+                        "feedback": "Meets the 6-mark row: the main parts are analysed for their purpose and relationship, with accurate terms and recognition of variation.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr2-12-judaism-1-14-n0-n1-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The synagogue service is where Jewish people pray together. It includes the reading of the Torah and the Shema, and a minyan of ten adults is needed for some prayers. The service helps people feel part of the community.",
-                        "feedback": "Meets the 3-mark row: describes features of the service and a general link to community, but does not analyse their effect on adherents.",
+                        "answer": "The service starts with prayers and psalms. People say the Shema and the Amidah, and then the Torah is taken from the ark and read aloud. There is also a reading from the Prophets. The Torah reading helps people learn about God's laws.",
+                        "feedback": "Meets the 3-mark row: several parts are described in order, but the purpose of only one is mentioned.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-12-judaism-1-14-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Jewish people go to the synagogue to pray on Saturdays.",
-                        "feedback": "Meets the 1-mark row: a general statement about the synagogue with no feature of the service explained.",
+                        "answer": "Jewish people pray in a synagogue.",
+                        "feedback": "Meets the 1-mark row: a general statement with no part of the service described.",
                         "band": 1
                       }
                     ],
@@ -34209,55 +34212,55 @@
                 "prompts": [
                   {
                     "id": "prompt-sr2-12-religion-and-peace-1-13-n0",
-                    "question": "Outline two teachings on peace found in the Qur’an and Hadith.",
+                    "question": "Outline ONE teaching from the Qur'an and ONE from the Hadith that can guide a Muslim towards inner peace.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Outlines two teachings on peace from the Qur'an and Hadith, with accurate reference to each source and the main features of each teaching; Uses accurate Islamic terminology\n3 marks: Outlines two teachings on peace from the Qur'an and Hadith with some detail; Uses some terminology\n2 marks: Identifies a teaching on peace from the Qur'an or Hadith with limited explanation\n1 mark: Makes general statements about Islam and peace",
+                    "markingCriteria": "4 marks: Outlines ONE teaching from the Qur'an and ONE from the Hadith, with accurate detail on how each can guide a Muslim towards inner peace; Uses accurate Islamic terminology\n3 marks: Outlines a teaching from the Qur'an and a teaching from the Hadith, with some detail on inner peace; Uses some terminology\n2 marks: Identifies a teaching on inner peace from the Qur'an or the Hadith, with limited detail\n1 mark: Makes a general statement about Islam and peace",
                     "keywords": [
-                      "Islam",
-                      "Hadith",
-                      "peace",
-                      "salam",
-                      "reconciliation",
-                      "Qur'an"
+                      "inner peace",
+                      "Qur'an 13:28",
+                      "remembrance of Allah (dhikr)",
+                      "Hadith on anger",
+                      "self-control",
+                      "submission to Allah"
                     ],
                     "linkedOutcomes": [
                       "H1",
                       "H4"
                     ],
                     "markerNotes": [
-                      "OUTLINE asks for the main features of two teachings; name the source, the Qur'an or a Hadith, and say what it asks of Muslims.",
-                      "Strong responses distinguish the Qur'an, understood by Muslims as the word of God, from Hadith, the records of the Prophet Muhammad's sayings and actions.",
-                      "Accurate examples include salam, the Qur'an's call to make peace between believers in conflict, and the Prophet's treaties such as Hudaybiyyah."
+                      "One teaching from each source is needed for the two top rows. Each should be linked to the inner life of the believer.",
+                      "Suitable examples include Qur'an 13:28, on hearts finding rest in the remembrance of Allah, and the hadith that the strong person is the one who controls themselves when angry (Sahih al-Bukhari 6114).",
+                      "Accept a close paraphrase. Exact verse or hadith numbers are not required."
                     ],
                     "commonStudentErrors": [
-                      "Naming teachings without saying which source they come from.",
-                      "Describing Islam as peaceful in general, without a teaching from the Qur'an or Hadith.",
-                      "Presenting Hadith as the words of God, rather than as records of the Prophet's sayings and actions."
+                      "Outlining two teachings from the Qur'an and none from the Hadith.",
+                      "Writing about peace between nations or the rules of war instead of inner peace.",
+                      "Presenting a hadith as a verse of the Qur'an."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-12-religion-and-peace-1-13-n0-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Qur'an links the faithful life with peace (salam) and calls believers to make peace and reconciliation between people who are in conflict, so Islam treats peacemaking as a religious duty. Hadith, which record the Prophet Muhammad's sayings and actions, show him making peace treaties, such as the Treaty of Hudaybiyyah, and teach that a Muslim is one from whom others are safe from harm. These teachings give Muslims a pattern for peaceful dealings in daily life as well as in public affairs.",
-                        "feedback": "Outlines two teachings, one from the Qur'an and one from Hadith, and explains how each guides Muslims, meeting the full-mark row.",
+                        "answer": "The Qur'an teaches that hearts find rest in the remembrance of Allah (13:28). This guides Muslims towards inner peace through salah and through dhikr, in which the names or praises of Allah are repeated. Turning to Allah in this way reminds believers to trust him and eases worry.\n\nThe Hadith add guidance on emotions. In a hadith recorded by al-Bukhari, the Prophet Muhammad says that the strong person is not the one who overpowers others but the one who keeps self-control when angry. A Muslim who follows this teaching learns to calm the self before acting, so that anger does not destroy inner peace.",
+                        "feedback": "Meets the 4-mark row: one accurate teaching from each source is outlined and linked to inner peace, with Islamic terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-12-religion-and-peace-1-13-n0-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Islam teaches peace, and the Qur'an says Muslims should make peace.",
-                        "feedback": "Identifies a teaching from the Qur'an with little explanation and no second source, so it sits in the 2-mark row.",
+                        "answer": "The Qur'an says that remembering Allah gives peace to the heart. Muslims pray to feel calm.",
+                        "feedback": "Meets the 2-mark row: a teaching from the Qur'an is identified, but there is none from the Hadith.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-12-religion-and-peace-1-13-n0-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Muslims believe in peace because it is part of Islam.",
-                        "feedback": "A general statement about Islam with no source named, so it sits in the 1-mark row.",
+                        "answer": "Islam teaches people to be peaceful.",
+                        "feedback": "Meets the 1-mark row: a general statement with no teaching from either source.",
                         "band": 1
                       }
                     ],
@@ -34393,54 +34396,55 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-33-n1",
-                    "question": "Outline the principal teachings of the Prophetic vision of peace on Earth in Judaism.",
+                    "question": "Outline how the Prophetic vision of peace on Earth guides an individual Jewish adherent in achieving inner peace.",
                     "verb": "OUTLINE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Outlines the principal teachings of the Prophetic vision of peace on Earth in Judaism, such as the messianic hope, with accurate reference to the prophets; Uses relevant terminology\n3 marks: Outlines the main teachings of the Prophetic vision of peace on Earth in Judaism with some reference to the prophets; Uses relevant terminology\n2 marks: Identifies a teaching about peace in Judaism; Uses some terminology\n1 mark: Makes general statements about peace in Judaism",
+                    "markingCriteria": "4 marks: Outlines how the Prophetic vision guides an individual Jewish adherent in achieving inner peace, with accurate reference to the prophets and to practice; Uses relevant terminology throughout\n3 marks: Outlines how the Prophetic vision or related practice guides an individual towards inner peace, with some detail; Uses relevant terminology\n2 marks: Identifies a Jewish teaching or practice linked to inner peace; Uses some terminology\n1 mark: Makes a general statement about peace or Judaism",
                     "keywords": [
-                      "Prophetic vision of peace on Earth",
-                      "Judaism",
-                      "Isaiah",
-                      "Micah",
-                      "messianic era",
-                      "shalom"
+                      "Prophetic vision",
+                      "inner peace",
+                      "shalom (wholeness)",
+                      "Book of Isaiah",
+                      "Shabbat rest",
+                      "trust in God"
                     ],
                     "linkedOutcomes": [
                       "H1",
                       "H4"
                     ],
                     "markerNotes": [
-                      "Name the prophets (Isaiah and Micah) and the content of their vision, such as nations learning Torah and weapons becoming tools for farming.",
-                      "Credit the link between the vision and the messianic era, and the sense of shalom as wholeness as well as the absence of conflict."
+                      "The question is about the individual. Look for a link from a prophetic teaching, such as trust in God (Isaiah 26:3) or acting justly and walking humbly with God (Micah 6:8), to a person's sense of peace.",
+                      "Suitable practices include Shabbat, prayer for peace in the Amidah and acts of justice.",
+                      "Shalom means wholeness or completeness as well as the absence of conflict."
                     ],
                     "commonStudentErrors": [
-                      "Treating the vision as a description of present-day peace rather than a future hope.",
-                      "Naming Isaiah without describing what his vision contains.",
-                      "Confusing shalom with a general word for peace in any language, without its wider meaning."
+                      "Outlining the vision of swords beaten into ploughshares without linking it to the individual.",
+                      "Describing meditation or prayer in general, with no link to the prophets or to Judaism.",
+                      "Discussing world peace when the question asks about inner peace."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-33-n1-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "The Prophetic vision of peace on Earth is found in the Hebrew prophets, especially Isaiah and Micah. Both describe a future time when nations will come to Jerusalem to learn the Torah, and when weapons will be turned into tools for farming, so that nations no longer train for war. Isaiah also describes a peaceable kingdom in which predators and prey live together, and links peace with righteousness and justice. In Judaism, this vision is linked to the messianic era, a time of shalom, meaning wholeness as well as the absence of conflict, which Jews hope for and work towards.",
-                        "feedback": "Meets the 4-mark row: it outlines the principal teachings of Isaiah and Micah, links them to the messianic era, and uses shalom accurately.",
+                        "answer": "In Judaism, shalom means wholeness as well as the end of conflict, so the Prophetic vision speaks to the individual as well as to nations. Isaiah 26:3 links peace with trust in God, which guides an adherent to rely on God when life is uncertain. Micah 6:8 asks a person to act justly, love mercy and walk humbly with God, so inner peace comes partly from living rightly. Shabbat gives this vision a weekly form. By resting and praying for peace, adherents experience a foretaste of the peaceful world that the prophets described.",
+                        "feedback": "Meets the 4-mark row: links prophetic teaching to the individual's inner peace, with accurate references and a relevant practice.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-33-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Judaism teaches that in the messianic era there will be peace, when people stop fighting. The prophets wrote about this.",
-                        "feedback": "Meets the 2-mark row: it identifies a teaching about peace in Judaism with one term, but does not outline its principal content or name the prophets.",
+                        "answer": "Jewish people rest on Shabbat and pray to God. This helps them to feel peaceful.",
+                        "feedback": "Meets the 2-mark row: a practice linked to inner peace is identified, but there is no reference to the prophets.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-33-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Jews want peace in the world.",
-                        "feedback": "Meets the 1-mark row: a general statement about peace with no teaching or source.",
+                        "answer": "Peace is important in Judaism.",
+                        "feedback": "Meets the 1-mark row: a general statement with no teaching or practice.",
                         "band": 1
                       }
                     ],
@@ -34448,17 +34452,17 @@
                   },
                   {
                     "id": "prompt-sr2-hsc-2026-33-n2",
-                    "question": "Discuss how the Prophetic vision of peace on Earth in Judaism contributes to world peace.",
+                    "question": "Discuss whether the Prophetic vision of peace on Earth in Judaism is better understood as a hope for God's action in the future or as a call to work for world peace now.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Discusses how the Prophetic vision of peace on Earth contributes to world peace, weighing its motivating role against its limits; Uses accurate and relevant terminology throughout\n5 marks: Discusses how the Prophetic vision of peace on Earth contributes to world peace with relevant reasoning; Uses relevant terminology\n4 marks: Explains a way that Judaism contributes to world peace; Uses some relevant terminology\n3 marks: Describes a contribution of Judaism to peace with some detail; Uses some terminology\n2 marks: Identifies a link between Judaism and peace; Makes a limited statement about world peace\n1 mark: Makes general statements about peace",
+                    "markingCriteria": "6 marks: Discusses both understandings of the Prophetic vision in depth, with accurate reference to the prophets and to Jewish thought or action; Uses accurate and relevant terminology throughout\n5 marks: Discusses both understandings of the Prophetic vision, with relevant reasoning and examples; Uses relevant terminology\n4 marks: Explains one understanding of the Prophetic vision in some detail, or both briefly; Uses some relevant terminology\n3 marks: Describes the Prophetic vision, with limited reference to how it is understood; Uses some terminology\n2 marks: Makes general statements about the Prophetic vision or peace in Judaism\n1 mark: Makes a general statement about peace",
                     "keywords": [
-                      "Prophetic vision of peace on Earth",
-                      "Judaism",
+                      "Prophetic vision",
                       "world peace",
+                      "messianic age",
                       "tikkun olam",
-                      "messianic era",
-                      "Isaiah"
+                      "Isaiah 2:4",
+                      "Progressive and Orthodox Judaism"
                     ],
                     "linkedOutcomes": [
                       "H2",
@@ -34466,38 +34470,38 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band weighs the vision's motivating role for ethical action against its limits, such as its future orientation and differing views on how peace should be pursued.",
-                      "Credit careful use of tikkun olam and accurate description of interfaith or human rights work, without presenting any political position as the Jewish position.",
-                      "Do not reward an answer that simply says Judaism wants peace without discussing how the vision contributes."
+                      "Either position, or a position that combines them, can reach the top row. The discussion must consider both understandings.",
+                      "Useful evidence includes Isaiah 2:4 and Micah 4:3, belief in the Messiah or a messianic age, the saying of Hillel to love peace and pursue it (Avot 1:12), and Rabbis for Human Rights, founded in 1988.",
+                      "Jewish views differ within movements as well as between them, so careful wording such as 'many Orthodox Jews' is better than a claim about all."
                     ],
                     "commonStudentErrors": [
-                      "Describing the Prophetic vision without discussing how it contributes to world peace.",
-                      "Presenting the vision as a complete political programme for present-day conflicts.",
-                      "Using tikkun olam as a general word for kindness, without its wider meaning of repairing the world."
+                      "Describing Isaiah's vision without discussing how it should be understood.",
+                      "Saying that Orthodox Jews only wait for the Messiah and do not work for peace.",
+                      "Listing Jewish organisations without linking them to the prophets."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr2-hsc-2026-33-n2-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The Prophetic vision of peace on Earth in Judaism contributes to world peace by giving Jews a moral goal that reaches beyond the individual and the community. Isaiah and Micah describe nations that no longer learn war, and many Jewish teachers read this as a call to act for justice now, not only in the messianic era. The concept of tikkun olam, repairing the world, is often linked to this vision and to social action such as advocacy for the poor, the sick and refugees. Jewish participation in interfaith dialogue and human rights work can be seen as a practical expression of this hope. However, the contribution is limited by disagreement: some Jewish thinkers stress that the vision belongs to the end of days and cannot be fully achieved by human effort, while Jewish movements and individuals differ over how peace should be pursued in political conflicts. The vision therefore contributes to world peace mainly by motivating ethical action, rather than by providing a fixed political programme.",
-                        "feedback": "Meets the 6-mark row: it discusses the contribution of the vision to world peace, weighs its motivating role against its limits and disagreement, and uses accurate terms.",
+                        "answer": "Jewish tradition gives support to both understandings of the Prophetic vision.\n\nThe prophets clearly speak of a future brought about by God. Isaiah 2:4 says that nations will beat their swords into ploughshares in days to come, when God judges between them. Many Orthodox Jews connect this with the coming of the Messiah, and pray for it daily. On this view, complete peace is beyond human power, and the vision gives hope when the world is violent.\n\nThe same prophets, however, demand action. Isaiah tells the people to seek justice and defend the oppressed, which suggests that peace has conditions that humans must meet. In the Mishnah, Hillel teaches Jews to love peace and pursue it. Many Progressive Jews speak of a messianic age that people help to build, and link it with tikkun olam, repairing the world. Rabbis for Human Rights, founded in 1988 by rabbis from different movements, is one example of acting on this belief.\n\nThe two views need not conflict. Hope can motivate people to act, and many Orthodox Jews see keeping the commandments as helping to prepare for the Messiah. Hope alone could become passive, while action alone might not last. The vision is therefore best understood as a call to work now, sustained by trust that God will complete the task.",
+                        "feedback": "Meets the 6-mark row: both understandings are supported with accurate evidence and weighed before a clear position is reached.",
                         "band": 5
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-33-n2-s2",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Many Jews believe that the Prophetic vision will be fulfilled in the messianic era. Jewish teachers encourage people to work for justice, such as helping the poor, which can contribute to peace in the world. Some Jews also take part in interfaith dialogue.",
-                        "feedback": "Meets the 4-mark row: it explains one way Judaism contributes to peace, but does not discuss the limits of the contribution or weigh its effect.",
+                        "answer": "Isaiah said that one day nations will turn their swords into ploughshares. Some Jews believe that this will happen when the Messiah comes, so it is a hope for the future. Others believe that they should work for peace now through tikkun olam, which means repairing the world. Both ideas are found in Judaism.",
+                        "feedback": "Meets the 4-mark row: explains both understandings briefly with some terms, but does not weigh them.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr2-hsc-2026-33-n2-s3",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Judaism wants world peace. Many Jews pray for peace.",
-                        "feedback": "Meets the 2-mark row: it identifies a link between Judaism and peace with a limited statement, and gives no discussion.",
+                        "answer": "The prophets wanted peace in the world. Jewish people hope that this will happen.",
+                        "feedback": "Meets the 2-mark row: general statements with no discussion of the two understandings.",
                         "band": 2
                       }
                     ],
