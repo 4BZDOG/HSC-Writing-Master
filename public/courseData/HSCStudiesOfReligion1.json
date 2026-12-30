@@ -12105,55 +12105,55 @@
                   },
                   {
                     "id": "prompt-sr1-11-hinduism-2-9-n0-n1",
-                    "question": "Analyse how the teaching that atman is connected to Brahman shapes a Hindu's understanding of moksha.",
+                    "question": "In the Chandogya Upanishad, a father has his son dissolve salt in water, then taste the water to find the salt he can no longer see. Analyse how this teaching story helps to define atman and Brahman.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses in a sustained way how the connection between atman and Brahman shapes the understanding of moksha as liberation from samsara, using accurate terms\n5 marks: Analyses how the connection between atman and Brahman shapes understanding of moksha, with detailed supporting terminology\n4 marks: Analyses the connection between atman and Brahman and its relation to moksha, with some supporting detail\n3 marks: Explains the connection between atman and Brahman, with limited reference to moksha\n2 marks: Describes atman or Brahman, with little reference to moksha\n1 mark: Makes a general statement about Hindu beliefs about liberation",
+                    "markingCriteria": "6 marks: Analyses in a sustained way how details of the salt story help to define both atman and Brahman and the relationship between them, using accurate terms throughout\n5 marks: Analyses how details of the salt story help to define both atman and Brahman, with accurate supporting detail\n4 marks: Analyses how the salt story helps to define atman or Brahman, with some supporting detail about the other term\n3 marks: Describes the salt story and links it to a correct meaning of atman or Brahman\n2 marks: Gives a correct meaning of atman or Brahman, with little or no use of the story\n1 mark: Makes a general statement about Hindu belief or the Upanishads",
                     "keywords": [
-                      "Atman",
+                      "Chandogya Upanishad",
+                      "atman",
                       "Brahman",
-                      "moksha",
-                      "Upanishads",
-                      "liberation",
-                      "samsara"
+                      "salt in water",
+                      "tat tvam asi",
+                      "ultimate reality"
                     ],
                     "linkedOutcomes": [
                       "P3",
                       "P4"
                     ],
                     "markerNotes": [
-                      "Analyse means showing how one idea leads to another. Strong answers explain that realising atman's connection with Brahman is understood as moksha, not just that both terms exist.",
-                      "Samsara is the cycle of rebirth from which moksha frees the atman. Answers that omit this cycle lose the link being asked about.",
-                      "Acknowledge that traditions differ on the exact relationship, such as whether atman and Brahman are one or remain distinct. Name the view you describe."
+                      "Analyse asks students to take the parts of the story (salt that cannot be seen, salt that can be tasted everywhere) and show what each part says about atman or Brahman.",
+                      "The story defines by comparison. Strong answers say what the salt stands for and what the water stands for before drawing out the meaning.",
+                      "Accept different Hindu readings. Advaita thinkers take the story to show that atman and Brahman are one, while other schools see a close bond between two distinct realities. Students do not need to name a school to reach full marks."
                     ],
                     "commonStudentErrors": [
-                      "Defining moksha as a place the soul goes after death, without reference to atman and Brahman.",
-                      "Stating that atman and Brahman are the same in every tradition without any qualification.",
-                      "Describing the Upanishads without analysing their teaching on atman and Brahman."
+                      "Retelling the story without saying what the salt or the water stands for.",
+                      "Treating Brahman as one god among many, or confusing Brahman with Brahma or with the brahmin priests.",
+                      "Saying the story proves that atman cannot be known because it cannot be seen, when the taste of the salt makes the opposite point."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-11-hinduism-2-9-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Many Hindu traditions hold that atman, the individual self, is not separate from Brahman, the ultimate reality. The Upanishads present this connection as the key to understanding existence, so that a person's true nature is found in its unity with Brahman. This shapes moksha, which is liberation from samsara, the cycle of birth, death and rebirth. If atman is already Brahman, moksha is not the creation of a new state but the realisation of what is already true, freeing the self from the illusions and attachments that keep it bound. Many Hindus therefore see the goal of life as self-knowledge and spiritual liberation. Traditions differ on the exact relationship between the two: some teach that they are one, while others teach that they remain distinct yet related. Each view still treats moksha as the end of rebirth, reached through knowledge, devotion or right action.",
-                        "feedback": "Analyses the chain from the connection between atman and Brahman to the understanding of moksha as liberation from samsara. The variation between traditions is weighed.",
+                        "answer": "The salt story defines atman and Brahman by comparing them with something present but unseen. Once the salt dissolves, the son cannot see it, yet the water tastes salty wherever he sips it. The salt stands for the ultimate reality, and the water for the body and the world. The first detail, that the salt is invisible, shows that Brahman is not an object that the senses can pick out. The second, that every sip is salty, defines Brahman as all-pervading, present in everything that exists. The father then applies the lesson to his son with the words 'tat tvam asi', usually translated as 'you are that'. This turns the story towards atman, the inner self. Atman is defined as the true self within the person, deeper than the body, and as sharing the same reality that fills the world. The story therefore defines the two terms together, since each is understood through the other. Hindu schools read the bond differently: Advaita thinkers teach that atman and Brahman are one, while others hold that the self depends on Brahman but remains distinct.",
+                        "feedback": "Meets the 6-mark row: each detail of the story is used to define atman or Brahman, and the relationship between the two terms is drawn out with accurate terms.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr1-11-hinduism-2-9-n0-n1-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Atman is the individual self and Brahman is the ultimate reality. The Upanishads teach that they are connected, so a person's atman is linked to Brahman. Moksha is freedom from rebirth.",
-                        "feedback": "Explains the connection and names moksha, but the two ideas are stated side by side rather than analysed together.",
+                        "answer": "In the story the son puts salt in water and it dissolves. He cannot see the salt, but he can taste it in all of the water. This is like Brahman, the ultimate reality, which is everywhere even though people cannot see it.",
+                        "feedback": "Meets the 3-mark row: describes the story and links it to a correct meaning of Brahman. Explaining what the story says about atman would lift the response.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-11-hinduism-2-9-n0-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Moksha is the goal of Hindu life, and atman is the soul.",
-                        "feedback": "A general statement with no analysis of how atman and Brahman relate to moksha.",
+                        "answer": "The Upanishads are Hindu texts that teach about God.",
+                        "feedback": "Meets the 1-mark row: a general statement about the Upanishads that does not define either term.",
                         "band": 1
                       }
                     ],
@@ -16032,7 +16032,7 @@
                     "question": "Analyse how the origins of Conservative Judaism reflected a tension between preserving halakha and adapting to modern conditions.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses, with sustained and accurate reasoning, how the origins of Conservative Judaism reflected a tension between preserving halakha and adapting to modern conditions, linking developments in Germany and the United States\n5 marks: Analyses the origins of Conservative Judaism in terms of tradition and change, with accurate and relevant detail about key figures or institutions\n4 marks: Analyses some links between the origins of Conservative Judaism and the tension between tradition and change, with relevant detail\n3 marks: Describes the origins of Conservative Judaism with some relevant detail, but offers limited analysis of the tension\n2 marks: Identifies a basic reason for the emergence of Conservative Judaism, with little development\n1 mark: Makes a general statement about Conservative Judaism",
+                    "markingCriteria": "6 marks: Analyses with sustained and accurate reasoning, how the origins of Conservative Judaism reflected a tension between preserving halakha and adapting to modern conditions, linking developments in Germany and the United States\n5 marks: Analyses the origins of Conservative Judaism in terms of tradition and change, with accurate and relevant detail about key figures or institutions\n4 marks: Analyses some links between the origins of Conservative Judaism and the tension between tradition and change, with relevant detail\n3 marks: Describes the origins of Conservative Judaism with some relevant detail, but offers limited analysis of the tension\n2 marks: Identifies a basic reason for the emergence of Conservative Judaism, with little development\n1 mark: Makes a general statement about Conservative Judaism",
                     "keywords": [
                       "Conservative Judaism",
                       "halakha",
@@ -16151,7 +16151,7 @@
                     "question": "Discuss the extent to which the development of Orthodox Judaism was shaped by its opposition to Reform Judaism, rather than by its own commitment to halakha.",
                     "verb": "DISCUSS",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Discusses, with a sustained and supported judgement, the extent to which Orthodox Judaism's development was shaped by opposition to Reform Judaism, weighing the role of its commitment to halakha and the Torah\n5 marks: Discusses the role of opposition to Reform Judaism and of commitment to halakha in the development of Orthodox Judaism, with accurate detail and some judgement\n4 marks: Discusses some factors in the development of Orthodox Judaism, with relevant detail, but the judgement is limited\n3 marks: Describes the development of Orthodox Judaism with some relevant detail, but does not weigh the two factors\n2 marks: Identifies a factor in the development of Orthodox Judaism, with little explanation\n1 mark: Makes a general statement about Orthodox Judaism",
+                    "markingCriteria": "6 marks: Discusses with a sustained and supported judgement, the extent to which Orthodox Judaism's development was shaped by opposition to Reform Judaism, weighing the role of its commitment to halakha and the Torah\n5 marks: Discusses the role of opposition to Reform Judaism and of commitment to halakha in the development of Orthodox Judaism, with accurate detail and some judgement\n4 marks: Discusses some factors in the development of Orthodox Judaism, with relevant detail, but the judgement is limited\n3 marks: Describes the development of Orthodox Judaism with some relevant detail, but does not weigh the two factors\n2 marks: Identifies a factor in the development of Orthodox Judaism, with little explanation\n1 mark: Makes a general statement about Orthodox Judaism",
                     "keywords": [
                       "Orthodox Judaism",
                       "Reform Judaism",
@@ -23193,17 +23193,17 @@
                   },
                   {
                     "id": "prompt-sr1-hsc-2025-12a-n3",
-                    "question": "Analyse how pilgrimage to places linked with the Buddha's life expresses beliefs central to Buddhism.",
+                    "question": "Analyse how the observances of Wesak express Buddhist beliefs about impermanence and compassion.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses how pilgrimage to places linked with the Buddha's life expresses core Buddhist beliefs, with a sustained explanation of the link between the places, the practice and the beliefs\n5 marks: Analyses how pilgrimage expresses Buddhist beliefs about the Buddha's life, with a supported explanation of its significance\n4 marks: Analyses how pilgrimage expresses a Buddhist belief, with some explanation of the link\n3 marks: Describes a pilgrimage practice and a belief it expresses, with limited analysis\n2 marks: Makes general statements about pilgrimage without identifying a belief it expresses\n1 mark: Makes a general statement about a Buddhist practice or sacred place",
+                    "markingCriteria": "6 marks: Analyses in a sustained way how specific observances of Wesak express Buddhist beliefs about both impermanence and compassion, using accurate terms throughout\n5 marks: Analyses how specific observances of Wesak express beliefs about both impermanence and compassion, with accurate detail\n4 marks: Analyses how an observance of Wesak expresses a belief about impermanence or compassion, with some supporting detail\n3 marks: Describes observances of Wesak and identifies a belief that one of them expresses\n2 marks: Makes general statements about Wesak\n1 mark: Makes a general statement about Buddhism or a Buddhist festival",
                     "keywords": [
-                      "pilgrimage",
-                      "Buddhism",
-                      "Buddha",
-                      "awakening",
-                      "Lumbini",
-                      "Bodh Gaya"
+                      "Wesak",
+                      "impermanence (anicca)",
+                      "compassion (karuna)",
+                      "generosity (dana)",
+                      "Five Precepts",
+                      "parinirvana"
                     ],
                     "linkedOutcomes": [
                       "H1",
@@ -23211,38 +23211,38 @@
                       "H5"
                     ],
                     "markerNotes": [
-                      "Analyse needs the link argued. Name a site, the event it commemorates and the belief the visit expresses, then explain how adherents understand it.",
-                      "Use the specific sites (Lumbini, Bodh Gaya) and events (birth, awakening). Pilgrimage described with no belief named stays in the lower rows.",
-                      "Balance the answer by noting that pilgrimage is not the only way of expressing belief."
+                      "The link has to be argued. Name an observance, such as offering flowers or giving food, then explain which belief it puts into action and how.",
+                      "Both beliefs are named in the question, so a response on only one of them cannot reach the top two rows.",
+                      "Observances differ by country and tradition. Accept any that Buddhists carry out at Wesak, such as bathing an image of the infant Buddha, lighting lanterns, keeping precepts, giving to monasteries or serving free food."
                     ],
                     "commonStudentErrors": [
-                      "Describing the route of a pilgrimage without saying what belief it expresses.",
-                      "Claiming all Buddhists must make pilgrimage, which overstates a practice that is not required.",
-                      "Treating the Buddha as a god to whom pilgrims pray for favours."
+                      "Listing decorations, lanterns and processions without saying what belief they express.",
+                      "Describing Wesak only as the Buddha's birthday, when many Buddhists also recall his awakening and his passing (parinirvana) at this time.",
+                      "Saying flowers are offered to win favours from the Buddha as a god, rather than as a sign of respect and a reminder of change."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-hsc-2025-12a-n3-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Pilgrimage to places linked with the Buddha's life expresses beliefs central to Buddhism, particularly the belief that the Buddha's teaching can lead to awakening. Pilgrims often visit Lumbini, where the Buddha is traditionally believed to have been born, and Bodh Gaya, where he is traditionally said to have attained awakening. Visiting these sites allows adherents to reflect on the Four Noble Truths and on the possibility of awakening within a human life. The practice also expresses devotion and gratitude, because pilgrims honour the Buddha's life through the journey itself. For many adherents, pilgrimage strengthens their sense of connection to the wider Buddhist community. However, the meaning of pilgrimage varies between traditions, and some Buddhists place more weight on meditation in daily life than on journeys to sacred sites. Pilgrimage therefore expresses core Buddhist beliefs, but its significance depends on how each adherent understands the practice.",
-                        "feedback": "Meets the 6-mark row: a sustained analysis of what pilgrimage expresses, with the variation in its meaning between adherents explained.",
+                        "answer": "Wesak recalls the birth, awakening and passing (parinirvana) of the Buddha, and its observances turn beliefs about impermanence and compassion into action. At the temple many adherents offer flowers, candles and incense before an image of the Buddha. Because the flowers wither and the candles burn down, the offering becomes a reflection on anicca, the teaching that all conditioned things change and pass away. Remembering the parinirvana deepens this, since even the Buddha's body was subject to death. The offering therefore expresses acceptance of a truth that Buddhists believe must be understood if suffering is to end. Compassion (karuna) is expressed through how adherents treat others on the day. Many give food or money to monasteries and people in need, and in Sri Lanka roadside stalls serve free meals to anyone who passes. Others eat vegetarian food or renew the Five Precepts, the first of which is to avoid harming living beings. These acts show compassion as something practised, not only felt. The two beliefs also support each other, because seeing that all beings face change and loss gives a reason to act kindly towards them.",
+                        "feedback": "Meets the 6-mark row: specific observances are tied to each belief, and the response shows how the two beliefs connect.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-12a-n3-s2",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "Pilgrimage to Lumbini and Bodh Gaya lets Buddhists remember the Buddha's life. Many pilgrims feel devotion at these sacred places, which expresses their belief in the Buddha.",
-                        "feedback": "Meets the 3-mark row: describes the practice and a belief it expresses, but does not analyse what it shows about Buddhism more broadly.",
+                        "answer": "At Wesak, Buddhists go to the temple, light candles and offer flowers to an image of the Buddha. They also give food to people in need. Giving food shows the Buddhist belief in compassion.",
+                        "feedback": "Meets the 3-mark row: describes observances and identifies one belief. Explaining how the giving expresses compassion would lift the response.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-12a-n3-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Many Buddhists go on pilgrimage to sacred places.",
-                        "feedback": "Meets the 1-mark row: a general statement about pilgrimage with no belief identified.",
+                        "answer": "Wesak is a Buddhist festival.",
+                        "feedback": "Meets the 1-mark row: a general statement with no observance or belief described.",
                         "band": 1
                       }
                     ],
@@ -25150,56 +25150,56 @@
                   },
                   {
                     "id": "prompt-sr1-12-christianity-1-10-n0-n1",
-                    "question": "Analyse how the Christian marriage ceremony expresses beliefs about commitment, covenant and the sacredness of marriage.",
+                    "question": "Analyse how the main parts of Sunday worship in ONE Christian variant fit together, and the roles that the leader and the congregation play in them.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses in a sustained way how the marriage ceremony expresses Christian beliefs about commitment and covenant, supported by thorough and accurate evidence; Integrates relevant terminology throughout\n5 marks: Analyses how the marriage ceremony expresses Christian beliefs about commitment and covenant, supported by detailed and accurate examples; Uses relevant terminology\n4 marks: Analyses how the ceremony expresses beliefs about marriage with sound evidence; Uses some relevant terminology\n3 marks: Describes features of the ceremony and links them to a belief about marriage with some relevant detail\n2 marks: Makes general statements about Christian weddings or marriage\n1 mark: Makes statement(s) about Christianity or marriage",
+                    "markingCriteria": "6 marks: Analyses in a sustained way how the main parts of Sunday worship in one variant fit together and the roles of both the leader and the congregation, using accurate terms throughout\n5 marks: Analyses how the main parts of Sunday worship in one variant fit together and the roles of the leader and the congregation, with accurate detail\n4 marks: Analyses how some parts of Sunday worship fit together, with some detail about the role of the leader or the congregation\n3 marks: Describes parts of Sunday worship in one variant and identifies a role of the leader or the congregation\n2 marks: Identifies some features of Sunday worship\n1 mark: Makes a general statement about Christian worship",
                     "keywords": [
-                      "Christianity",
-                      "covenant",
-                      "sacrament",
-                      "commitment",
-                      "Scripture",
-                      "community"
+                      "Sunday worship",
+                      "Liturgy of the Word",
+                      "Liturgy of the Eucharist",
+                      "Introductory Rites",
+                      "Holy Communion",
+                      "Concluding Rites"
                     ],
                     "linkedOutcomes": [
                       "H4",
                       "H2"
                     ],
                     "markerNotes": [
-                      "The top row links specific parts of the ceremony, such as the vows and rings, to a belief about commitment or covenant, and explains that link.",
-                      "Christian views on marriage differ, for example on whether it is a sacrament; a strong response notes this without presenting one view as the only one.",
-                      "Analyse goes beyond a description of the ceremony: a response that lists the steps without explaining what they express stays in the 2-mark row."
+                      "Analyse means breaking the service into its parts and showing how they relate. A list of parts in order, with no links between them, stays in the lower rows.",
+                      "Any variant is acceptable. The sample uses Catholicism, but a service with hymns, Bible readings, a sermon and prayers, or an Orthodox Divine Liturgy, can earn full marks.",
+                      "The question is about how the practice is carried out. Beliefs can be mentioned to explain an order or a role, but students are not marked on them."
                     ],
                     "commonStudentErrors": [
-                      "Listing the steps of the ceremony without explaining what they express.",
-                      "Presenting marriage as a sacrament for all Christians.",
-                      "Mixing belief about marriage with a view of the law or the state without explaining the link."
+                      "Describing the church building or its furniture rather than what happens in the service.",
+                      "Mixing features of several variants as though all Christians worship in one way.",
+                      "Treating the congregation as an audience and leaving out its responses, singing, prayers and reception of Communion."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-12-christianity-1-10-n0-n1-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The Christian marriage ceremony expresses beliefs about commitment and covenant. In many churches marriage is understood as a covenant between two people, made before God, in which each promises lifelong faithfulness. The vows spoken in the ceremony express this commitment publicly, and the exchange of rings is a visible sign of it. Many Christians see marriage as a sacrament, a sacred sign of God's grace, so the ceremony is understood as more than a legal event. The presence of the congregation shows that marriage is also a commitment to the wider community, and the reading of Scripture reflects that the relationship is grounded in God's purposes. Christians differ on how far marriage is a sacrament and on the role of the ceremony, but many traditions share a belief in commitment, covenant and the sacredness of marriage within Christianity. The same ceremony can therefore express different beliefs for different communities.",
-                        "feedback": "Meets the 6-mark row: links the vows, rings and reading of Scripture to beliefs about commitment and covenant, and notes the differences between churches.",
+                        "answer": "In Catholicism, Sunday Mass has two main parts, the Liturgy of the Word and the Liturgy of the Eucharist, framed by opening and closing rites. The Introductory Rites gather people into one community and prepare them to listen, through a greeting, an act of penitence and usually the Gloria. The Liturgy of the Word follows. Lay readers often proclaim the earlier readings, while a deacon or priest reads the Gospel, and the homily applies the readings to daily life. The congregation responds by singing the psalm, professing the Creed and joining in the Prayer of the Faithful. This response leads into the Liturgy of the Eucharist, where members of the congregation bring forward the bread and wine. The priest says the Eucharistic Prayer, a role reserved to him, while the people answer with acclamations and then receive Holy Communion. The Concluding Rites bless the people and send them out, so the service moves from gathering, to listening, to sharing, to being sent. The roles are therefore different but dependent on each other: the priest presides, while the congregation's responses, gifts and Communion make the worship a shared act.",
+                        "feedback": "Meets the 6-mark row: the parts are shown leading into one another, and the roles of the priest and the congregation are both analysed with accurate terms.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr1-12-christianity-1-10-n0-n1-s2",
                         "source": "AI",
-                        "mark": 4,
-                        "answer": "The marriage ceremony shows commitment through public vows and the exchange of rings. Many Christians see marriage as a covenant made before God, so the ceremony expresses belief about faithfulness. However, Christians differ over whether marriage is a sacrament.",
-                        "feedback": "Meets the 4-mark row: links two features to beliefs about commitment and covenant with sound evidence, but the analysis is brief.",
-                        "band": 3
+                        "mark": 3,
+                        "answer": "At a Catholic Mass on Sunday there are Bible readings and a homily, and then the priest says prayers over the bread and wine. After that, people receive Holy Communion. The priest leads the service and the congregation sings and says responses.",
+                        "feedback": "Meets the 3-mark row: describes parts of the service and identifies roles, but does not show how the parts fit together.",
+                        "band": 2
                       },
                       {
                         "id": "prompt-sr1-12-christianity-1-10-n0-n1-s3",
                         "source": "AI",
-                        "mark": 2,
-                        "answer": "A Christian marriage ceremony includes vows and prayers. It shows a couple's love for each other.",
-                        "feedback": "Meets the 2-mark row: lists features and makes a general statement, with no link to a specific Christian belief.",
-                        "band": 2
+                        "mark": 1,
+                        "answer": "Many Christians go to church on Sunday.",
+                        "feedback": "Meets the 1-mark row: a general statement with no part of the service identified.",
+                        "band": 1
                       }
                     ],
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._"
@@ -29725,55 +29725,55 @@
                   },
                   {
                     "id": "prompt-sr1-hsc-2025-15a-n2",
-                    "question": "Demonstrate, using the practice of fasting during Ramadan as an example, how it expresses the beliefs of Islam.",
+                    "question": "Demonstrate how the rites of Hajj express the Islamic belief in tawhid, the oneness of God.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Demonstrates in detail how fasting during Ramadan expresses beliefs of Islam, using accurate terminology and clear links to the practice\n3 marks: Demonstrates how fasting during Ramadan expresses a belief of Islam, with relevant detail\n2 marks: Identifies a belief of Islam linked to fasting, with limited explanation of how the practice expresses it\n1 mark: Makes a general statement about fasting or about Islam",
+                    "markingCriteria": "4 marks: Demonstrates in detail how rites of Hajj express belief in tawhid, using accurate examples and terms\n3 marks: Demonstrates how a rite of Hajj expresses belief in tawhid, with relevant detail\n2 marks: Identifies a rite of Hajj and gives a simple link to belief in God\n1 mark: Makes a general statement about Hajj or about Islam",
                     "keywords": [
-                      "beliefs",
-                      "Islam",
-                      "express",
-                      "fasting",
-                      "Ramadan",
-                      "self-discipline"
+                      "Hajj",
+                      "tawhid",
+                      "talbiyah",
+                      "tawaf",
+                      "Ka'bah",
+                      "Day of Arafat"
                     ],
                     "linkedOutcomes": [
                       "H4",
                       "H8"
                     ],
                     "markerNotes": [
-                      "DEMONSTRATE asks for a worked example, so the top row names a specific belief and shows its link to the observable practice.",
-                      "The strongest answers link more than one belief to the practice, such as submission to God, self-discipline and compassion, and say why each follows.",
-                      "Describing the rules of fasting without linking them to a belief stays in the bottom rows."
+                      "Demonstrate asks for proof by example. Name a rite, say what pilgrims do or say, then show how that expresses the oneness of God.",
+                      "The talbiyah is a clear example because its words state that God has no partner, but tawaf, standing at Arafat or the stoning of the jamarat can work equally well.",
+                      "Give credit for the link to tawhid, not for how many rites are named. Two well-explained rites are enough for full marks."
                     ],
                     "commonStudentErrors": [
-                      "Describing when and how Muslims fast but never saying which belief the fast expresses.",
-                      "Saying fasting is mainly for health or weight loss, which ignores its religious meaning.",
-                      "Stating that all Muslims must fast in every circumstance, when exemptions for illness, travel and other conditions apply."
+                      "Listing the rites in order without linking any of them to tawhid.",
+                      "Saying that Muslims worship the Ka'bah, when worship is directed to God alone.",
+                      "Defining tawhid as unity among Muslims. That is an idea about the ummah, while tawhid is the oneness of God."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-hsc-2025-15a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Fasting during Ramadan expresses central beliefs of Islam, most importantly submission to God. Adult Muslims who are able abstain from food, drink and sexual relations from dawn until sunset for the month, which shows that devotion to God takes priority over physical needs. The practice also reflects the belief that the Qur'an was revealed in Ramadan, so the fast connects believers to their scripture. Fasting builds self-discipline and compassion, because adherents experience hunger and are reminded of those who go without, which encourages charity and prayer.",
-                        "feedback": "Meets the 4-mark row: it demonstrates two beliefs through the practice, with accurate detail on what the fast involves and why it expresses each belief.",
+                        "answer": "Tawhid is the belief that God (Allah) is one and has no equal, and the rites of Hajj express it in words and actions. As they enter ihram, pilgrims begin to recite the talbiyah, which declares that they are answering God's call and that God has no partner. This states tawhid aloud. During tawaf, pilgrims walk seven times around the Ka'bah. They do not worship the building. By circling a single centre together, they show that their lives are directed to the one God. At Arafat, pilgrims stand and ask God directly for forgiveness, which expresses the belief that God alone has the power to forgive.",
+                        "feedback": "Meets the 4-mark row: three rites are described accurately and each is linked clearly to the oneness of God.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-15a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Muslims fast during Ramadan from dawn to sunset. This shows that they believe in God and want to obey him.",
-                        "feedback": "Meets the 2-mark row: it identifies a belief linked to fasting but does not show in any detail how the practice expresses it.",
+                        "answer": "On Hajj, Muslims walk around the Ka'bah seven times. This shows that they believe in God.",
+                        "feedback": "Meets the 2-mark row: names a rite and gives a simple link to belief in God. Showing how the rite expresses that God is one would lift the response.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-15a-n2-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Fasting is an important practice for Muslims during Ramadan.",
-                        "feedback": "Meets the 1-mark row: a general statement about fasting, with no belief identified.",
+                        "answer": "Hajj is a journey that Muslims make to Makkah.",
+                        "feedback": "Meets the 1-mark row: a general statement about Hajj with no link to belief.",
                         "band": 1
                       }
                     ],
@@ -29781,17 +29781,17 @@
                   },
                   {
                     "id": "prompt-sr1-hsc-2025-15a-n3",
-                    "question": "Analyse how the practice of zakat expresses the beliefs of Islam about wealth and the obligation to care for the community.",
+                    "question": "Analyse how the funeral ceremony expresses Islamic beliefs about akhirah (life after death) and the equality of all people before God.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses in detail how the practice of zakat expresses Islamic beliefs about wealth and community, with accurate and integrated terminology\n5 marks: Analyses how the practice of zakat expresses Islamic beliefs about wealth and community, with accurate detail\n4 marks: Analyses how zakat expresses at least one Islamic belief, with some relevant detail\n3 marks: Describes the practice of zakat and identifies a belief, with limited analysis of how the two connect\n2 marks: Makes general statements about zakat or almsgiving\n1 mark: Makes a general statement about Islam",
+                    "markingCriteria": "6 marks: Analyses in a sustained way how features of the funeral ceremony express Islamic beliefs about both akhirah and equality before God, using accurate terms throughout\n5 marks: Analyses how features of the funeral ceremony express beliefs about both akhirah and equality before God, with accurate detail\n4 marks: Analyses how a feature of the funeral ceremony expresses belief in akhirah or equality before God, with some supporting detail\n3 marks: Describes features of the funeral ceremony and identifies a belief that one of them expresses\n2 marks: Makes general statements about a Muslim funeral\n1 mark: Makes a general statement about Islam or about death",
                     "keywords": [
-                      "beliefs",
-                      "Islam",
-                      "zakat",
-                      "wealth",
-                      "community",
-                      "ummah"
+                      "akhirah",
+                      "salat al-janazah",
+                      "ghusl",
+                      "kafan",
+                      "Day of Judgement",
+                      "qibla"
                     ],
                     "linkedOutcomes": [
                       "H2",
@@ -29799,39 +29799,39 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band links the outward act, such as giving a fixed proportion of savings, to the belief behind it, such as God as the owner of all wealth.",
-                      "Analysis needs a belief plus its effect on community life. Listing the rules of zakat alone stays in the 3-mark row.",
-                      "Responses that describe zakat only as charity should note its religious meaning as an obligation and an act of worship, which the question asks about."
+                      "Strong answers work from a feature to a belief, for example from the plain kafan to equality, or from the prayer for forgiveness to judgement in akhirah.",
+                      "Both beliefs are named in the question, so a response on only one of them cannot reach the top two rows.",
+                      "Customs vary between Muslim communities and with local burial laws. Accept accurate variations, such as burial with or without a coffin."
                     ],
                     "commonStudentErrors": [
-                      "Describing the rates and the nisab without explaining any belief they express.",
-                      "Calling zakat voluntary charity, when it is an obligation for those who meet the threshold.",
-                      "Confusing zakat with sadaqah, which is voluntary giving."
+                      "Listing the steps of washing, shrouding, prayer and burial without saying what they express.",
+                      "Describing the effect of the funeral on the grieving family, which answers a question about significance instead of one about beliefs.",
+                      "Saying that the prayer guarantees a place in Paradise, when Muslims believe that judgement belongs to God alone."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-hsc-2025-15a-n3-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Zakat, one of the Five Pillars of Islam, is a practice that expresses beliefs about wealth, above all the belief that all wealth ultimately belongs to God and is held by people as a trust. Muslims who meet the threshold (nisab) give a fixed proportion of their savings, traditionally two and a half per cent, to those in need. This reflects the belief in God's justice, because it aims to redistribute resources so that the poor are not excluded from the community. It also expresses the belief in the unity of the ummah, since giving binds the wealthy and the needy into one community of faith. Zakat is therefore more than a financial obligation. It is an act of worship through which believers show gratitude and submission to God. For many adherents, the practice shapes how they view money, generosity and social responsibility in daily life. Some scholars note that the value of zakat depends on sincere intention, so the outward giving must be matched by inner commitment.",
-                        "feedback": "Meets the 6-mark row: it links the act of giving to two beliefs, about wealth and community, and analyses how each is expressed in practice.",
+                        "answer": "The Islamic funeral ceremony expresses the belief that death is a passage to akhirah, not an end. The body is washed (ghusl) and shrouded, which prepares the person with dignity for what follows. The community then offers salat al-janazah, a prayer said standing, without bowing or prostration. In it, worshippers ask God to forgive the person who has died. This expresses the belief that each person will be judged by God on the Day of Judgement and depends on God's mercy. In the grave the body is laid facing the qibla, the direction of prayer, so that the person is turned towards God in death as in life. The ceremony also expresses equality before God. The kafan is a plain cloth, traditionally white, that is much the same for rich and poor, and graves are often kept simple. Wealth and status are left behind, which reflects the teaching that God judges people by their faith and deeds. The two beliefs are linked. Because everyone will face the same judgement in akhirah, worldly rank has no place in the ceremony, and its simplicity reminds those present of their own accountability.",
+                        "feedback": "Meets the 6-mark row: features of the ceremony are tied to each belief, and the response shows how akhirah and equality are connected.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-15a-n3-s2",
                         "source": "AI",
-                        "mark": 4,
-                        "answer": "Zakat expresses the belief that wealth belongs to God, so Muslims who have savings give a fixed share to the poor. This shows that a believer's wealth is a trust, and it helps the community by sharing resources. Zakat therefore links personal faith with social responsibility.",
-                        "feedback": "Meets the 4-mark row: it analyses how zakat expresses one belief with some relevant detail. The link to community life is stated only briefly.",
-                        "band": 3
+                        "mark": 3,
+                        "answer": "In a Muslim funeral the body is washed and wrapped in a plain white cloth. The community says a prayer and then the body is buried. The plain cloth shows that everyone is equal before God.",
+                        "feedback": "Meets the 3-mark row: describes features and identifies one belief. Explaining the link, and adding akhirah, would lift the response.",
+                        "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-15a-n3-s3",
                         "source": "AI",
-                        "mark": 2,
-                        "answer": "Zakat is one of the Five Pillars of Islam, and Muslims pay it to help poor people. It is a form of charity.",
-                        "feedback": "Meets the 2-mark row: general statements about zakat, with no belief identified.",
-                        "band": 2
+                        "mark": 1,
+                        "answer": "Muslims believe in life after death.",
+                        "feedback": "Meets the 1-mark row: a general statement about Islam with no reference to the ceremony.",
+                        "band": 1
                       }
                     ],
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._"
@@ -32338,55 +32338,55 @@
                   },
                   {
                     "id": "prompt-sr1-hsc-2025-16a-n2",
-                    "question": "Demonstrate, using the observance of kashrut as your example, how this practice expresses the beliefs of Judaism.",
+                    "question": "Demonstrate how the Jewish marriage ceremony expresses belief in the covenant between God and the Jewish people.",
                     "verb": "DEMONSTRATE",
                     "totalMarks": 4,
-                    "markingCriteria": "4 marks: Demonstrates in detail how kashrut expresses beliefs of Judaism, using accurate terminology and a clear example of the practice\n3 marks: Demonstrates how kashrut expresses a belief of Judaism, with relevant detail\n2 marks: Identifies a belief of Judaism linked to kashrut, with limited explanation\n1 mark: Makes a general statement about Jewish food or about Judaism",
+                    "markingCriteria": "4 marks: Demonstrates in detail how features of the Jewish marriage ceremony express belief in the covenant, using accurate examples and terms\n3 marks: Demonstrates how a feature of the Jewish marriage ceremony expresses belief in the covenant, with relevant detail\n2 marks: Identifies a feature of the Jewish marriage ceremony and gives a simple link to a Jewish belief\n1 mark: Makes a general statement about Jewish marriage or about Judaism",
                     "keywords": [
-                      "beliefs",
-                      "Judaism",
-                      "express",
-                      "kashrut",
-                      "holiness",
-                      "commandments"
+                      "chuppah",
+                      "ketubah",
+                      "kiddushin",
+                      "sheva brachot",
+                      "covenant (brit)",
+                      "law of Moses and Israel"
                     ],
                     "linkedOutcomes": [
                       "H4",
                       "H8"
                     ],
                     "markerNotes": [
-                      "DEMONSTRATE needs a concrete example. Name a specific observance, such as separating meat and dairy, and show the belief it expresses.",
-                      "The strongest answers link the practice to a belief, such as holiness or covenant, and explain why the practice expresses it.",
-                      "Describing the rules of kashrut without a belief stays in the bottom rows."
+                      "Demonstrate asks for proof by example. Name a feature, say what happens, then show how it expresses the covenant.",
+                      "The words said with the ring, 'according to the law of Moses and Israel', give a direct link to the covenant. The sheva brachot (seven blessings) and the breaking of the glass can also be used.",
+                      "Ceremonies differ between Orthodox and Progressive communities, for example on whether both partners give a ring. Accept accurate examples from any variant."
                     ],
                     "commonStudentErrors": [
-                      "Describing kashrut as a health rule rather than a religious practice.",
-                      "Saying that only Orthodox Jews observe kashrut, which overgeneralises, as observance varies across Jewish communities.",
-                      "Naming a belief, such as God, without linking it to the practice."
+                      "Listing the chuppah, ketubah and rings without linking any of them to the covenant.",
+                      "Describing the ketubah as the covenant with God, when it is a marriage contract that sets out obligations within the marriage.",
+                      "Explaining only the couple's love for each other, with no reference to God or the Jewish people."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-hsc-2025-16a-n2-s1",
                         "source": "AI",
                         "mark": 4,
-                        "answer": "Kashrut, the system of Jewish dietary laws, expresses central beliefs of Judaism, above all that God has given commandments (mitzvot) that shape every part of life. Observant Jews separate meat and dairy, and they eat only permitted animals, with meat and poultry slaughtered according to the law. This practice reflects the belief in holiness (kedushah), because eating is treated as an act that can either honour or diminish the sacred. It also expresses the belief that Jews are set apart as a people in covenant with God. Through kashrut, adherents express their faith at every meal, not only in the synagogue.",
-                        "feedback": "Meets the 4-mark row: it demonstrates two beliefs through a named observance, using accurate terms and explaining each link.",
+                        "answer": "The covenant is the lasting bond in which God chose the Jewish people and they accepted God's commandments. The marriage ceremony places a couple inside that bond. When the ring is given, the traditional words declare the marriage to be 'according to the law of Moses and Israel', so the couple marry under the Torah, the law of the covenant. The term kiddushin, meaning sanctification, shows that marriage is holy and not only a private agreement. The sheva brachot praise God as creator and look forward to joy returning to Jerusalem, linking the couple to the story of the whole people. Breaking the glass recalls the destruction of the Temple, a loss shared by that same people.",
+                        "feedback": "Meets the 4-mark row: several features are described accurately and each is linked to the covenant between God and the Jewish people.",
                         "band": 3
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-16a-n2-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "Kashrut is the Jewish dietary law. Observant Jews do not eat pork or mix meat and dairy, which shows they follow God's commandments.",
-                        "feedback": "Meets the 2-mark row: it identifies a belief linked to the practice, but explains it only briefly.",
+                        "answer": "In a Jewish wedding the couple stand under a chuppah and a ring is given. This shows that they believe God is part of their marriage.",
+                        "feedback": "Meets the 2-mark row: names features and gives a simple link to a belief. Linking the ring or its words to the covenant would lift the response.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-16a-n2-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Jewish people have rules about what food they can eat.",
-                        "feedback": "Meets the 1-mark row: a general statement about Jewish food with no belief identified.",
+                        "answer": "Marriage is important in Judaism.",
+                        "feedback": "Meets the 1-mark row: a general statement with no feature of the ceremony or belief described.",
                         "band": 1
                       }
                     ],
@@ -32394,18 +32394,17 @@
                   },
                   {
                     "id": "prompt-sr1-hsc-2025-16a-n3",
-                    "question": "Analyse how the observance of Shabbat expresses Jewish beliefs about creation and the covenant between God and Israel.",
+                    "question": "Analyse how Jewish practices of death and mourning express beliefs about God and the value of human life.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses in detail how the observance of Shabbat expresses Jewish beliefs about creation and the covenant, with accurate and integrated terminology\n5 marks: Analyses how the observance of Shabbat expresses Jewish beliefs about creation and the covenant, with accurate detail\n4 marks: Analyses how the observance of Shabbat expresses one Jewish belief, with some relevant detail\n3 marks: Describes the observance of Shabbat and identifies a belief, with limited analysis of how they connect\n2 marks: Makes general statements about Shabbat or Jewish rituals\n1 mark: Makes a general statement about Judaism",
+                    "markingCriteria": "6 marks: Analyses in a sustained way how specific practices of death and mourning express Jewish beliefs about both God and the value of human life, using accurate terms throughout\n5 marks: Analyses how specific practices of death and mourning express Jewish beliefs about both God and the value of human life, with accurate detail\n4 marks: Analyses how a practice of death or mourning expresses a belief about God or the value of human life, with some supporting detail\n3 marks: Describes practices of death or mourning and identifies a belief that one of them expresses\n2 marks: Makes general statements about Jewish funerals or mourning\n1 mark: Makes a general statement about Judaism or about death",
                     "keywords": [
-                      "observance",
-                      "Shabbat",
-                      "beliefs",
-                      "Judaism",
-                      "creation",
-                      "covenant",
-                      "expresses"
+                      "death and mourning",
+                      "Kaddish",
+                      "tahara",
+                      "kavod hamet",
+                      "chevra kadisha",
+                      "image of God"
                     ],
                     "linkedOutcomes": [
                       "H2",
@@ -32413,39 +32412,39 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band connects specific observances, such as refraining from work or lighting candles, to the creation and covenant beliefs they express.",
-                      "The question asks for both creation and covenant, so a response that covers only one belief cannot reach the top two rows.",
-                      "Noting how different Jewish movements vary in observance can add accuracy, but it is not required."
+                      "Strong answers move from a named practice to a belief, for example from the Kaddish to God's holiness, or from tahara to the dignity of a person made in the image of God.",
+                      "The question asks about God and about the value of human life, so a response on only one of them cannot reach the top two rows.",
+                      "Practice varies between variants, for example on cremation and the length of mourning. Students may note this but do not need to."
                     ],
                     "commonStudentErrors": [
-                      "Listing forbidden types of work without connecting them to belief.",
-                      "Describing Shabbat only as a day off work, without its religious meaning.",
-                      "Stating that all Jews observe Shabbat in the same way."
+                      "Describing the Kaddish as a prayer about death, when its words praise God and do not mention death.",
+                      "Listing the stages of mourning (shiva, sheloshim and so on) without saying what belief they express.",
+                      "Explaining only how mourning comforts the family, which answers a question about significance instead of one about beliefs."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-hsc-2025-16a-n3-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "Shabbat, the weekly day of rest from Friday evening to Saturday nightfall, expresses central beliefs of Judaism about creation and the covenant. The observance of Shabbat recalls the account of creation, in which God rested after six days of work, so keeping the day holy affirms belief in God as creator. Many Jews also associate Shabbat with liberation from slavery in Egypt, which reflects the covenant relationship in which God entrusts the people with commandments. Observance involves refraining from work, lighting candles, sharing festive meals and attending synagogue, and each act expresses a sense of holiness set apart from ordinary time. The covenant is also expressed through the observance itself, because Jewish tradition treats Shabbat as a sign of the bond between God and Israel. For many adherents, Shabbat therefore shapes family life and community identity every week, not only a single ritual. Jewish movements and individuals differ in how strictly they observe Shabbat, so the expression of these beliefs varies, but the underlying meaning remains central.",
-                        "feedback": "Meets the 6-mark row: it analyses how specific observances express both the creation and covenant beliefs and notes variation in observance.",
+                        "answer": "Jewish practices of death and mourning express the belief that God is the source of life and that every human life has worth. On hearing of a death, many Jews say a blessing that calls God the true judge. This accepts that life and death are in God's hands, even when a loss is hard to understand. The Kaddish, which mourners recite with a minyan, takes this further. It does not mention death but praises God's name, so mourners publicly affirm their faith in God at the time when it may be most tested. The value of human life is expressed in the care given to the body. Members of the chevra kadisha, a volunteer burial society, wash it in the ritual of tahara and dress it in plain white shrouds. This is kavod hamet, honour for the dead, and it reflects the teaching in Genesis that people are made in the image of God. The simple shroud is the same for rich and poor, showing that a person's worth does not rest on wealth. The two beliefs belong together, because human life is honoured as a gift from the God whom the Kaddish praises.",
+                        "feedback": "Meets the 6-mark row: named practices are tied to beliefs about God and about human life, and the response shows how those beliefs connect.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-16a-n3-s2",
                         "source": "AI",
-                        "mark": 4,
-                        "answer": "Shabbat expresses the belief that God created the world and rested on the seventh day, so Jews rest from work to honour creation. Many Jews also link Shabbat to the covenant, which shows the people are bound to God through the commandments. Observance such as lighting candles and sharing meals expresses this sense of holiness at home.",
-                        "feedback": "Meets the 4-mark row: it analyses how Shabbat expresses the creation belief with some detail. The covenant link is brief and is not analysed in depth.",
-                        "band": 3
+                        "mark": 3,
+                        "answer": "When a Jewish person dies, the body is washed and dressed in a plain white shroud, and it is buried as soon as possible. The family then sits shiva for seven days and says the Kaddish. The Kaddish shows that they believe in God.",
+                        "feedback": "Meets the 3-mark row: describes practices and identifies one belief, but does not analyse how the practices express it.",
+                        "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2025-16a-n3-s3",
                         "source": "AI",
-                        "mark": 2,
-                        "answer": "Shabbat is the Jewish day of rest. Jews do not work on Shabbat and they go to synagogue.",
-                        "feedback": "Meets the 2-mark row: general statements about observance, with no belief identified.",
-                        "band": 2
+                        "mark": 1,
+                        "answer": "Jewish people have a funeral when someone dies.",
+                        "feedback": "Meets the 1-mark row: a general statement with no practice or belief described.",
+                        "band": 1
                       }
                     ],
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._"
@@ -32519,55 +32518,54 @@
                   },
                   {
                     "id": "prompt-sr1-hsc-2026-16c-n1",
-                    "question": "Outline the significance of the Passover seder for an individual Jew.",
+                    "question": "Outline the significance of the marriage ceremony for an individual Jew.",
                     "verb": "OUTLINE",
                     "totalMarks": 3,
-                    "markingCriteria": "3 marks: Outlines in detail the significance of the Passover seder for an individual Jew, with accurate use of terms such as Exodus and Haggadah\n2 marks: Identifies a significance of the Passover seder for an individual Jew, with limited detail\n1 mark: Makes a general statement about Passover or Judaism",
+                    "markingCriteria": "3 marks: Outlines the main ways in which the marriage ceremony is significant for an individual Jew, using accurate terms\n2 marks: Identifies one way in which the marriage ceremony is significant for an individual Jew, with some detail\n1 mark: Makes a general statement about Jewish marriage or about Judaism",
                     "keywords": [
-                      "individual",
-                      "Jewish community",
-                      "Passover seder",
-                      "Exodus",
-                      "Haggadah",
-                      "identity"
+                      "marriage ceremony",
+                      "kiddushin",
+                      "ketubah",
+                      "chuppah",
+                      "mitzvah",
+                      "Jewish home"
                     ],
                     "linkedOutcomes": [
                       "H2",
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top row gives two or three features of the seder's meaning for a person, such as remembering the Exodus, taking part in the retelling and personal identity.",
-                      "Outline asks for the main features only. A full analysis is not needed for this 3-mark question.",
-                      "Describing what happens at a seder without its significance for the individual stays in the bottom rows."
+                      "Outline asks for the main points in brief. Two clear points about what the ceremony means for the person are enough for full marks.",
+                      "Keep the focus on the individual, such as personal commitment, sense of holiness or a new stage of life. Points about the wider community need to be tied back to the person."
                     ],
                     "commonStudentErrors": [
-                      "Listing the foods on the seder plate without explaining their meaning for the individual.",
-                      "Describing Passover only as a historical festival, without linking it to personal experience.",
-                      "Writing that the Passover seder is a synagogue service, when it is a home ritual meal."
+                      "Describing the steps of the ceremony without saying what they mean for the person marrying.",
+                      "Writing only about the community, when the question asks about an individual.",
+                      "Suggesting that a Jewish person who does not marry cannot live a full Jewish life."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-hsc-2026-16c-n1-s1",
                         "source": "AI",
                         "mark": 3,
-                        "answer": "The significance of the Passover seder for an individual Jew lies in yearly remembering the Exodus from slavery in Egypt, and participants are encouraged to see themselves as having personally experienced that liberation. The Haggadah and the questions asked by the youngest participant help each person learn and retell the story. The seder also strengthens personal identity as a member of the Jewish community.",
-                        "feedback": "Meets the 3-mark row: it outlines the significance for the individual through the retelling and personal identity, with accurate terms.",
+                        "answer": "For an individual Jew, the marriage ceremony marks the start of a new and holy stage of life. It is called kiddushin, or sanctification, so the person sees the relationship as set apart before God. The ketubah sets out duties within the marriage, which gives the commitment a serious and practical form. Standing under the chuppah, a symbol of the new home, the person also takes on the hope of building a Jewish household where faith is lived each day.",
+                        "feedback": "Meets the 3-mark row: outlines several ways in which the ceremony matters to the person, with accurate terms.",
                         "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2026-16c-n1-s2",
                         "source": "AI",
                         "mark": 2,
-                        "answer": "The Passover seder lets a Jew remember the Exodus from Egypt each year. It helps them feel part of the Jewish people.",
-                        "feedback": "Meets the 2-mark row: it identifies a significance for the individual with limited detail on how the retelling works.",
+                        "answer": "The marriage ceremony is significant because the person makes a holy commitment to their partner before God. It is called kiddushin.",
+                        "feedback": "Meets the 2-mark row: identifies one way in which the ceremony is significant, with some detail.",
                         "band": 1
                       },
                       {
                         "id": "prompt-sr1-hsc-2026-16c-n1-s3",
                         "source": "AI",
                         "mark": 1,
-                        "answer": "Passover is an important Jewish festival.",
-                        "feedback": "Meets the 1-mark row: a general statement about a festival, with no significance explained.",
+                        "answer": "Many Jewish people get married under a chuppah.",
+                        "feedback": "Meets the 1-mark row: a general statement about Jewish marriage with no significance given.",
                         "band": 1
                       }
                     ],
@@ -32575,17 +32573,17 @@
                   },
                   {
                     "id": "prompt-sr1-hsc-2026-16c-n2",
-                    "question": "Analyse the significance of the Passover seder for the Jewish community, including how it shapes shared memory and identity across generations.",
+                    "question": "Analyse the significance of Synagogue services for the Jewish community, including how they strengthen shared identity and belonging.",
                     "verb": "ANALYSE",
                     "totalMarks": 6,
-                    "markingCriteria": "6 marks: Analyses in detail the significance of the Passover seder for the Jewish community, explaining how it shapes shared memory and identity, with integrated terminology\n5 marks: Analyses the significance of the Passover seder for the Jewish community, with accurate detail on memory or identity\n4 marks: Analyses the significance of the Passover seder for the Jewish community, with some relevant detail\n3 marks: Describes the Passover seder and identifies a significance for the community, with limited analysis\n2 marks: Makes general statements about Passover or the seder\n1 mark: Makes a general statement about Judaism",
+                    "markingCriteria": "6 marks: Analyses in a sustained way the significance of Synagogue services for the Jewish community, showing how they strengthen both shared identity and belonging, using accurate terms throughout\n5 marks: Analyses the significance of Synagogue services for the Jewish community, including shared identity and belonging, with accurate detail\n4 marks: Analyses the significance of Synagogue services for the Jewish community, with some supporting detail about shared identity or belonging\n3 marks: Describes features of Synagogue services and identifies one way in which they are significant for the community\n2 marks: Makes general statements about Synagogue services\n1 mark: Makes a general statement about Judaism",
                     "keywords": [
-                      "Passover seder",
-                      "Jewish community",
-                      "individual",
-                      "memory",
-                      "identity",
-                      "Exodus"
+                      "Synagogue services",
+                      "minyan",
+                      "Torah reading",
+                      "Shema",
+                      "Kaddish",
+                      "bar or bat mitzvah"
                     ],
                     "linkedOutcomes": [
                       "H2",
@@ -32593,39 +32591,39 @@
                       "H8"
                     ],
                     "markerNotes": [
-                      "The top band explains how the ritual works collectively, such as the shared Haggadah reading and the questions asked by children, rather than only describing the seder.",
-                      "The question asks about the community. Mention of the individual should support the community point rather than replace it.",
-                      "Noting that the seder has changed across communities and settings can add depth, but it is not required."
+                      "Analyse asks students to show how a feature of the service produces an effect on the community, for example how the need for a minyan makes people depend on one another.",
+                      "Identity and belonging overlap. Identity is about who the community understands itself to be, and belonging is about members feeling part of it. Accept answers that treat them together if both are clear.",
+                      "Practice differs between variants. Orthodox congregations count ten adult men for a minyan, while most Progressive congregations count adults of any gender."
                     ],
                     "commonStudentErrors": [
-                      "Describing the order of the seder without explaining its significance.",
-                      "Writing about the Exodus story without linking it to the seder ritual.",
-                      "Treating the seder as a synagogue service rather than a home ritual meal."
+                      "Describing the building, such as the ark and the bimah, without explaining what services do for the community.",
+                      "Writing only about personal prayer, when the question asks about the community.",
+                      "Saying that Jews can pray only in a synagogue, when much Jewish prayer also takes place at home."
                     ],
                     "sampleAnswers": [
                       {
                         "id": "prompt-sr1-hsc-2026-16c-n2-s1",
                         "source": "AI",
                         "mark": 6,
-                        "answer": "The Passover seder has significance for the Jewish community as a whole because it is a shared ritual that connects each generation to the Exodus from Egypt. Held at home at the start of Passover, the seder brings family and guests together around a set order of readings, songs and food, so the memory of liberation is passed on collectively. The Haggadah structures the telling, and children's questions invite older participants to explain, which renews the community's shared memory each year. This shared memory strengthens identity, because participants recognise themselves as part of a people with a common history. The significance also reaches the individual, who is expected to see personal relevance in the story, but the community benefits when many households perform the same ritual. Over time, the seder has also adapted to new settings, so it expresses both continuity and change in Jewish life.",
-                        "feedback": "Meets the 6-mark row: it explains how the seder's collective structure shapes shared memory and identity, and it notes adaptation across settings.",
+                        "answer": "Synagogue services are significant because they turn individual Jews into a praying community. Some prayers, including the Kaddish, and the public reading of the Torah traditionally need a minyan, a group of ten adult Jews. This means that each person's presence matters to others. A mourner, for example, relies on fellow members to be there so that the Kaddish can be said, which builds belonging through mutual support. Services also strengthen shared identity. The Torah is read in a yearly cycle in many congregations, so the community hears again the story of its covenant with God. Reciting the Shema together declares belief in one God, using words that link worshippers to earlier generations and to Jews in other countries. When a young person is called to the Torah as a bar or bat mitzvah, that identity is passed on in front of the whole congregation. Services can differ, as Orthodox and Progressive communities vary in their language and in the roles open to women, so they also express the identity of each variant. Even so, regular worship gives members a common calendar, story and meeting place, which helps the community to continue over time.",
+                        "feedback": "Meets the 6-mark row: features of the service are linked to their effects on both identity and belonging, with accurate terms.",
                         "band": 4
                       },
                       {
                         "id": "prompt-sr1-hsc-2026-16c-n2-s2",
                         "source": "AI",
-                        "mark": 4,
-                        "answer": "The Passover seder connects the Jewish community to the Exodus, because families retell the story of liberation from Egypt each year. The Haggadah and the questions asked by children make this shared memory active. This builds a common identity, although the significance for the individual also matters.",
-                        "feedback": "Meets the 4-mark row: it analyses the seder's significance for the community with some relevant detail. The link between the ritual's structure and identity is only briefly stated.",
-                        "band": 3
+                        "mark": 3,
+                        "answer": "In Synagogue services people pray together and listen to readings from the Torah. Ten adults, called a minyan, are needed for some prayers. The services are significant because they bring Jewish people together.",
+                        "feedback": "Meets the 3-mark row: describes features and identifies one way in which services matter to the community. Showing how a feature builds identity or belonging would lift the response.",
+                        "band": 2
                       },
                       {
                         "id": "prompt-sr1-hsc-2026-16c-n2-s3",
                         "source": "AI",
-                        "mark": 2,
-                        "answer": "The Passover seder is a Jewish meal held at Passover. Jews eat special foods and read the Haggadah.",
-                        "feedback": "Meets the 2-mark row: general statements about the seder, with no significance identified.",
-                        "band": 2
+                        "mark": 1,
+                        "answer": "The synagogue is where Jewish people pray.",
+                        "feedback": "Meets the 1-mark row: a general statement about Judaism with no significance for the community.",
+                        "band": 1
                       }
                     ],
                     "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._"
