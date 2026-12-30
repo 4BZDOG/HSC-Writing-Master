@@ -262,7 +262,8 @@ import {
 // 2.163.0: Modern History Year 12 4-mark questions checked against web pages (Peace and conflict: Vietnam, Cambodia and Laos; Gulf; Pacific; Soviet Union; Iran), with unconfirmed details corrected or removed.
 // 2.164.0: Modern History Year 12 4-mark questions checked against web pages (Cold War détente and renewal; Israel and Lebanon; the Pacific War; Vietnam; the Gulf), with unconfirmed details corrected or removed.
 // 2.165.0: Review of the questions added since 2.132.0: fixed factual, wording and marking-guide problems found in a sample, and rewrote one Studies of Religion I question that repeated another word for word.
-export const DATA_VERSION = '2.165.0';
+// 2.166.0: 20 Biology written questions for ten dot points that had none (working scientifically, Punnett squares and Biotechnology). AI-written.
+export const DATA_VERSION = '2.166.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
