@@ -2,7 +2,7 @@
  * Rules for sharing a student's own work with the library (schema §40).
  *
  * Pure functions only, so the rules can be tested without a database or a
- * model. The endpoint (api/share-student-work.ts) reads the facts and applies
+ * model. The endpoint (api/_lib/shareStudentWork.ts) reads the facts and applies
  * these rules; nothing here trusts the request for who the student is.
  */
 
@@ -42,9 +42,22 @@ export interface KnownIdentifier {
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
 /** A link ends before any full stop, comma or bracket that follows it. */
 const LINK = /\b(?:https?:\/\/|www\.)[^\s]*[^\s.,;:!?)\]'"]/gi;
-/** Australian numbers: 04xx mobiles, 0 2/3/7/8 landlines, and +61 forms. */
+/**
+ * Phone numbers in the usual layouts: +61 412 345 678, 0412 345 678,
+ * (02) 9999 1234, 412-345-678, and any run of eight or more digits.
+ */
 const PHONE =
-  /(?:\+61\s?|\(?0)[2-478]\)?[\s.-]?\d{4}[\s.-]?\d{4}\b|\b04\d{2}[\s.-]?\d{3}[\s.-]?\d{3}\b/g;
+  /(?:\+\d{1,3}[\s.-]?|\(?0\d\)?[\s.-]?)\d(?:[\s.()-]?\d){6,}\b|\b\d{3}[\s.-]\d{3}[\s.-]\d{3,4}\b|\b\d{8,}\b/g;
+const STREET_TYPE =
+  '(?:Street|St|Road|Rd|Avenue|Ave|Lane|Ln|Drive|Dr|Place|Pl|Court|Ct|Crescent|Cres|Way|Terrace|Tce|Parade|Pde|Boulevard|Blvd|Close|Cl|Highway|Hwy)';
+/** A street address: an optional unit, a house number, one to three capitalised words, then a street type. */
+const ADDRESS = new RegExp(
+  String.raw`\b(?:(?:unit|apt|apartment|flat|level|lot)\s*\d+[a-z]?,?\s*)?\d{1,5}[a-z]?\s+(?:[A-Z][a-z]+\s+){1,3}${STREET_TYPE}\b`,
+  'g'
+);
+/** Social handles: @name, or an app name followed by a colon and a handle. */
+const HANDLE =
+  /(?<![\w@])@[A-Za-z0-9_.]{2,}\b|\b(?:insta(?:gram)?|snap(?:chat)?|tiktok|discord|facebook|twitter|reddit)\s*:\s*\S+/gi;
 
 const escapeRegExp = (value: string): string => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -55,9 +68,12 @@ export interface RedactionResult {
 }
 
 /**
- * Removes what identifies the student from a piece of their writing: email
- * addresses, links and phone numbers by pattern, then the names and school
- * the server knows about. Matching is whole-word and case-blind. Known
+ * Removes what identifies the student, or someone they name, from a piece of
+ * writing: email addresses, links, phone numbers, street addresses and social
+ * handles by pattern, then the names and school the server knows about.
+ * Names of other people (friends, family) are not known in advance, so the
+ * AI check reads the redacted copy for them too. Matching is whole-word and
+ * case-blind. Known
  * values shorter than three characters are skipped, so a two-letter name
  * cannot blank out ordinary words.
  *
@@ -68,7 +84,12 @@ export const redactPersonalDetails = (
   text: string,
   known: readonly KnownIdentifier[]
 ): RedactionResult => {
-  let out = text.replace(EMAIL, '[email]').replace(LINK, '[link]').replace(PHONE, '[phone]');
+  let out = text
+    .replace(EMAIL, '[email]')
+    .replace(LINK, '[link]')
+    .replace(PHONE, '[phone]')
+    .replace(ADDRESS, '[address]')
+    .replace(HANDLE, '[handle]');
   for (const { value, token } of known) {
     const term = value.trim();
     if (term.length < 3) continue;
@@ -87,10 +108,35 @@ export const nameParts = (displayName: string): string[] =>
 
 export type ShareKind = 'response' | 'improved';
 
+/** The AI check's flags on a copy. `score` is null when the check gave no usable score. */
+export interface CopyCheck {
+  score: number | null;
+  personalDetails: boolean;
+  safeguarding: boolean;
+  instructionLike: boolean;
+}
+
+/** Same bar as the contribution screen (AUTO_PUBLISH_SCORE in api/_lib/qualityScreen.ts), and a test keeps them equal. */
+export const COPY_PUBLISH_SCORE = 75;
+
+/**
+ * A copy goes live on its own only when the check ran, scored it at the bar and
+ * flagged nothing: no personal details, no safeguarding concern, no text aimed at
+ * the checker. Anything else stays pending for a reviewer.
+ */
+export const copyPublishes = (check: CopyCheck | null): boolean =>
+  check !== null &&
+  check.score !== null &&
+  check.score >= COPY_PUBLISH_SCORE &&
+  !check.personalDetails &&
+  !check.safeguarding &&
+  !check.instructionLike;
+
 /** Why a share was not made. `null` from shareRefusal means it may proceed. */
 export type ShareRefusal =
   | 'not-student'
   | 'off'
+  | 'under-15'
   | 'notice'
   | 'not-marked'
   | 'before-notice'
@@ -98,8 +144,13 @@ export type ShareRefusal =
 
 export interface ShareFacts {
   role: string | null;
-  /** `profiles.sharing_on`: the student's switch. */
+  /** `profiles.sharing_on`: the student's switch. Off until they say yes. */
   sharingOn: boolean;
+  /**
+   * `profiles.sharing_under_15`: the student said they are under 15. Sharing is
+   * offered from 15, so their work is not shared.
+   */
+  under15: boolean;
   /** `profiles.agreement_version`, the last version the student accepted. */
   agreementVersion: string | null;
   /** `profiles.agreement_accepted_at`, when they accepted it. */
@@ -120,6 +171,7 @@ export interface ShareFacts {
 export const shareRefusal = (facts: ShareFacts): ShareRefusal | null => {
   if (facts.role !== 'student') return 'not-student';
   if (!facts.sharingOn) return 'off';
+  if (facts.under15) return 'under-15';
   if (!versionAtLeast(facts.agreementVersion, SHARING_NOTICE_VERSION) || !facts.acceptedAt) {
     return 'notice';
   }

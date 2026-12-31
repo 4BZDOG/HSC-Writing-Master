@@ -17,8 +17,10 @@ the Department's Information Security and third-party app assessment process).
 - **What the AI sees:** only the question and the answer text the student
   submits for marking. No name, email, or school is sent to the AI provider.
 - **Where it lives:** a Supabase (PostgreSQL) database in the region the school
-  or operator chooses, protected by row-level security so a student can only
-  read their own data.
+  or operator chooses, protected by row-level security. A student can read their
+  own work, the shared library of approved sample answers within the band limits,
+  and nothing else of another student's. Anonymous visitors cannot read a
+  student's shared copy.
 - **Where it is processed:** the database can be kept in Sydney, but **the AI
   providers are all offshore** — answer text leaves Australia on every marking
   call. See [Cross-border processing](#cross-border-processing).
@@ -26,28 +28,30 @@ the Department's Information Security and third-party app assessment process).
   writing is **not** used to train models. One selectable engine — the free
   OpenRouter router — does not carry that guarantee. See
   [Training on student writing](#training-on-student-writing).
-- **Sharing:** anonymised copies of a student's marked responses, and of their
-  AI-improved versions, are shown to other users of the app as sample answers,
-  **on by default**. No name, school, email address or phone number goes with
-  them. A student can switch this off in their profile, and doing so removes
-  their copies. See [Shared copies of student work](#shared-copies-of-student-work).
+- **Sharing:** **off unless the student says yes.** From age 15, a student can
+  choose to share anonymised copies of their marked responses, and of their
+  AI-improved versions, as sample answers that signed-in people using the app can
+  read. Students under 15 are not offered sharing. No name, school, email
+  address, phone number, link or social media handle goes with them. A student can
+  switch sharing off in their profile, and doing so deletes their copies. See
+  [Shared copies of student work](#shared-copies-of-student-work).
 - **Deletion:** an account and all its data can be deleted on request.
 
 ---
 
 ## What data is collected
 
-| Data                                                                                                  | Why                                                                               | Where stored                                                                       |
-| ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Email address                                                                                         | Login identity                                                                    | Supabase Auth                                                                      |
-| Display name, username                                                                                | Shown in the app UI                                                               | `profiles` table                                                                   |
-| Practice answers, marks, feedback                                                                     | The core product — track progress over time                                       | `responses` table                                                                  |
-| Submission history (marks over time)                                                                  | Progress graphs and class analytics                                               | `response_events` table                                                            |
-| Saved sample answers, contributed questions                                                           | Shared teaching content                                                           | `sample_answers` / `prompts` tables                                                |
-| Anonymised copies of marked responses and AI-improved versions (on by default, switch in the profile) | Shared sample answers for other users of the app                                  | `sample_answers` (no author on the row) and `student_shares` (link for withdrawal) |
-| Streak & XP stats                                                                                     | Motivation features                                                               | `profiles` table                                                                   |
-| Subscription plan (if paid)                                                                           | Entitlements                                                                      | `profiles` table (set by Stripe)                                                   |
-| Invoice request: billing name, email, address, optional ABN and purchase order number                 | Issuing an invoice to the school's accounts office when it pays by purchase order | `licence_requests` table, and Stripe (customer record and invoice)                 |
+| Data                                                                                                       | Why                                                                               | Where stored                                                                       |
+| ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Email address                                                                                              | Login identity                                                                    | Supabase Auth                                                                      |
+| Display name, username                                                                                     | Shown in the app UI                                                               | `profiles` table                                                                   |
+| Practice answers, marks, feedback                                                                          | The core product — track progress over time                                       | `responses` table                                                                  |
+| Submission history (marks over time)                                                                       | Progress graphs and class analytics                                               | `response_events` table                                                            |
+| Saved sample answers, contributed questions                                                                | Shared teaching content                                                           | `sample_answers` / `prompts` tables                                                |
+| Anonymised copies of marked responses and AI-improved versions (only if the student says yes, from age 15) | Shared sample answers for other users of the app                                  | `sample_answers` (no author on the row) and `student_shares` (link for withdrawal) |
+| Streak & XP stats                                                                                          | Motivation features                                                               | `profiles` table                                                                   |
+| Subscription plan (if paid)                                                                                | Entitlements                                                                      | `profiles` table (set by Stripe)                                                   |
+| Invoice request: billing name, email, address, optional ABN and purchase order number                      | Issuing an invoice to the school's accounts office when it pays by purchase order | `licence_requests` table, and Stripe (customer record and invoice)                 |
 
 Note that `username` defaults to the local part of the login email, so for an
 `@education.nsw.gov.au` account it is typically the student's name.
@@ -140,40 +144,56 @@ student work.** It exists for evaluating the app with test content.
 
 ## Shared copies of student work
 
-Students' marked responses, and the AI-improved versions of them, are shared
-with other users of the app by default, as anonymised sample answers.
+Sharing is off until a student says yes. A student who says they are under 15 is
+not offered it. From age 15, a student can choose to have their marked responses,
+and the AI-improved versions of them, shared with other users of the app as
+anonymised sample answers.
 
-- **What is removed.** The student's name and username, their school, their
-  email address, phone numbers and links are taken out of each copy before it
-  is stored. The copy carries no account identifier.
-- **What is checked.** The AI check reads each copy after that removal. A copy
-  it still finds to contain personal details, or text aimed at the check
-  itself, is kept out of the library until a reviewer approves it. Those copies
-  are the only ones a reviewer sees, and no one else does until then.
-- **Which work.** Only work the student marked after accepting the current
-  terms (version 1.2 or later) is shared. A human response is shared as a
-  student response. An AI-improved version is shared as an AI rewrite of the
-  student's work. Each student has one copy of each kind for each question, and
-  a new marking replaces it.
+- **Who can read a copy.** Signed-in people using the app can read an approved
+  copy, within the same band limits as other sample answers. Anonymous visitors
+  cannot. A copy that is waiting for review can be read by admins only, not by
+  teachers.
+- **What is removed.** The student's name and username, their school, their email
+  address, phone numbers, links, street addresses and social media handles are
+  taken out of each copy before it is stored. The copy carries no account
+  identifier. Names of other people in the writing are not known in advance, so
+  they are caught by the AI check, not by the removal.
+- **What is checked.** The AI check reads each copy after that removal, for
+  personal details (including names of other people), and for signs that someone
+  is harmed, abused or in distress. A copy it flags is kept out of view until a
+  reviewer approves it. Some details can still be missed.
+- **Which work.** Only work the student marked after accepting the current terms
+  (version 1.2 or later) is shared. A human response is shared as a student
+  response. An AI-improved version is shared as an AI rewrite of the student's
+  work. Each student has one copy of each kind for each question, and a new
+  marking replaces it.
+- **Saying no.** Saying no changes nothing else in the app.
 - **Switching it off.** A student can switch sharing off in their profile. The
-  copies they shared are then archived straight away, and no new ones are made.
-  Deleting the account does the same. Switching it back on does not re-share
-  anything; the next marking does.
-- **Notice.** The terms and the profile both say that sharing is on by default,
-  and the student has to accept the terms before any of their work is shared.
+  copies they shared are deleted straight away, with their links, and no new ones
+  are made. Deleting the account does the same. Switching it back on does not
+  re-share anything; the next marking does, if the student has said yes.
+- **Under 15.** Answering that they are under 15 switches sharing off and deletes
+  the copies in the same way. There is no parent or carer step.
+- **Data download.** A student's download includes the copies of their own work
+  that are in the shared library.
+- **Notice.** The terms, the notice in the app, and the profile all say that
+  sharing is off until the student says yes, and the student has to accept the
+  terms before any of their work is shared.
 
-A school that does not want this can tell its students and parents about the
-switch, and ask the operator to change the default in the database
-(`profiles.sharing_on`). Teachers' and admins' own questions and sample answers
-are shared as they were before.
+There is no per-school setting for this. A school that does not want its students
+to share can tell them not to say yes, and can ask the operator for help to remove
+copies. Teachers' and admins' own questions and sample answers are shared as they
+were before.
 
 ## Where data is stored and who can access it
 
 - **Database:** Supabase (managed PostgreSQL). The project region is chosen at
   setup — an Australian region can be selected to keep data onshore.
 - **Access control:** Postgres **row-level security** enforces that each
-  student can read and write only their own profile and work. Teacher/admin
-  roles are granted explicitly by an admin, never self-served.
+  student can read and write only their own profile and work, and can read the
+  approved shared sample answers. A copy of a student's work waiting for review is
+  visible to admins only. Teacher/admin roles are granted explicitly by an admin,
+  never self-served.
 - **Teachers see their own classes only:** a teacher's access to student work,
   progress and profiles is scoped to the classes they own or co-teach, enforced
   in the database rather than the UI — so it holds for a direct API call, not
@@ -190,7 +210,8 @@ are shared as they were before.
 - Data persists while the account is active so students keep their history.
 - On a deletion request, the account and its associated rows are removed,
   including any anonymised copies of the student's work in the shared library.
-- Switching a student's sharing off removes the copies they shared straight away.
+- Switching a student's sharing off, or answering that they are under 15, deletes
+  the copies they shared straight away, with their links.
 - Guest sessions store data locally in the browser only — nothing leaves the
   device — and clear when the browser data is cleared.
 

@@ -129,6 +129,33 @@ describe('exporting my data', () => {
     ]);
   });
 
+  it('includes the copies of the student’s own work that are in the shared library', async () => {
+    eq.mockResolvedValue({ data: [], error: null });
+    rpc.mockResolvedValueOnce({
+      data: [
+        {
+          prompt_id: 'prompt-1',
+          kind: 'response',
+          status: 'approved',
+          shared_at: '2026-12-31T00:00:00Z',
+          answer: 'My answer',
+        },
+      ],
+      error: null,
+    });
+    const output = await buildDataExport(makeUser({ role: 'user' }));
+    expect(rpc).toHaveBeenCalledWith('my_student_copies');
+    expect(output.sharedCopies).toEqual([
+      {
+        promptId: 'prompt-1',
+        kind: 'response',
+        status: 'approved',
+        sharedAt: '2026-12-31T00:00:00Z',
+        answer: 'My answer',
+      },
+    ]);
+  });
+
   it('carries the account, agreement and progress', async () => {
     eq.mockResolvedValue({ data: [], error: null });
     const output = await buildDataExport(

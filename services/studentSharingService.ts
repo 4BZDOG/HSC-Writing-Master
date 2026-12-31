@@ -1,11 +1,13 @@
 /**
- * A student's own work in the shared library (schema §40, opt-out).
+ * A student's own work in the shared library (schema §40, opt-in from 15).
  *
- * The browser only asks. Whether a copy is made, and whether it is public, is
- * decided by api/share-student-work.ts from the profile and the database. This
- * module sends the request after the marked answer has been saved, and reads or
- * sets the student's switch. Every call fails open: the marking is already
- * saved, so a failed share costs only the library copy.
+ * Sharing is off until the student says yes, and a student who says they are
+ * under 15 is never offered it. The browser only asks. Whether a copy is made,
+ * and whether it is public, is decided by api/_lib/shareStudentWork.ts from the
+ * profile and the database. This module sends the request after the marked answer
+ * has been saved, and reads or sets the student's answer and switch. Every share
+ * call fails open: the marking is already saved, so a failed share costs only the
+ * library copy.
  */
 import { getSupabase } from './supabaseClient';
 import { resolvePromptRowId } from './contributionService';
@@ -67,11 +69,23 @@ export const shareMarkedWork = async (promptAppId: string, share: ShareAs): Prom
 export const shareImprovedWork = (promptAppId: string, improved: ImprovedShare): Promise<void> =>
   postShare(promptAppId, { kind: 'improved', ...improved });
 
+/** The student's answers to the sharing question, and the switch. */
+export interface SharingState {
+  /** The account is a student's. Only students are asked. */
+  student: boolean;
+  /** `profiles.sharing_on`: the switch. */
+  on: boolean;
+  /** `profiles.sharing_asked_at`: when the student answered the question, or null. */
+  askedAt: string | null;
+  /** `profiles.sharing_under_15`: the student said they are under 15. */
+  under15: boolean;
+}
+
 /**
- * The student's switch. Null when it cannot be read, which is the case until
- * schema §40 is applied. The switch is then not shown, and nothing is shared.
+ * The student's sharing answers. Null when they cannot be read, which is the case
+ * until schema §40 is applied. Nothing is shown then, and nothing is shared.
  */
-export const fetchSharingOn = async (): Promise<boolean | null> => {
+export const fetchSharingState = async (): Promise<SharingState | null> => {
   try {
     const supabase = await getSupabase();
     if (!supabase) return null;
@@ -79,20 +93,60 @@ export const fetchSharingOn = async (): Promise<boolean | null> => {
     if (!auth.user) return null;
     const { data, error } = await supabase
       .from('profiles')
-      .select('sharing_on')
+      .select('role, sharing_on, sharing_asked_at, sharing_under_15')
       .eq('id', auth.user.id)
-      .maybeSingle<{ sharing_on: boolean }>();
+      .maybeSingle<{
+        role: string | null;
+        sharing_on: boolean | null;
+        sharing_asked_at: string | null;
+        sharing_under_15: boolean | null;
+      }>();
     if (error || !data) return null;
-    return data.sharing_on;
+    return {
+      student: data.role === 'student',
+      on: data.sharing_on === true,
+      askedAt: data.sharing_asked_at ?? null,
+      under15: data.sharing_under_15 === true,
+    };
   } catch {
     return null;
   }
 };
 
 /**
- * Sets the switch. Turning it off archives the copies on the server (a trigger
- * on profiles, schema §40), so nothing here has to do that. Resolves false when
- * the change was not saved.
+ * Records the student's answer to the question: yes (from 15) or no, and their
+ * age group. Answering under 15 turns sharing off, on the server as well. "Not
+ * now" is not sent: nothing is recorded for it. Resolves false when the answer
+ * was not saved.
+ */
+export const answerSharingQuestion = async (answer: {
+  share: boolean;
+  under15: boolean;
+}): Promise<boolean> => {
+  try {
+    const supabase = await getSupabase();
+    if (!supabase) return false;
+    const { data: auth } = await supabase.auth.getUser();
+    if (!auth.user) return false;
+    const { data, error } = await supabase
+      .from('profiles')
+      .update({
+        sharing_on: answer.share && !answer.under15,
+        sharing_under_15: answer.under15,
+        sharing_asked_at: new Date().toISOString(),
+      })
+      .eq('id', auth.user.id)
+      .select('id');
+    return !error && (data?.length ?? 0) > 0;
+  } catch {
+    return false;
+  }
+};
+
+/**
+ * Sets the switch from the profile. Turning it off deletes the copies on the
+ * server (a trigger on profiles, schema §40), so nothing here has to do that.
+ * Resolves false when the change was not saved.
  */
 export const setSharingOn = async (on: boolean): Promise<boolean> => {
   try {

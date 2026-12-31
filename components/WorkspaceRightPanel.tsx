@@ -7,6 +7,7 @@ import WritingMetricsDashboard from './WritingMetricsDashboard';
 import TryAgainBrief from './TryAgainBrief';
 import { markDraftAdoptedAi } from '../utils/attemptProgress';
 import EvaluationProgressBar from './EvaluationProgressBar';
+import { StudentSharingAfterMarking } from './StudentSharingQuestion';
 import { AlertTriangle, LogIn, Sparkles } from 'lucide-react';
 import { SECONDARY_ACTION } from './feedback/feedbackChrome';
 import { getCommandTermInfo, getTargetBand, getPromptTermInfo } from '../data/commandTerms';
@@ -819,6 +820,7 @@ const WorkspaceRightPanel: React.FC<WorkspaceRightPanelProps> = ({
         so closing the comparison reveals the feedback rather than costing a
         re-mark.
       */}
+      <StudentSharingAfterMarking hasResult={!!evaluationResult} />
       {evaluationResult && (
         <EvaluationResultModal
           isOpen={!!evaluationResult && !reviewOpen}

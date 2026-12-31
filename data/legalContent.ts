@@ -58,9 +58,9 @@ export const AGREEMENT_CHANGELOG: AgreementChange[] = [
     version: '1.2',
     date: '2026-12-29',
     summary: [
-      'Anonymised copies of your writing are shared. Sharing is on by default: copies of your marked responses, and of their AI-improved versions, can appear as sample answers for other users of the app.',
-      'We remove your name, school, email address, phone number and links from each copy. A copy that still appears to contain personal details waits for a reviewer.',
-      'You can switch sharing off in your profile at any time. Switching it off removes the copies you shared. Only work you marked after accepting this version is shared.',
+      'Sharing is off until you say yes. If you say yes, copies of your marked responses, and of their AI-improved versions, can be read by signed-in people using the app. Students under 15 are not offered sharing.',
+      'We remove your name, school, email address, phone numbers, links, street addresses and social media handles from each copy. A copy the check flags waits for a reviewer. Some details can still be missed.',
+      'You can switch sharing off in your profile at any time, and switching it off deletes the copies you shared. Saying no changes nothing else. Only work you marked after accepting this version is shared.',
     ],
   },
   {
@@ -192,7 +192,7 @@ const STUDENT_CHARTER: Charter = {
     {
       icon: 'lock',
       title: 'Keep personal details out of your answers',
-      body: 'Your writing is sent to an AI provider to be marked. Answer the question — do not put your address, phone number, or anything about someone else in the box.',
+      body: 'Your writing is sent to an AI provider to be marked. Answer the question — do not put your address, phone number, or anything about someone else in the box. If you choose to share your answers (from age 15, and only if you say yes), copies go to the shared library, so check your answer first. Sharing is off until you say yes.',
     },
     {
       icon: 'flag',
@@ -403,7 +403,7 @@ const buildTermsOfUse = (): LegalDocument => ({
         'Your written responses remain yours. We do not claim ownership of anything you write, and we do not sell it.',
         'You grant us the licence we need to run the service: to store your work, to send it to our AI providers to be marked, and to show it back to you (and, where your school has set this up, to your teacher).',
         'Questions you write or generate in the app are sent to the shared library as you work, for use by other schools using the app. A sample answer is sent when a teacher or admin writes it. An automated check publishes a copy once it finds the copy clear and free of personal details, and does not publish text written to influence that check; otherwise a reviewer checks it first. Only add material you have the right to share. You can ask for a contribution of yours to be withdrawn.',
-        'Unless you switch sharing off in your profile, we publish anonymised copies of your marked human responses, and of their AI-improved versions, as sample answers that other users of the app can read. We remove your name, school, email address, phone number and links from each copy. We do not publish a copy that still appears to contain personal details until a reviewer has checked it. Switching sharing off stops new copies and removes the copies you shared. Only work you marked after you accepted this version of the agreement is shared. Work you have not shared is seen only by you, and by your class teachers and admins as section 4 describes.',
+        'Sharing is off unless you say yes. If you say yes, we publish anonymised copies of your marked human responses, and of their AI-improved versions, as sample answers that signed-in people using the app can read, within the usual band limits. Students under 15 are not offered sharing. We remove your name, school, email address, phone numbers, links, street addresses and social media handles from each copy, and check each copy for other personal details and for signs that someone is at risk. A copy the check flags waits for a reviewer. Some details can still be missed, so read your answer over before you say yes. Saying no changes nothing else. Switching sharing off deletes the copies you shared. Only work you marked after you accepted this version of the agreement is shared. Work you have not shared is seen only by you, and by your class teachers and admins as section 4 describes.',
         'Curriculum content in the app is either syllabus material used for teaching, or AI-generated, or contributed by teachers. We make no claim over NESA syllabus outcomes, which remain the property of NESA.',
       ],
     },
@@ -453,7 +453,7 @@ const buildPrivacyNotice = (): LegalDocument => ({
       heading: '1. The short version',
       body: [
         'We collect what the app needs to mark your work, remember your progress, and stop one person using up everyone’s AI allowance. We do not sell personal information, and we do not use student writing for advertising.',
-        'Sharing anonymised copies of your writing with other users of the app is on by default. You can switch it off in your profile, and turning it off removes the copies you shared.',
+        'Sharing is off unless you say yes. From age 15, you can choose to share anonymised copies of your marked responses with signed-in people using the app. You can switch it off in your profile at any time, and switching it off deletes the copies you shared.',
         'Most of your work lives in your own browser. Server storage only comes into it when your deployment uses an account backend — and even then, the amount we hold is small.',
       ],
     },
@@ -472,7 +472,7 @@ const buildPrivacyNotice = (): LegalDocument => ({
         'Usage counts — how many AI calls and marked evaluations you have made each day, so daily allowances can be enforced.',
         'Billing status — for paid plans, your plan, subscription status and renewal date. Card details are handled entirely by Stripe and never reach us.',
         'Content reports — anything you flag as inaccurate, and any content you contribute to the shared library.',
-        'Sharing — whether sharing is switched on for your account, and the anonymised copies of your work that it has put in the shared library.',
+        'Sharing — whether you have said yes to sharing, your answer to the age question (15 or older, or under 15), and the anonymised copies of your work that are in the shared library.',
       ],
     },
     {
@@ -513,7 +513,7 @@ const buildPrivacyNotice = (): LegalDocument => ({
         'Our hosting and database providers — to run the app, store your account and keep technical logs.',
         'Stripe — to take payments, if you are on a paid plan.',
         'Your teachers, and a parent or guardian you have linked — as described in section 4.',
-        'Other users of the app — anonymised copies of your marked responses and their AI-improved versions, unless you have switched sharing off. They carry no name or account identifier.',
+        'Signed-in people using the app — anonymised copies of your marked responses and their AI-improved versions, only if you have said yes to sharing. They carry no name or account identifier.',
       ],
     },
     {
@@ -521,7 +521,7 @@ const buildPrivacyNotice = (): LegalDocument => ({
       heading: '7. How long we keep it',
       body: [
         'Account and progress data is kept while your account is active. You can delete your account yourself at any time from your profile, under "Your data" — this removes your profile, your responses, the marking on them, and your progress.',
-        'Switching sharing off removes the anonymised copies of your work from the shared library straight away, and deleting your account removes them too. Questions and sample answers you chose to contribute to the shared library stay, because other schools are using them, but your name comes off them, so they no longer identify you. Anonymous aggregate statistics (for example "how often Band 4 responses lose marks on Evaluate questions") are kept, and cannot be traced back to you.',
+        'Switching sharing off, or answering that you are under 15, deletes the anonymised copies of your work from the shared library straight away, and deleting your account deletes them too. Questions and sample answers you chose to contribute to the shared library stay, because other schools are using them, but your name comes off them, so they no longer identify you. Anonymous aggregate statistics (for example "how often Band 4 responses lose marks on Evaluate questions") are kept, and cannot be traced back to you.',
         'Local browser data is under your control — clearing site data removes it immediately.',
       ],
     },

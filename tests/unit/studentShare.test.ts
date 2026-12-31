@@ -1,12 +1,15 @@
 import { describe, expect, it } from 'vitest';
 import {
+  COPY_PUBLISH_SCORE,
   SHARING_NOTICE_VERSION,
+  copyPublishes,
   nameParts,
   redactPersonalDetails,
   shareRefusal,
   versionAtLeast,
   type ShareFacts,
 } from '../../api/_lib/studentShare';
+import { AUTO_PUBLISH_SCORE } from '../../api/_lib/qualityScreen';
 import { AGREEMENT_VERSION } from '../../data/agreementVersion';
 import { AGREEMENT_CHANGELOG } from '../../data/legalContent';
 
@@ -23,6 +26,7 @@ const MARKED_BEFORE = '2026-12-28T10:00:00.000Z';
 const facts = (overrides: Partial<ShareFacts> = {}): ShareFacts => ({
   role: 'student',
   sharingOn: true,
+  under15: false,
   agreementVersion: SHARING_NOTICE_VERSION,
   acceptedAt: ACCEPTED,
   markedAt: MARKED_AFTER,
@@ -58,7 +62,8 @@ describe('the notice version', () => {
       entry,
       `no changelog entry for the sharing notice ${SHARING_NOTICE_VERSION}`
     ).toBeDefined();
-    expect(entry!.summary.join(' ')).toMatch(/Sharing is on by default/);
+    expect(entry!.summary.join(' ')).toMatch(/Sharing is off until you say yes/);
+    expect(entry!.summary.join(' ')).not.toMatch(/on by default/);
   });
 
   it('is no later than the agreement students are asked to accept', () => {
@@ -172,5 +177,55 @@ describe('shareRefusal', () => {
       'not-student'
     );
     expect(shareRefusal(facts({ sharingOn: false, markedAt: null }))).toBe('off');
+  });
+});
+
+describe('under 15 and the copy rule', () => {
+  it('refuses a student who says they are under 15, even with the switch on', () => {
+    expect(shareRefusal(facts({ under15: true }))).toBe('under-15');
+  });
+
+  it('keeps the copy rule at the same bar as the contribution screen', () => {
+    expect(COPY_PUBLISH_SCORE).toBe(AUTO_PUBLISH_SCORE);
+  });
+
+  it('publishes a copy only when the check ran, scored it and flagged nothing', () => {
+    const clean = {
+      score: 80,
+      personalDetails: false,
+      safeguarding: false,
+      instructionLike: false,
+    };
+    expect(copyPublishes(clean)).toBe(true);
+    expect(copyPublishes(null)).toBe(false);
+    expect(copyPublishes({ ...clean, score: null })).toBe(false);
+    expect(copyPublishes({ ...clean, score: COPY_PUBLISH_SCORE - 1 })).toBe(false);
+    expect(copyPublishes({ ...clean, personalDetails: true })).toBe(false);
+    expect(copyPublishes({ ...clean, safeguarding: true })).toBe(false);
+    expect(copyPublishes({ ...clean, instructionLike: true })).toBe(false);
+  });
+});
+
+describe('redaction of the details the pattern rules can see', () => {
+  const none: never[] = [];
+  it('removes an international mobile written with spaces', () => {
+    expect(redactPersonalDetails('Call +61 412 345 678 after school.', none).text).toBe(
+      'Call [phone] after school.'
+    );
+  });
+  it('removes a street address', () => {
+    expect(redactPersonalDetails('I live at 42 Wattle Street near the park.', none).text).toBe(
+      'I live at [address] near the park.'
+    );
+  });
+  it('removes a social media handle and an app name with a handle', () => {
+    expect(redactPersonalDetails('Find me @sam_99 or insta: sam.jones', none).text).toBe(
+      'Find me [handle] or [handle]'
+    );
+  });
+  it('leaves ordinary numbers and years alone', () => {
+    expect(redactPersonalDetails('In 1914, 3 nations rose, 60 per cent did.', none).text).toBe(
+      'In 1914, 3 nations rose, 60 per cent did.'
+    );
   });
 });

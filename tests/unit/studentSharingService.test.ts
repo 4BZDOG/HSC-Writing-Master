@@ -17,7 +17,8 @@ vi.mock('../../services/contributionService', () => ({
 }));
 
 import {
-  fetchSharingOn,
+  answerSharingQuestion,
+  fetchSharingState,
   setSharingOn,
   shareImprovedWork,
   shareMarkedWork,
@@ -42,7 +43,15 @@ const client = (
           maybeSingle: async () =>
             overrides.readError
               ? { data: null, error: { message: 'column does not exist' } }
-              : { data: { sharing_on: false }, error: null },
+              : {
+                  data: {
+                    role: 'student',
+                    sharing_on: false,
+                    sharing_asked_at: null,
+                    sharing_under_15: false,
+                  },
+                  error: null,
+                },
         }),
       }),
       update: () => ({
@@ -131,13 +140,23 @@ describe('shareImprovedWork', () => {
 });
 
 describe('the switch', () => {
-  it('reads the current value', async () => {
-    await expect(fetchSharingOn()).resolves.toBe(false);
+  it('reads the current answers: off, not yet asked, a student', async () => {
+    await expect(fetchSharingState()).resolves.toEqual({
+      student: true,
+      on: false,
+      askedAt: null,
+      under15: false,
+    });
   });
 
-  it('reads nothing when the column cannot be read, so the switch stays hidden', async () => {
+  it('reads nothing when the columns cannot be read, so nothing is shown', async () => {
     getSupabase.mockResolvedValue(client({ readError: true }));
-    await expect(fetchSharingOn()).resolves.toBeNull();
+    await expect(fetchSharingState()).resolves.toBeNull();
+  });
+
+  it('records a yes from 15 as sharing on, and under 15 as sharing off', async () => {
+    await expect(answerSharingQuestion({ share: true, under15: false })).resolves.toBe(true);
+    await expect(answerSharingQuestion({ share: false, under15: true })).resolves.toBe(true);
   });
 
   it('reports a saved change, and a change that matched no row as not saved', async () => {

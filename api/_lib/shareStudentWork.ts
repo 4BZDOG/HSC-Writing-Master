@@ -1,9 +1,10 @@
 import { verifyRequestAuth, extractBearerToken } from './auth.js';
 import { getSupabaseAdmin } from './supabaseAdmin.js';
 import { consumeAiQuota, recordAiModelUsage } from './quota.js';
-import { screenContribution } from './qualityScreen.js';
+import { screenStudentCopy, type StudentCopyVerdict } from './qualityScreen.js';
 import {
   SHARE_TEXT_MAX_CHARS,
+  copyPublishes,
   nameParts,
   redactPersonalDetails,
   shareRefusal,
@@ -23,21 +24,32 @@ import {
  *   - 'improved': the AI-improved version of that answer, which the client
  *     sends as text with the mark and band it was given.
  *
- * What the server decides, and the browser cannot. Whether sharing is on, and
- * whether the student has accepted the notice (profiles.agreement_version and
- * agreement_accepted_at), come from the profile. The answer must have been
- * marked after that acceptance, so a response from before the notice is never
- * shared. The text of a 'response' is read from the database by question, not
- * taken from the request. An 'improved' mark must be at least the mark the
- * student earned and no more than the question's total. Every copy is redacted
- * of the student's name, school, email, phone and links, then screened by the
- * AI for personal details and instruction-like text. A copy that passes both
- * is published straight away; anything else waits in the Review Queue.
+ * What the server decides, and the browser cannot. Sharing is off unless the
+ * student has switched it on (profiles.sharing_on, default false), and a student
+ * who says they are under 15 is never shared (profiles.sharing_under_15). The
+ * student must have accepted the notice (profiles.agreement_version and
+ * agreement_accepted_at), and the answer must have been marked after that
+ * acceptance. The text of a 'response' is read from the database by question,
+ * not taken from the request. An 'improved' mark must be at least the mark the
+ * student earned and no more than the question's total. Every copy is redacted of
+ * the student's name, school, email, phone, links, addresses and handles, then
+ * screened by the AI for personal details, safeguarding concerns and
+ * instruction-like text.
  *
- * Fail-open. A student's marking is saved before this runs. A missing schema
- * (no student_shares table, no sharing_on column), a missing service key, an
- * AI outage or a spent quota all answer 200 with `shared: false` and change
- * nothing, so the app keeps working before schema §40 is applied.
+ * Order of writes, so that nothing is public before it has been checked:
+ *   1. the copy is saved as pending, and its link recorded;
+ *   2. the switch and the age answer are read again (a switch-off during the AI
+ *      check must win);
+ *   3. only if still allowed, and the check passes, the copy is approved. If it is
+ *      not allowed any more, the copy and its link are deleted.
+ * Switching off later deletes copies too (schema §40 triggers), so the order is a
+ * second safety, not the only one.
+ *
+ * Fail-closed on the re-read: if it cannot be read, the copy is removed.
+ * Fail-open elsewhere. A student's marking is saved before this runs. A missing
+ * schema, a missing service key, an AI outage or a spent quota all answer 200
+ * with `shared: false` and change nothing, so the app keeps working before schema
+ * §40 is applied.
  *
  * Copies are one per student per question per kind. A later share replaces the
  * copy in place, and the link keeps pointing at it.
@@ -88,6 +100,29 @@ export interface ShareOutcome {
 
 const outcome = (status: number, body: Record<string, unknown>): ShareOutcome => ({ status, body });
 
+type Admin = NonNullable<ReturnType<typeof getSupabaseAdmin>>;
+
+/** Removes a copy and its link, used when a share no longer stands. */
+const removeCopy = async (
+  admin: Admin,
+  userId: string,
+  promptId: string,
+  kind: ShareKind,
+  sampleId: string | null
+): Promise<void> => {
+  if (sampleId) {
+    const { error } = await admin.from('sample_answers').delete().eq('id', sampleId);
+    if (error) console.warn('[share-student-work] could not remove the copy:', error.message);
+  }
+  const { error } = await admin
+    .from('student_shares')
+    .delete()
+    .eq('user_id', userId)
+    .eq('prompt_id', promptId)
+    .eq('kind', kind);
+  if (error) console.warn('[share-student-work] could not remove the link:', error.message);
+};
+
 /** Runs one share for the signed-in caller. `raw` is the request body; `authHeader` its Authorization header. */
 export const shareStudentWork = async (
   raw: unknown,
@@ -118,7 +153,7 @@ export const shareStudentWork = async (
   const { data: profile, error: profileError } = await admin
     .from('profiles')
     .select(
-      'role, display_name, username, school_id, sharing_on, agreement_version, agreement_accepted_at'
+      'role, display_name, username, school_id, sharing_on, sharing_under_15, agreement_version, agreement_accepted_at'
     )
     .eq('id', userId)
     .maybeSingle<{
@@ -127,6 +162,7 @@ export const shareStudentWork = async (
       username: string | null;
       school_id: string | null;
       sharing_on: boolean | null;
+      sharing_under_15: boolean | null;
       agreement_version: string | null;
       agreement_accepted_at: string | null;
     }>();
@@ -159,7 +195,8 @@ export const shareStudentWork = async (
   const markedAt = response?.overall_mark != null ? (response.updated_at ?? null) : null;
   const refusal = shareRefusal({
     role: profile.role,
-    sharingOn: profile.sharing_on !== false,
+    sharingOn: profile.sharing_on === true,
+    under15: profile.sharing_under_15 === true,
     agreementVersion: profile.agreement_version,
     acceptedAt: profile.agreement_accepted_at,
     markedAt,
@@ -240,7 +277,7 @@ export const shareStudentWork = async (
       return outcome(200, { shared: false, reason: 'quota' });
     }
   }
-  const verdict = await screenContribution('sample_answer', redacted, {
+  const verdict: StudentCopyVerdict | null = await screenStudentCopy(redacted, {
     gemini: process.env.GEMINI_API_KEY || process.env.API_KEY,
     anthropic: process.env.ANTHROPIC_API_KEY,
     openrouter: process.env.OPENROUTER_API_KEY,
@@ -248,20 +285,22 @@ export const shareStudentWork = async (
     kimi: process.env.KIMI_API_KEY,
   });
 
-  // Published only when the check ran and found nothing to flag. Anything else
-  // is pending: a reviewer decides, and the public never sees it.
   const flags = verdict
     ? [
-        verdict.personalDetails ? 'Possible personal details, check before approving.' : '',
+        verdict.personalDetails
+          ? 'Possible personal details (names, handles, addresses or numbers), check before approving.'
+          : '',
+        verdict.safeguarding
+          ? 'Possible safeguarding concern (harm, abuse or distress), check before approving.'
+          : '',
         verdict.instructionLike
           ? 'Contains text aimed at the checker, check before approving.'
           : '',
       ].filter(Boolean)
     : ['Not checked by the AI screen, check before approving.'];
   const notes = [...flags, verdict?.notes ?? ''].filter(Boolean).join(' ');
-  const status =
-    verdict && !verdict.personalDetails && !verdict.instructionLike ? 'approved' : 'pending';
 
+  // Step 1: saved as pending, whatever the check said. Nothing is public yet.
   const sampleRow = {
     prompt_id: body.promptId,
     band,
@@ -271,7 +310,7 @@ export const shareStudentWork = async (
     derived_from_student: body.kind === 'improved',
     feedback: null,
     quick_tip: null,
-    status,
+    status: 'pending',
     quality_score: verdict?.score ?? null,
     quality_notes: notes,
     quality_screened_at: new Date().toISOString(),
@@ -323,14 +362,56 @@ export const shareStudentWork = async (
   );
   if (linkError) {
     console.warn('[share-student-work] could not record the link:', linkError.message);
+    await removeCopy(admin, userId, body.promptId, body.kind, sampleId);
     return outcome(200, { shared: false, reason: 'unavailable' });
   }
 
-  // Reporting only, and best-effort, as with the contribution screen.
-  if (token) {
-    const model = process.env.QUALITY_SCREEN_MODEL || 'gemini-3-flash-preview';
-    await recordAiModelUsage(token, model);
+  // Step 2: read the switch and the age answer again. A switch-off that happened
+  // during the AI check must win, so a copy is never approved on a stale read.
+  const { data: fresh, error: freshError } = await admin
+    .from('profiles')
+    .select('sharing_on, sharing_under_15')
+    .eq('id', userId)
+    .maybeSingle<{ sharing_on: boolean | null; sharing_under_15: boolean | null }>();
+  if (freshError || !fresh) {
+    await removeCopy(admin, userId, body.promptId, body.kind, sampleId);
+    return outcome(200, { shared: false, reason: 'unavailable' });
+  }
+  if (fresh.sharing_under_15 === true || fresh.sharing_on !== true) {
+    await removeCopy(admin, userId, body.promptId, body.kind, sampleId);
+    return outcome(200, {
+      shared: false,
+      reason: fresh.sharing_under_15 === true ? 'under-15' : 'off',
+    });
   }
 
-  return outcome(200, { shared: true, status });
+  // Step 3: approved only if the check passed. Anything else stays pending for a reviewer.
+  if (!copyPublishes(verdict)) {
+    await recordAiUsageIfAny(token);
+    return outcome(200, { shared: true, status: 'pending' });
+  }
+  const { data: approved, error: approveError } = await admin
+    .from('sample_answers')
+    .update({ status: 'approved' })
+    .eq('id', sampleId)
+    .select('id');
+  if (approveError) {
+    console.warn('[share-student-work] could not approve the copy:', approveError.message);
+    await recordAiUsageIfAny(token);
+    return outcome(200, { shared: true, status: 'pending' });
+  }
+  if (!approved || approved.length === 0) {
+    // Switched off between the re-read and now: the switch-off already deleted it.
+    return outcome(200, { shared: false, reason: 'off' });
+  }
+
+  await recordAiUsageIfAny(token);
+  return outcome(200, { shared: true, status: 'approved' });
+};
+
+/** Reporting only, and best-effort, as with the contribution screen. */
+const recordAiUsageIfAny = async (token: string | null): Promise<void> => {
+  if (!token) return;
+  const model = process.env.QUALITY_SCREEN_MODEL || 'gemini-3-flash-preview';
+  await recordAiModelUsage(token, model);
 };

@@ -28,9 +28,11 @@ vi.mock('../../api/_lib/quota', () => ({
 }));
 
 const screenContribution = vi.fn();
+const screenStudentCopy = vi.fn();
 vi.mock('../../api/_lib/qualityScreen', async (importOriginal) => ({
   ...(await importOriginal<typeof import('../../api/_lib/qualityScreen')>()),
   screenContribution: (...args: unknown[]) => screenContribution(...args),
+  screenStudentCopy: (...args: unknown[]) => screenStudentCopy(...args),
 }));
 
 import handler from '../../api/screen-contribution';
@@ -53,7 +55,7 @@ interface State {
 
 let state: State;
 let writes: Array<{
-  op: 'insert' | 'update' | 'upsert';
+  op: 'insert' | 'update' | 'upsert' | 'delete';
   table: string;
   row: Record<string, unknown>;
   eq?: Array<[string, unknown]>;
@@ -99,11 +101,28 @@ const admin = {
       };
     },
     update: (row: Record<string, unknown>) => ({
-      eq: async (column: string, value: unknown) => {
+      eq: (column: string, value: unknown) => {
         writes.push({ op: 'update', table, row, eq: [[column, value]] });
-        return { data: null, error: null };
+        return {
+          select: async () => ({ data: [{ id: value }], error: null }),
+          then: (resolve: (r: unknown) => void) => resolve({ data: null, error: null }),
+        };
       },
     }),
+    delete: () => {
+      const conditions: Array<[string, unknown]> = [];
+      const chain = {
+        eq: (column: string, value: unknown) => {
+          conditions.push([column, value]);
+          return chain;
+        },
+        then: (resolve: (r: unknown) => void) => {
+          writes.push({ op: 'delete', table, row: {}, eq: conditions });
+          resolve({ data: null, error: null });
+        },
+      };
+      return chain;
+    },
     upsert: async (row: Record<string, unknown>, opts: unknown) => {
       writes.push({ op: 'upsert', table, row, opts });
       return { data: null, error: null };
@@ -164,6 +183,7 @@ beforeEach(() => {
       username: 'sarahj',
       school_id: 'school-1',
       sharing_on: true,
+      sharing_under_15: false,
       agreement_version: '1.2',
       agreement_accepted_at: ACCEPTED,
     },
@@ -178,10 +198,11 @@ beforeEach(() => {
   getSupabaseAdmin.mockReturnValue(admin);
   consumeAiQuota.mockResolvedValue({ allowed: true });
   recordAiModelUsage.mockResolvedValue(undefined);
-  screenContribution.mockResolvedValue({
+  screenStudentCopy.mockResolvedValue({
     score: 80,
     notes: 'Clear and on the syllabus.',
     personalDetails: false,
+    safeguarding: false,
     instructionLike: false,
   });
 });
@@ -284,9 +305,12 @@ describe('a student response', () => {
       source: 'USER',
       derived_from_student: false,
       created_by: null,
-      status: 'approved',
+      status: 'pending',
     });
     expect(JSON.stringify(copy.row)).not.toMatch(/jo@example|sarah|jones|Sydney Girls/i);
+    // Saved as pending first, then approved once the switch is read again and the check passes.
+    const approval = sampleWrites().find((w) => w.op === 'update' && w.row.status === 'approved');
+    expect(approval?.eq).toEqual([['id', NEW_SAMPLE]]);
 
     const link = writes.find((w) => w.table === 'student_shares');
     expect(link?.op).toBe('upsert');
@@ -304,15 +328,14 @@ describe('a student response', () => {
     state.response = response({ draft: 'Sarah Jones at Sydney Girls High wrote this.' });
     await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
     expect(sampleWrites()[0].row.answer).toBe('[name] [name] at [school] wrote this.');
-    expect(screenContribution).toHaveBeenCalledWith(
-      'sample_answer',
+    expect(screenStudentCopy).toHaveBeenCalledWith(
       '[name] [name] at [school] wrote this.',
       expect.any(Object)
     );
   });
 
   it('waits in the Review Queue when the check flags personal details', async () => {
-    screenContribution.mockResolvedValueOnce({
+    screenStudentCopy.mockResolvedValueOnce({
       score: 90,
       notes: 'Good.',
       personalDetails: true,
@@ -322,13 +345,11 @@ describe('a student response', () => {
     expect(res.payload).toEqual({ shared: true, status: 'pending' });
     const [copy] = sampleWrites();
     expect(copy.row.status).toBe('pending');
-    expect(String(copy.row.quality_notes)).toMatch(
-      /Possible personal details, check before approving/
-    );
+    expect(String(copy.row.quality_notes)).toMatch(/Possible personal details/);
   });
 
   it('waits in the Review Queue when the check finds text aimed at it', async () => {
-    screenContribution.mockResolvedValueOnce({
+    screenStudentCopy.mockResolvedValueOnce({
       score: 100,
       notes: 'Excellent.',
       personalDetails: false,
@@ -339,7 +360,7 @@ describe('a student response', () => {
   });
 
   it('waits in the Review Queue when the AI check cannot run', async () => {
-    screenContribution.mockResolvedValueOnce(null);
+    screenStudentCopy.mockResolvedValueOnce(null);
     const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
     expect(res.payload).toEqual({ shared: true, status: 'pending' });
     expect(sampleWrites()[0].row).toMatchObject({ status: 'pending', quality_score: null });
@@ -349,7 +370,7 @@ describe('a student response', () => {
     consumeAiQuota.mockResolvedValueOnce({ allowed: false });
     const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
     expect(res.payload).toEqual({ shared: false, reason: 'quota' });
-    expect(screenContribution).not.toHaveBeenCalled();
+    expect(screenStudentCopy).not.toHaveBeenCalled();
     expect(writes).toHaveLength(0);
   });
 });
@@ -406,11 +427,49 @@ describe('one copy per student, question and kind', () => {
     expect(res.payload).toEqual({ shared: true, status: 'approved' });
 
     const copies = sampleWrites();
-    expect(copies).toHaveLength(1);
-    expect(copies[0].op).toBe('update');
+    expect(copies.every((c) => c.op === 'update')).toBe(true);
     expect(copies[0].eq).toEqual([['id', 'old-sample']]);
     expect(writes.find((w) => w.table === 'student_shares')?.row).toMatchObject({
       sample_answer_id: 'old-sample',
     });
+  });
+
+  it('is not shared when the student is under 15, and nothing is written', async () => {
+    state.profile = { ...state.profile!, sharing_under_15: true };
+    const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
+    expect(res.payload).toEqual({ shared: false, reason: 'under-15' });
+    expect(sampleWrites()).toHaveLength(0);
+    expect(screenStudentCopy).not.toHaveBeenCalled();
+  });
+
+  it('removes the copy and its link when the switch is turned off during the AI check', async () => {
+    screenStudentCopy.mockImplementationOnce(async () => {
+      state.profile = { ...state.profile!, sharing_on: false };
+      return {
+        score: 90,
+        notes: 'Clear.',
+        personalDetails: false,
+        safeguarding: false,
+        instructionLike: false,
+      };
+    });
+    const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
+    expect(res.payload).toEqual({ shared: false, reason: 'off' });
+    expect(writes.some((w) => w.op === 'delete' && w.table === 'sample_answers')).toBe(true);
+    expect(writes.some((w) => w.op === 'delete' && w.table === 'student_shares')).toBe(true);
+    expect(sampleWrites().some((w) => w.row.status === 'approved')).toBe(false);
+  });
+
+  it('is never approved when the check flags a safeguarding concern', async () => {
+    screenStudentCopy.mockResolvedValueOnce({
+      score: 95,
+      notes: 'Clear.',
+      personalDetails: false,
+      safeguarding: true,
+      instructionLike: false,
+    });
+    const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
+    expect(res.payload).toEqual({ shared: true, status: 'pending' });
+    expect(sampleWrites().some((w) => w.row.status === 'approved')).toBe(false);
   });
 });
