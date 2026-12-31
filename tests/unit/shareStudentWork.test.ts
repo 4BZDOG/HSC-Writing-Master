@@ -203,6 +203,7 @@ beforeEach(() => {
     notes: 'Clear and on the syllabus.',
     personalDetails: false,
     safeguarding: false,
+    hateful: false,
     instructionLike: false,
   });
 });
@@ -466,6 +467,20 @@ describe('one copy per student, question and kind', () => {
       notes: 'Clear.',
       personalDetails: false,
       safeguarding: true,
+      instructionLike: false,
+    });
+    const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
+    expect(res.payload).toEqual({ shared: true, status: 'pending' });
+    expect(sampleWrites().some((w) => w.row.status === 'approved')).toBe(false);
+  });
+
+  it('is held for review when the writer uses hateful or sexually explicit language', async () => {
+    screenStudentCopy.mockResolvedValueOnce({
+      score: 95,
+      notes: 'Clear.',
+      personalDetails: false,
+      safeguarding: false,
+      hateful: true,
       instructionLike: false,
     });
     const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });

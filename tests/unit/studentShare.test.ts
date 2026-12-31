@@ -189,6 +189,7 @@ describe('under 15 and the copy rule', () => {
       score: 80,
       personalDetails: false,
       safeguarding: false,
+      hateful: false,
       instructionLike: false,
     };
     expect(copyPublishes(clean)).toBe(true);
@@ -201,6 +202,7 @@ describe('under 15 and the copy rule', () => {
       score: 80,
       personalDetails: false,
       safeguarding: false,
+      hateful: false,
       instructionLike: false,
     };
     expect(copyPublishes(null)).toBe(false);
@@ -209,6 +211,7 @@ describe('under 15 and the copy rule', () => {
     expect(copyPublishes({ ...clean, personalDetails: true })).toBe(false);
     expect(copyPublishes({ ...clean, safeguarding: true })).toBe(false);
     expect(copyPublishes({ ...clean, instructionLike: true })).toBe(false);
+    expect(copyPublishes({ ...clean, hateful: true })).toBe(false);
   });
 });
 

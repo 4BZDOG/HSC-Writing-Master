@@ -290,6 +290,9 @@ export const shareStudentWork = async (
         verdict.personalDetails
           ? 'Possible personal details (names, handles, addresses or numbers), check before approving.'
           : '',
+        verdict.hateful
+          ? 'Possible abusive, hateful or sexually explicit language by the writer, check before approving.'
+          : '',
         verdict.safeguarding
           ? 'Possible safeguarding concern (harm, abuse or distress), check before approving.'
           : '',

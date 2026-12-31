@@ -120,6 +120,7 @@ export interface CopyCheck {
   score: number | null;
   personalDetails: boolean;
   safeguarding: boolean;
+  hateful: boolean;
   instructionLike: boolean;
 }
 
@@ -142,6 +143,7 @@ export const copyPublishes = (check: CopyCheck | null): boolean =>
   check.score >= COPY_MIN_SCORE &&
   !check.personalDetails &&
   !check.safeguarding &&
+  !check.hateful &&
   !check.instructionLike;
 
 /** Why a share was not made. `null` from shareRefusal means it may proceed. */

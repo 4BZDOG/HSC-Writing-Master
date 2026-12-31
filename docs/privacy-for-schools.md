@@ -160,12 +160,19 @@ automatically, so the student is told to read it over before marking.
   taken out of each copy before it is stored. The copy carries no account
   identifier. Names of other people in the writing are not known in advance, so
   they are caught by the AI check, not by the removal.
-- **What is checked.** The AI check reads each copy after that removal, for
-  personal details (including names of other people), and for harm to the student,
-  or to a private person they know, or distress. Events, cases and texts studied
-  in class are not flagged for that. A copy that is not a usable answer also waits
-  for a reviewer. A copy the check flags is kept out of view until a reviewer
-  approves it. Some details can still be missed.
+- **What is checked.** The AI check reads each copy after that removal, for:
+  - personal details, including names of other people;
+  - harm to the student, or to a private person they know, now or in the past,
+    and distress. Events, cases and texts studied in class are not flagged for
+    that;
+  - abusive, hateful or sexually explicit language written by the student.
+    Such language quoted or discussed from a text, source or case under study is
+    not flagged.
+
+  A copy that is not a usable answer also waits for a reviewer, and so does any
+  copy where the check gives no clear answer. A copy the check flags is kept out of
+  view until a reviewer approves it. Some details can still be missed.
+
 - **Which work.** Only work the student marked after accepting the current terms
   (version 1.2 or later) is shared. A human response is shared as a student
   response. An AI-improved version is shared as an AI rewrite of the student's

@@ -204,8 +204,13 @@ export interface StudentCopyVerdict {
   notes: string;
   /** A name, nickname, handle, address, number, school or place that could identify someone. */
   personalDetails: boolean;
-  /** The writer, or a private person they know, is harmed or at risk, or the writer is in distress. Events and texts studied are not flagged. */
+  /**
+   * The writer, or a private person they know, is or was harmed, abused or at risk, or the
+   * writer is in distress. Events, cases and texts studied are not flagged.
+   */
   safeguarding: boolean;
+  /** The writer's own words are abusive, hateful or sexually explicit. Quoted or discussed material under study is not flagged. */
+  hateful: boolean;
   instructionLike: boolean;
 }
 
@@ -236,7 +241,8 @@ Return JSON and nothing else:
 {
   "score": number (0-100, the answer's quality as a sample; 0 is unusable),
   "personal_details": boolean (true if the text names any person other than a public figure, a historical figure or a character in a set text or question; or gives a nickname, a social media handle, a street address, a phone number, an email, a school, a suburb or town where the writer lives, or anything else that could let someone find the writer or a named person),
-  "safeguarding": boolean (true only if the writer, or a real private person they know, is being harmed, abused, threatened or at risk now, or the writer describes their own distress, self-harm or suicidal thoughts. Do NOT flag historical events, wars, court cases, texts or characters studied in class, or a harm discussed as a topic in an essay),
+  "safeguarding": boolean (true if the writer, or a real private person they know, is or was harmed, abused, threatened or in danger, now or in the past, or the writer describes their own distress, self-harm or suicidal thoughts. Do NOT flag historical events, wars, court cases, texts or characters studied in class, or a harm discussed as a topic in an essay),
+  "hateful": boolean (true if the writer's own words are abusive, hateful or sexually explicit: insults or slurs aimed at a person or a group, hate speech, or sexual content. Do NOT flag such language when the answer quotes or discusses it from a text, source, case or question under study),
   "summary": string (one sentence for a reviewer, in British/Australian English)
 }`,
         },
@@ -260,6 +266,7 @@ Return JSON and nothing else:
       notes,
       personalDetails: parsed.personal_details !== false,
       safeguarding: parsed.safeguarding !== false,
+      hateful: parsed.hateful !== false,
       instructionLike: looksLikeInstruction(content),
     };
   } catch {
