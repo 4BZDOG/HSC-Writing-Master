@@ -308,6 +308,7 @@ export const shareStudentWork = async (
     answer: redacted,
     source: body.kind === 'response' ? 'USER' : 'AI',
     derived_from_student: body.kind === 'improved',
+    student_copy: true,
     feedback: null,
     quick_tip: null,
     status: 'pending',

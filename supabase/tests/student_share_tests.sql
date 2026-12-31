@@ -70,14 +70,14 @@ insert into public.prompts (id, dot_point_id, question, status)
 
 -- Three library copies with no author on the row, as the server writes them.
 -- Bands are at or under the free band cap (3), so a free student can read them.
-insert into public.sample_answers (id, prompt_id, band, mark, answer, source, status, created_by)
+insert into public.sample_answers (id, prompt_id, band, mark, answer, source, status, created_by, student_copy)
   values
     ('00000000-0000-0000-0000-0000000000e6', '00000000-0000-0000-0000-0000000000e5',
-     3, 20, 'Student A marked response', 'USER', 'approved', null),
+     3, 20, 'Student A marked response', 'USER', 'approved', null, true),
     ('00000000-0000-0000-0000-0000000000e7', '00000000-0000-0000-0000-0000000000e5',
-     3, 21, 'Student B improved response', 'AI', 'approved', null),
+     3, 21, 'Student B improved response', 'AI', 'approved', null, true),
     ('00000000-0000-0000-0000-0000000000e8', '00000000-0000-0000-0000-0000000000e5',
-     2, 15, 'Student C marked response', 'USER', 'approved', null)
+     2, 15, 'Student C marked response', 'USER', 'approved', null, true)
   on conflict (id) do nothing;
 
 insert into public.student_shares (user_id, prompt_id, kind, sample_answer_id) values

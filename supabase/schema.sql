@@ -6593,6 +6593,11 @@ alter table public.profiles
 alter table public.sample_answers
   add column if not exists derived_from_student boolean not null default false;
 
+-- True on a library sample that is a copy of a student's work (written by the
+-- endpoint, with created_by null). The reading rule below keys off this column.
+alter table public.sample_answers
+  add column if not exists student_copy boolean not null default false;
+
 create table if not exists public.student_shares (
   user_id          uuid not null references public.profiles (id) on delete cascade,
   prompt_id        uuid not null references public.prompts (id) on delete cascade,
@@ -6681,27 +6686,16 @@ create trigger trg_profiles_under_15_stops_sharing
   before update of sharing_under_15 on public.profiles
   for each row execute function public.under_15_stops_sharing();
 
--- True when a library sample is a student's shared copy that has not been removed.
--- Security definer, so the policy below can ask it without the student-share
--- table's own row rules getting in the way.
-create or replace function public.is_student_copy(p_id uuid)
-returns boolean language sql stable security definer set search_path = public as $$
-  select exists (
-    select 1 from public.student_shares s
-     where s.sample_answer_id = p_id
-       and s.revoked_at is null);
-$$;
-revoke execute on function public.is_student_copy(uuid) from public;
-grant execute on function public.is_student_copy(uuid) to anon, authenticated;
-
 -- Who can read a student's copy. A restrictive policy is combined with the
 -- existing read policy, so it can only remove access: pending and rejected copies
--- go to admins, and approved copies need a signed-in session.
+-- go to admins, and approved copies need a signed-in session. It reads the
+-- student_copy column, not a function, so the anonymous role needs no execute
+-- rights for it.
 drop policy if exists student_copies_visibility on public.sample_answers;
 create policy student_copies_visibility on public.sample_answers
   as restrictive for select
   using (
-    not public.is_student_copy(id)
+    not student_copy
     or public.is_admin()
     or (auth.uid() is not null and status = 'approved')
   );
