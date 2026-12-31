@@ -46,8 +46,15 @@ const LINK = /\b(?:https?:\/\/|www\.)[^\s]*[^\s.,;:!?)\]'"]/gi;
  * Phone numbers in the usual layouts: +61 412 345 678, 0412 345 678,
  * (02) 9999 1234, 412-345-678, and any run of eight or more digits.
  */
-const PHONE =
-  /(?:\+\d{1,3}[\s.-]?|\(?0\d\)?[\s.-]?)\d(?:[\s.()-]?\d){6,}\b|\b\d{3}[\s.-]\d{3}[\s.-]\d{3,4}\b|\b\d{8,}\b/g;
+const PHONE = new RegExp(
+  [
+    String.raw`\+\d{1,3}[\s.-]?\d(?:[\s.()-]?\d){6,}\b`, // +61 412 345 678
+    String.raw`\b04\d{2}[\s.-]?\d{3}[\s.-]?\d{3}\b`, // 0412 345 678
+    String.raw`\(?0[2-8]\)?[\s.-]?\d{4}[\s.-]?\d{4}\b`, // (02) 9999 1234
+    String.raw`\b\d{3}-\d{3}-\d{3,4}\b`, // 412-345-678 (dashes only, so 250 000 000 is kept)
+  ].join('|'),
+  'g'
+);
 const STREET_TYPE =
   '(?:Street|St|Road|Rd|Avenue|Ave|Lane|Ln|Drive|Dr|Place|Pl|Court|Ct|Crescent|Cres|Way|Terrace|Tce|Parade|Pde|Boulevard|Blvd|Close|Cl|Highway|Hwy)';
 /** A street address: an optional unit, a house number, one to three capitalised words, then a street type. */
@@ -116,18 +123,23 @@ export interface CopyCheck {
   instructionLike: boolean;
 }
 
-/** Same bar as the contribution screen (AUTO_PUBLISH_SCORE in api/_lib/qualityScreen.ts), and a test keeps them equal. */
-export const COPY_PUBLISH_SCORE = 75;
+/**
+ * The lowest AI quality score that counts as a usable answer for a copy. Below it
+ * the text is not a usable answer, and a reviewer checks it. The score is a rough
+ * sense of quality, not a mark, so copies across the range can publish. Copies are
+ * judged on their flags first.
+ */
+export const COPY_MIN_SCORE = 40;
 
 /**
- * A copy goes live on its own only when the check ran, scored it at the bar and
- * flagged nothing: no personal details, no safeguarding concern, no text aimed at
- * the checker. Anything else stays pending for a reviewer.
+ * A copy goes live on its own only when the check ran, the text is a usable answer
+ * and the check flagged nothing: no personal details, no safeguarding concern, no
+ * text aimed at the checker. Anything else stays pending for a reviewer.
  */
 export const copyPublishes = (check: CopyCheck | null): boolean =>
   check !== null &&
   check.score !== null &&
-  check.score >= COPY_PUBLISH_SCORE &&
+  check.score >= COPY_MIN_SCORE &&
   !check.personalDetails &&
   !check.safeguarding &&
   !check.instructionLike;

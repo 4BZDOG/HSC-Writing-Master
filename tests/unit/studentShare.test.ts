@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  COPY_PUBLISH_SCORE,
+  COPY_MIN_SCORE,
   SHARING_NOTICE_VERSION,
   copyPublishes,
   nameParts,
@@ -9,7 +9,6 @@ import {
   versionAtLeast,
   type ShareFacts,
 } from '../../api/_lib/studentShare';
-import { AUTO_PUBLISH_SCORE } from '../../api/_lib/qualityScreen';
 import { AGREEMENT_VERSION } from '../../data/agreementVersion';
 import { AGREEMENT_CHANGELOG } from '../../data/legalContent';
 
@@ -185,11 +184,7 @@ describe('under 15 and the copy rule', () => {
     expect(shareRefusal(facts({ under15: true }))).toBe('under-15');
   });
 
-  it('keeps the copy rule at the same bar as the contribution screen', () => {
-    expect(COPY_PUBLISH_SCORE).toBe(AUTO_PUBLISH_SCORE);
-  });
-
-  it('publishes a copy only when the check ran, scored it and flagged nothing', () => {
+  it('publishes mid-range and strong copies, judged on their flags', () => {
     const clean = {
       score: 80,
       personalDetails: false,
@@ -197,9 +192,20 @@ describe('under 15 and the copy rule', () => {
       instructionLike: false,
     };
     expect(copyPublishes(clean)).toBe(true);
+    expect(copyPublishes({ ...clean, score: COPY_MIN_SCORE })).toBe(true);
+    expect(copyPublishes({ ...clean, score: 55 })).toBe(true);
+  });
+
+  it('holds back only text that is not a usable answer, or has no check result', () => {
+    const clean = {
+      score: 80,
+      personalDetails: false,
+      safeguarding: false,
+      instructionLike: false,
+    };
     expect(copyPublishes(null)).toBe(false);
     expect(copyPublishes({ ...clean, score: null })).toBe(false);
-    expect(copyPublishes({ ...clean, score: COPY_PUBLISH_SCORE - 1 })).toBe(false);
+    expect(copyPublishes({ ...clean, score: COPY_MIN_SCORE - 1 })).toBe(false);
     expect(copyPublishes({ ...clean, personalDetails: true })).toBe(false);
     expect(copyPublishes({ ...clean, safeguarding: true })).toBe(false);
     expect(copyPublishes({ ...clean, instructionLike: true })).toBe(false);
@@ -222,6 +228,16 @@ describe('redaction of the details the pattern rules can see', () => {
     expect(redactPersonalDetails('Find me @sam_99 or insta: sam.jones', none).text).toBe(
       'Find me [handle] or [handle]'
     );
+  });
+  it('removes a mobile written 0412 345 678, and a landline in brackets', () => {
+    expect(redactPersonalDetails('Ring 0412 345 678 or (02) 9999 1234.', none).text).toBe(
+      'Ring [phone] or [phone].'
+    );
+  });
+  it('keeps large sums and long numbers that are not phone numbers', () => {
+    expect(
+      redactPersonalDetails('It cost 250 000 000 dollars, or 20000000 units.', none).text
+    ).toBe('It cost 250 000 000 dollars, or 20000000 units.');
   });
   it('leaves ordinary numbers and years alone', () => {
     expect(redactPersonalDetails('In 1914, 3 nations rose, 60 per cent did.', none).text).toBe(

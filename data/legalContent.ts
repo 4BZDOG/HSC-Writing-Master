@@ -58,7 +58,7 @@ export const AGREEMENT_CHANGELOG: AgreementChange[] = [
     version: '1.2',
     date: '2026-12-29',
     summary: [
-      'Sharing is off until you say yes. If you say yes, copies of your marked responses, and of their AI-improved versions, can be read by signed-in people using the app. Students under 15 are not offered sharing.',
+      'Sharing is off until you say yes, and it is for students aged 15 and over. If you say yes, each answer you mark after that is shared automatically, with its AI-improved version. Signed-in people using the app can read the copies.',
       'We remove your name, school, email address, phone numbers, links, street addresses and social media handles from each copy. A copy the check flags waits for a reviewer. Some details can still be missed.',
       'You can switch sharing off in your profile at any time, and switching it off deletes the copies you shared. Saying no changes nothing else. Only work you marked after accepting this version is shared.',
     ],
@@ -192,7 +192,7 @@ const STUDENT_CHARTER: Charter = {
     {
       icon: 'lock',
       title: 'Keep personal details out of your answers',
-      body: 'Your writing is sent to an AI provider to be marked. Answer the question — do not put your address, phone number, or anything about someone else in the box. If you choose to share your answers (from age 15, and only if you say yes), copies go to the shared library, so check your answer first. Sharing is off until you say yes.',
+      body: 'Your writing is sent to an AI provider to be marked. Answer the question — do not put your address, phone number, or anything about someone else in the box. If you choose to share your answers (from age 15, and only if you say yes), each answer you mark is shared automatically, so check your answer before you mark it. Sharing is off until you say yes.',
     },
     {
       icon: 'flag',
@@ -403,7 +403,7 @@ const buildTermsOfUse = (): LegalDocument => ({
         'Your written responses remain yours. We do not claim ownership of anything you write, and we do not sell it.',
         'You grant us the licence we need to run the service: to store your work, to send it to our AI providers to be marked, and to show it back to you (and, where your school has set this up, to your teacher).',
         'Questions you write or generate in the app are sent to the shared library as you work, for use by other schools using the app. A sample answer is sent when a teacher or admin writes it. An automated check publishes a copy once it finds the copy clear and free of personal details, and does not publish text written to influence that check; otherwise a reviewer checks it first. Only add material you have the right to share. You can ask for a contribution of yours to be withdrawn.',
-        'Sharing is off unless you say yes. If you say yes, we publish anonymised copies of your marked human responses, and of their AI-improved versions, as sample answers that signed-in people using the app can read, within the usual band limits. Students under 15 are not offered sharing. We remove your name, school, email address, phone numbers, links, street addresses and social media handles from each copy, and check each copy for other personal details and for signs that someone is at risk. A copy the check flags waits for a reviewer. Some details can still be missed, so read your answer over before you say yes. Saying no changes nothing else. Switching sharing off deletes the copies you shared. Only work you marked after you accepted this version of the agreement is shared. Work you have not shared is seen only by you, and by your class teachers and admins as section 4 describes.',
+        'Sharing is off unless you say yes, and it is for students aged 15 and over. If you say yes, each answer you mark after that is shared automatically: your marked human response, and its AI-improved version, become anonymised sample answers that signed-in people using the app can read, within the usual band limits. We remove your name, school, email address, phone numbers, links, street addresses and social media handles from each copy, and check each copy for other personal details and for signs that someone is at risk. A copy the check flags waits for a reviewer, and so does a copy that is not a usable answer. Some details can still be missed, so read your answer over before you mark it. We may also use patterns in shared answers, such as common mistakes, to write new sample answers. Saying no changes nothing else. Switching sharing off deletes the copies you shared. Only work you marked after you accepted this version of the agreement is shared. Work you have not shared is seen only by you, and by your class teachers and admins as section 4 describes.',
         'Curriculum content in the app is either syllabus material used for teaching, or AI-generated, or contributed by teachers. We make no claim over NESA syllabus outcomes, which remain the property of NESA.',
       ],
     },
@@ -453,7 +453,7 @@ const buildPrivacyNotice = (): LegalDocument => ({
       heading: '1. The short version',
       body: [
         'We collect what the app needs to mark your work, remember your progress, and stop one person using up everyone’s AI allowance. We do not sell personal information, and we do not use student writing for advertising.',
-        'Sharing is off unless you say yes. From age 15, you can choose to share anonymised copies of your marked responses with signed-in people using the app. You can switch it off in your profile at any time, and switching it off deletes the copies you shared.',
+        'Sharing is off unless you say yes. From age 15, you can choose to share anonymised copies of your marked responses with signed-in people using the app. Once you say yes, each answer you mark is shared automatically. You can switch it off in your profile at any time, and switching it off deletes the copies you shared.',
         'Most of your work lives in your own browser. Server storage only comes into it when your deployment uses an account backend — and even then, the amount we hold is small.',
       ],
     },

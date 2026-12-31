@@ -1,9 +1,5 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
-import {
-  answerSharingQuestion,
-  fetchSharingState,
-  type SharingState,
-} from '../services/studentSharingService';
+import { answerSharingQuestion, fetchSharingState } from '../services/studentSharingService';
 
 /** Remembered for this browser session only: "Not now" is not asked again until a new session. */
 export const SHARING_ASK_DISMISSED_KEY = 'hsc.studentSharingAskDismissed';
@@ -60,9 +56,15 @@ export const StudentSharingQuestion: React.FC<QuestionProps> = ({ onAnswered, on
           </p>
           <p className="mt-2 text-sm leading-relaxed text-secondary">
             You can help by sharing your marked answers and their AI-improved versions. Signed-in
-            people using Band 6 can read them. We take out your account name, email address, phone
-            numbers and links, and check for other personal details. We can miss some, so read your
-            answer over first.
+            people using Band 6 can read them. Sharing is for students aged 15 and over. We take out
+            your account name, email address, phone numbers, links, street addresses and social
+            media handles, and check for other personal details. We can miss some. If you say yes,
+            each answer you mark after that is shared automatically, so read it over before you mark
+            it.
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-secondary">
+            We may also use patterns in shared answers, such as common mistakes, to write new sample
+            answers.
           </p>
           <p className="mt-2 text-sm leading-relaxed text-secondary">
             It's up to you, and nothing else changes if you say no. You can turn sharing off in your
@@ -132,23 +134,13 @@ export const StudentSharingQuestion: React.FC<QuestionProps> = ({ onAnswered, on
 
 /**
  * Asks the question once, after a marked answer closes. `hasResult` is true while
- * the marked result is open. Shown only to students who have not answered yet,
- * and not after "Not now" in this session.
+ * the marked result is open. The answer is read again each time, so a yes given
+ * in the profile, or a question answered a moment ago, is not asked again. "Not
+ * now" holds for the rest of this browser session.
  */
 export const StudentSharingAfterMarking: React.FC<{ hasResult: boolean }> = ({ hasResult }) => {
-  const [state, setState] = useState<SharingState | null>(null);
   const [due, setDue] = useState(false);
   const wasMarked = useRef(false);
-
-  useEffect(() => {
-    let live = true;
-    void fetchSharingState().then((value) => {
-      if (live) setState(value);
-    });
-    return () => {
-      live = false;
-    };
-  }, []);
 
   useEffect(() => {
     if (hasResult) {
@@ -157,11 +149,17 @@ export const StudentSharingAfterMarking: React.FC<{ hasResult: boolean }> = ({ h
     }
     if (!wasMarked.current) return;
     wasMarked.current = false;
-    const dismissed = window.sessionStorage.getItem(SHARING_ASK_DISMISSED_KEY) === '1';
-    if (!dismissed) setDue(true);
+    if (window.sessionStorage.getItem(SHARING_ASK_DISMISSED_KEY) === '1') return;
+    let live = true;
+    void fetchSharingState().then((value) => {
+      if (live && value?.student && value.askedAt === null) setDue(true);
+    });
+    return () => {
+      live = false;
+    };
   }, [hasResult]);
 
-  if (!due || !state || !state.student || state.askedAt !== null) return null;
+  if (!due) return null;
 
   return (
     <div className="fixed bottom-4 right-4 z-40 w-[min(26rem,calc(100vw-2rem))]">

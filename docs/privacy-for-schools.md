@@ -31,7 +31,8 @@ the Department's Information Security and third-party app assessment process).
 - **Sharing:** **off unless the student says yes.** From age 15, a student can
   choose to share anonymised copies of their marked responses, and of their
   AI-improved versions, as sample answers that signed-in people using the app can
-  read. Students under 15 are not offered sharing. No name, school, email
+  read. Students under 15 are not offered sharing. Once a student says yes, each
+  marked answer is shared automatically. No name, school, email
   address, phone number, link or social media handle goes with them. A student can
   switch sharing off in their profile, and doing so deletes their copies. See
   [Shared copies of student work](#shared-copies-of-student-work).
@@ -147,7 +148,8 @@ student work.** It exists for evaluating the app with test content.
 Sharing is off until a student says yes. A student who says they are under 15 is
 not offered it. From age 15, a student can choose to have their marked responses,
 and the AI-improved versions of them, shared with other users of the app as
-anonymised sample answers.
+anonymised sample answers. Once a student says yes, each answer they mark is shared
+automatically, so the student is told to read it over before marking.
 
 - **Who can read a copy.** Signed-in people using the app can read an approved
   copy, within the same band limits as other sample answers. Anonymous visitors
@@ -159,14 +161,18 @@ anonymised sample answers.
   identifier. Names of other people in the writing are not known in advance, so
   they are caught by the AI check, not by the removal.
 - **What is checked.** The AI check reads each copy after that removal, for
-  personal details (including names of other people), and for signs that someone
-  is harmed, abused or in distress. A copy it flags is kept out of view until a
-  reviewer approves it. Some details can still be missed.
+  personal details (including names of other people), and for harm to the student,
+  or to a private person they know, or distress. Events, cases and texts studied
+  in class are not flagged for that. A copy that is not a usable answer also waits
+  for a reviewer. A copy the check flags is kept out of view until a reviewer
+  approves it. Some details can still be missed.
 - **Which work.** Only work the student marked after accepting the current terms
   (version 1.2 or later) is shared. A human response is shared as a student
   response. An AI-improved version is shared as an AI rewrite of the student's
   work. Each student has one copy of each kind for each question, and a new
   marking replaces it.
+- **Patterns.** The terms say that patterns in shared answers, such as common
+  mistakes, may be used to write new sample answers. That is not built yet.
 - **Saying no.** Saying no changes nothing else in the app.
 - **Switching it off.** A student can switch sharing off in their profile. The
   copies they shared are deleted straight away, with their links, and no new ones
