@@ -275,7 +275,8 @@ import {
 // 2.176.0: Two Literary Worlds practice questions for English Extension 1.
 // 2.177.0: Two source-based Constructing History questions for History Extension.
 // 2.178.0: Two History Extension questions on causal certainty and digitisation.
-export const DATA_VERSION = '2.178.0';
+// 2.179.0: Six History Extension questions covering the remaining Constructing History past-paper gaps.
+export const DATA_VERSION = '2.179.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
