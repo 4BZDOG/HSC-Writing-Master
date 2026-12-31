@@ -276,7 +276,8 @@ import {
 // 2.177.0: Two source-based Constructing History questions for History Extension.
 // 2.178.0: Two History Extension questions on causal certainty and digitisation.
 // 2.179.0: Six History Extension questions covering the remaining Constructing History past-paper gaps.
-export const DATA_VERSION = '2.179.0';
+// 2.180.0: Two History Extension exam-transfer questions and a causal wording fix.
+export const DATA_VERSION = '2.180.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
