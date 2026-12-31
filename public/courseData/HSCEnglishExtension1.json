@@ -249,6 +249,60 @@
                     "hscQuestionNumber": "2",
                     "hscSection": "Section II — Electives (25 marks). Allow about 1 hour for this section.",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ee1-practice-01",
+                    "question": "Evaluate how the two extracts invite readers to question whose account of a place deserves to be trusted. Develop a comparative argument that considers different readings of the extracts.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "Two original extracts for this practice question\n\n**Text A — The Night Count (fictional notice and annotation)**\n\nPORT REGISTER, 14 AUGUST  \nNight landings: six.  \nPersons received: forty-three.  \nItems without a declared owner: one.\n\nAt the foot of the page, in smaller type: For continuity of the series, persons arriving after the second bell are to be entered on the following day. The second bell is to be taken as having sounded at midnight, including on nights when it cannot be heard.\n\nIn the margin, in pencil: I heard it tonight. The child was still on the ladder. I had hold of her coat. If I put her down for tomorrow, what am I to put down for the woman who passed her up?\n\nA green stamp covers part of the pencil line: ENTRY COMPLETE.\n\n**Text B — The Spare Room (fictional prose)**\n\nMy aunt never said our room was small. She said it went as far as the wardrobe. In winter she pulled the wardrobe away from the wall and the room went a little farther. That was where she kept the chair for visitors, folded flat against the plaster.\n\nThe man who came to measure the flat asked how many people lived there. My aunt said three. I counted four, because I included the woman who came straight from the hospital on Thursdays and slept in the chair until the buses started. The man looked around for another bed.\n\n‘She doesn’t live here,’ my aunt said.\n\nWhen he left, she asked me to hold the tape while she pushed the wardrobe back. She wanted to know how wide the gap would be if we left it open all week. I said I didn’t know where to start measuring. She gave me her end of the tape.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a perceptive comparative evaluation of how the extracts construct authority. Uses precise evidence to examine form and language, and weighs plausible alternative readings.\n16-20 marks: Develops a coherent comparative evaluation supported by detailed references to both extracts. Considers a plausible alternative reading.\n11-15 marks: Explains how both extracts represent authority, with relevant textual evidence and some comparison.\n6-10 marks: Describes relevant features of one or both extracts and makes a basic connection to trust or authority.\n1-5 marks: Offers a limited relevant observation about an extract or the question.",
+                    "keywords": [
+                      "textual authority",
+                      "narrative voice",
+                      "form",
+                      "perspective",
+                      "belonging"
+                    ],
+                    "linkedOutcomes": [
+                      "EE1-12-01",
+                      "EE1-12-02",
+                      "EE1-12-03"
+                    ],
+                    "markerNotes": [
+                      "Assess how the response weighs competing readings. Students may credit official measurement for its practical uses while examining what it cannot register.",
+                      "Accept different readings of the woman's status and the aunt’s answer when grounded in the prose. No external texts are required."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the personal accounts as complete or automatically reliable.",
+                      "Listing differences in form without evaluating how they position readers."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ee1-practice-01-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The register in ‘The Night Count’ and the family’s account of the spare room both answer questions that have already been framed by someone with a particular use for the answer. The register needs to know when arrivals count and the visitor to the flat wants to know how many people live there. The apparent precision of their answers is possible because other questions are left out. Both extracts make the reader aware of that process by placing incompatible accounts close together. The register displays the exclusion on its own surface, while the prose lets the reader experience the effort of deciding where to begin a measurement. The personal voices in each piece expose the limitations of official categories and bring limitations of their own.\n\n‘The Night Count’ initially offers a readable picture of the port through verbless categories and exact totals. The labels put movements, people and possessions into a sequence that another clerk could recognise on another day. That repeatability is part of the register’s claim to authority. It would be hard to plan for arrivals over time if every person entering the figures used a different cutoff. The appeal to the ‘continuity of the series’ can therefore be read as a reasonable explanation of how the figures are made comparable. But the instruction that the bell is ‘to be taken as having sounded’ detaches the administrative day from any sound a person could hear. A reader who imagined the figures to be a direct account of the night has to reconsider them as the result of a convention.\n\nThe pencil annotation moves from that convention to a physical encounter. ‘I heard it tonight’ answers the printed qualification in the register’s own terms, then ‘I had hold of her coat’ introduces an action the columns cannot describe. The child is still on the ladder, so placing her on one side of midnight means selecting a moment from an unfinished process. The final question about the woman makes the selection consequential. The clerk can move the child into the next day’s total but has no obvious place to record the relationship between the two people. Even so, the note cannot tell us whether the woman intended to follow. Its first-person authority comes from proximity to the ladder and is confined to the writer’s position there.\n\nThe stamp makes that dispute visible as a feature of the page. ‘ENTRY COMPLETE’ claims that the task has ended, yet the reader sees it covering part of a question. The pencil has survived enough to show that the entry is incomplete for a different purpose. One can imagine a routine stamp applied without any intention of suppression. Even on that reading, the physical order of stamp over pencil demonstrates which part of the account the institution is prepared to authenticate. The form makes the reader perform a different kind of reading from the clerk, moving between the count and the surviving line.\n\nIn ‘The Spare Room’, the aunt’s description of the room ‘as far as the wardrobe’ measures it by what the family can do there. Moving the wardrobe lets the room go ‘a little farther’ without changing its walls. The phrasing initially sounds like an affectionate family correction to the idea that a room is small. The spare chair then connects that improvised space to the woman who sleeps there after leaving the hospital. By the time the visitor asks for a number, the reader already knows the use that his question might fail to count. The child’s four is persuasive because the narration records a recurring act of hospitality.\n\nThe aunt’s answer of three complicates any easy opposition between official evasion and personal honesty. Her ‘She doesn’t live here’ may acknowledge that the visitor asked about permanent residents. It may also protect an arrangement that depends on privacy. We hear the narrator’s calculation directly and the aunt’s reasons only through her words and actions. The young narrator’s apparent generosity can make four seem the obvious answer, although counting a person as living in a place can have consequences that the narrator does not consider. The third person at the door and the fourth person in the child’s count may need different kinds of accuracy.\n\nBoth texts end by drawing attention to the way an account is made, but they give the reader different roles. The stamp closes the entry while leaving a trace of a suppressed question, so the reader must look past the document’s declared endpoint. The aunt hands her end of the tape to the narrator. A tool associated with the visitor’s measurements becomes a way of discovering whether there is room for the arrangement to continue. The narrator’s admission of not knowing where to start is an invitation to ask what the measure is for. In the register, trust depends on knowing how an institution has separated its categories from what happened on the ladder. In the flat, it depends on recognising that people who share a room can give different truthful accounts of its use. The strongest claim to authority in either extract comes from showing the reader enough of the measuring process to judge what the answer can bear.",
+                        "feedback": "Weighs alternative readings of both accounts and integrates precise evidence about the document and narrative forms.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ee1-practice-01-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Both extracts make the reader question official information by showing what it leaves out. In ‘The Night Count’ the register gives exact numbers for landings and people. This sounds trustworthy because it seems organised. The note at the bottom shows that the counts depend on a rule about when a new day begins. The clerk who writes in the margin hears the bell while helping a child onto the landing. The question about the woman shows that the register cannot include all that was happening. The final stamp says ‘ENTRY COMPLETE’ even though the question has not been answered. Its position over the pencil suggests that the register is treated as more important than the clerk’s memory.\n\nIn ‘The Spare Room’, the narrator counts a woman who sleeps there on Thursdays. The man looks for a bed, while the narrator knows she uses a folding chair. This suggests the man has a different idea of who lives in a room. The aunt says the woman does not live there. Perhaps she means that a regular visitor is different from a resident, or perhaps she wants to avoid explaining the situation. When she gets the narrator to help measure the space, the tape can be used to make room for someone.\n\nBoth texts show that a number can be true for one reason and miss something else. The people who were there can tell us useful details about what has happened.",
+                        "feedback": "Explains both extracts with relevant evidence. Develop the comparison by weighing the usefulness of the official categories and the limits of the personal accounts.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ee1-practice-01-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "The first extract has official numbers and a note that gives more information. The child was still coming up the ladder and the person says there was a woman too. The stamp says the count is complete. In the other one an extra person uses a chair but the aunt says there are three people. The official people do not know everything about the places.",
+                        "feedback": "Identifies relevant differences. Explain how the positioning of the stamp or the limited narrative viewpoint affects what readers trust.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },
@@ -319,6 +373,60 @@
                     "hscYear": 2025,
                     "hscQuestionNumber": "1",
                     "hscSection": "Section I — Common Module: Literary Worlds (25 marks). Allow about 1 hour for this section."
+                  },
+                  {
+                    "id": "prompt-ee1-practice-02",
+                    "question": "Compose a discursive piece that explores how a writer can make readers learn the rules of a literary world through what is left unexplained. Use the extract as a starting point and consider when withholding an explanation can fail.",
+                    "verb": "COMPOSE",
+                    "totalMarks": 25,
+                    "scenario": "Original extract — Unclaimed\n\nAt closing time, Lio returned the umbrellas to the people they belonged to. There was a place on the rack for umbrellas that could go home with anybody, but all afternoon it had been empty.\n\nA woman waited at the counter until the last umbrella was gone. Then she took out a slip of paper and set it down with the writing facing the wood. Lio fetched a dry cloth. He wiped the counter around the slip before he turned it over.\n\n‘You have a week,’ he said.\n\nShe put the slip back in her pocket and stepped into the rain. Lio unlocked the door to the room at the back. He carried the empty rack in first.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a perceptive discursive exploration of inference and withholding. Uses the stimulus purposefully, considers the limits of the technique, and controls voice and structure.\n16-20 marks: Develops a coherent discursive exploration with a clear connection to the stimulus and thoughtful consideration of the technique’s limits.\n11-15 marks: Explores how withholding information affects readers, with a relevant connection to the stimulus and some control of discursive form.\n6-10 marks: Presents a basic view about leaving information unexplained with a limited connection to the stimulus.\n1-5 marks: Offers a limited relevant idea or attempts a discursive response.",
+                    "keywords": [
+                      "discursive writing",
+                      "literary worlds",
+                      "withheld information",
+                      "reader inference"
+                    ],
+                    "linkedOutcomes": [
+                      "EE1-12-01",
+                      "EE1-12-02",
+                      "EE1-12-05",
+                      "EE1-12-06"
+                    ],
+                    "markerNotes": [
+                      "Credit pieces that use anecdotes, experiments in language or readings of texts to explore the issue. Students need not resolve what Lio does or what the slip says.",
+                      "Reward attention to the reader’s experience and to the boundary between productive uncertainty and confusion."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling or continuing the stimulus without developing the discursive question.",
+                      "Praising mystery in general without considering when the reader needs a firmer cue."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ee1-practice-02-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "On my first day at a new school, I was told to leave my lunch bag on the bench. There were two benches. One was covered with lunch bags and the other had a long mark where a wet jacket had been. I walked towards the bags, trying to look as though I had put my lunch there every day for years. Nobody had explained the rule. What made it legible was that enough other people had followed it before me.\n\nI read about Lio’s umbrella rack in much the same way. I understand the first sentence because I have been the person looking for a missing umbrella. The next sentence borrows that understanding and unsettles it. Why have a place for umbrellas ‘that could go home with anybody’? The wording makes the arrangement sound ordinary to Lio. I can imagine a spare umbrella scheme and I can imagine a custom that has rather less to do with keeping dry. What I cannot do is assume that every empty place on the rack means the same thing. Someone has set aside a particular space for sharing, and today nobody has used it.\n\nThat is quite a lot to learn from a space that contains nothing. A less patient version of the story might tell me what led the shopkeeper to set up the rack. I would know sooner whether I was reading about a public convenience or an unusual promise. I might also stop watching how routine actions in this shop differ from the ones I know. The woman waits for the other customers to leave. Lio wipes around her slip of paper before turning it over. The care of that small action makes me suspect there is a proper order to their exchange. I do not need an inventory of the rules to recognise that somebody here knows them.\n\nSometimes I reread the line differently. Lio may be wiping the counter because he does not want the paper to get wet, as anybody might. That possibility is what makes the action persuasive. If he drew a circle around the paper in salt, I would begin looking for the sort of story in which a circle plainly signals ritual. With a dry cloth the scene gives me two plausible reasons to keep watching. The object remains useful in the ordinary world and begins to acquire another use in this one.\n\nThere is a point at which I want help. Suppose the next page takes me into the back room and I encounter four more objects whose uses nobody will explain. If the woman comes back in a week and the writer tells me she has made a terrible mistake, I need to know enough beforehand to feel the danger of her chosen action. I can be surprised by the consequence. I will feel cheated if her risk depended entirely on a rule the writer invented into existence at the moment of punishment. A deadline is a good beginning because I already know what it feels like to run out of time. The story might make that deadline matter by letting me see someone check the clock, refuse an extension or decline to give the same promise to a second person. Any of those actions would give me something to hold when an explanation arrives.\n\nOf course, a reader’s desire for help does not always mean the writer ought to supply it. At a family dinner I once heard a visitor ask why one seat had been left empty. For a moment everyone looked at the person who would have been least able to answer. Someone began serving the potatoes. If I write that dinner, I can tell a reader who sat there last year. I can also allow the silence to do a more difficult job. It can show that everyone has noticed the empty seat and that nobody agrees on who gets to talk about it. An immediate explanation might grant the reader a kind of access the characters are deliberately withholding from one another.\n\nI keep returning to the last sentence of the extract. Lio carries the empty rack in first. The word ‘first’ promises there will be a next action even though the piece ends before I see it. The rack I understood at the beginning is now a thing whose movement I attend to, as though it might tell me what happens in that room. Lio does not speak for the writer, and I would be wary of a reading that treats every word he says as a lesson in literary technique. But the piece has taught me to watch what he does with things he could have left alone. When I look back at the first sentence, returning an umbrella to the person it belongs to seems a much stranger certainty than it did before. What I want from an unexplained world is enough of that altered attention to make me notice where I am standing, even if I still cannot tell which door will open next.",
+                        "feedback": "Moves between close reading, ordinary analogies and a counterexample. Develops a sustained distinction between useful cues and information withheld until too late.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-ee1-practice-02-s2",
+                        "source": "AI",
+                        "mark": 14,
+                        "answer": "Sometimes a story is more interesting when the author does not stop to tell us how everything works. In ‘Unclaimed’, I understand that Lio is looking after umbrellas, but I do not understand why some of them can go home with anyone. I want to read on because the place has something unfamiliar in it. Lio is used to this, so I have to work out what he thinks is normal.\n\nI think it is like coming into a room where a game has already started. If I watch and see the same thing happen twice, I might begin to understand what the other players are doing. When the woman puts down a slip of paper, Lio wipes around it. He says she has a week. These might be clues and I would look to see what happens if a different customer brings another slip.\n\nBut if nothing makes sense, I stop trying. The writer needs to tell me enough to understand what could go wrong. I do not think I need to know what the slip says straight away. I would need to see why the woman might be worried about returning late. Then there is a reason to care about the rule when I find out what it is.",
+                        "feedback": "Uses the extract and a relevant analogy to explore the idea. Develop a more sustained voice and consider an example where leaving information unexplained is especially valuable.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-ee1-practice-02-s3",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The umbrellas make me curious. Lio gives the woman a week but you do not know why. Writers can leave parts out to get people to keep reading. Sometimes they leave out too much and then the reader gets confused. I would put some clues in the story.",
+                        "feedback": "Gives a relevant view. Use a specific action from the extract to explain what a reader can infer before any rule is stated.",
+                        "band": 3
+                      }
+                    ]
                   }
                 ]
               },

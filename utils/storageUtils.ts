@@ -272,7 +272,8 @@ import {
 // 2.173.0: Recent English, science, economics and geography question edits checked, and five over-long samples trimmed.
 // 2.174.0: 108 Year 11 Geography written questions for 54 tools and skills dot points that had none. AI-written.
 // 2.175.0: 418 Year 11 Modern History questions for 209 dot points that had none. AI-written.
-export const DATA_VERSION = '2.175.0';
+// 2.176.0: Two Literary Worlds practice questions for English Extension 1.
+export const DATA_VERSION = '2.176.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
