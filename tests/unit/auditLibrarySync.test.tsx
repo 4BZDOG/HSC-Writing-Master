@@ -189,3 +189,25 @@ describe('Content Audit Studio — sync repairs to the shared library', () => {
     );
   }, 30000);
 });
+
+it('queues imported practice for review without automatically sending it', async () => {
+  vi.clearAllMocks();
+  render(
+    <ContentAuditModal
+      isOpen
+      onClose={vi.fn()}
+      courses={fixture}
+      updateCourses={vi.fn()}
+      showToast={vi.fn()}
+    />
+  );
+  fireEvent.click(screen.getByLabelText('Select Sync Course'));
+  fireEvent.click(moreItem('Import JSON…'));
+  const edited = structuredClone(fixture);
+  edited[0].topics[0].subTopics[0].dotPoints[0].prompts[0].question = 'Explain a change.';
+  const file = new File([JSON.stringify(edited)], 'review.json', { type: 'application/json' });
+  fireEvent.change(document.querySelector('input[type="file"]')!, { target: { files: [file] } });
+  fireEvent.click(await screen.findByRole('button', { name: 'Merge 1 topic' }));
+  expect(screen.getByRole('button', { name: /sync to library \(1\)/i })).toBeTruthy();
+  expect(contributionService.savePromptContribution).not.toHaveBeenCalled();
+});

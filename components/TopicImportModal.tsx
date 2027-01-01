@@ -7,6 +7,8 @@ import {
   findMatchingTopic,
 } from '../utils/dataManagerUtils';
 import { parseJsonWithRepair } from '../utils/jsonRepair';
+import { reviewQuestion } from '../utils/auditExportPayload';
+import { prepareAuditImport } from '../utils/auditImportPayload';
 import FileDropzone from './dataManager/FileDropzone';
 import {
   X,
@@ -47,6 +49,9 @@ interface TopicImportModalProps {
   onClose: () => void;
   onImport: (topic: Topic) => void;
   courseName: string;
+  /** Studio only. Course exports are merged into their original course in one update. */
+  courseId?: string;
+  onImportTopics?: (topics: Topic[]) => void;
   /**
    * Topics already in the destination course. Used only to preview whether
    * the import will merge into one of them or create a new topic — the
@@ -92,11 +97,14 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
   isOpen,
   onClose,
   onImport,
+  onImportTopics,
+  courseId,
   courseName,
   existingTopics = [],
 }) => {
   const [step, setStep] = useState<'upload' | 'preview'>('upload');
   const [importedTopic, setImportedTopic] = useState<Topic | null>(null);
+  const [courseTopics, setCourseTopics] = useState<Topic[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [fileName, setFileName] = useState<string | null>(null);
   const [validationReport, setValidationReport] = useState<DataValidationResult | null>(null);
@@ -118,6 +126,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
   const resetState = () => {
     setStep('upload');
     setImportedTopic(null);
+    setCourseTopics([]);
     setError(null);
     setFileName(null);
     setValidationReport(null);
@@ -154,19 +163,24 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
         return;
       }
 
-      const analysis = analyzeAndSanitizeImportData(parsed.data);
+      const allowCourse = !!(onImportTopics && courseId);
+      const analysis = analyzeAndSanitizeImportData(
+        allowCourse
+          ? prepareAuditImport(parsed.data, courseId, courseName, existingTopics)
+          : parsed.data
+      );
 
-      let validatedTopic: Topic | null = null;
+      let topics: Topic[] = [];
       if (analysis.type === 'topic' && !analysis.error) {
-        validatedTopic = analysis.data as Topic;
+        topics = [analysis.data as Topic];
       } else if (analysis.type === 'courses' && !analysis.error) {
         const asCourses = analysis.data as Course[];
-        if (asCourses.length === 1 && asCourses[0].topics.length === 1) {
-          validatedTopic = asCourses[0].topics[0];
+        if (asCourses.length === 1 && (allowCourse || asCourses[0].topics.length === 1)) {
+          topics = asCourses[0].topics;
         }
       }
 
-      if (!validatedTopic) {
+      if (!topics.length) {
         setError(
           analysis.error ||
             'This file does not contain exactly one topic. Choose a file with one topic in it.'
@@ -178,7 +192,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
         id: 'temp-course',
         name: 'Import Preview',
         outcomes: [],
-        topics: [validatedTopic],
+        topics,
       };
       const report = generateValidationReport([tempCourseWrapper]);
 
@@ -190,11 +204,24 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
         return;
       }
 
-      setImportedTopic(validatedTopic);
+      if (allowCourse && analysis.type === 'courses') {
+        // Never import local drafts, student answers, reports or sync state from a review file.
+        for (const topic of topics) {
+          for (const sub of topic.subTopics) {
+            for (const point of sub.dotPoints) point.prompts = point.prompts.map(reviewQuestion);
+          }
+        }
+        setCourseTopics(topics);
+      } else {
+        setImportedTopic(topics[0]);
+        setExpandedSubTopics(new Set(topics[0].subTopics.map((_, i) => i)));
+      }
       setValidationReport(report);
       setJsonRepaired(parsed.repaired);
-      setExpandedSubTopics(new Set(validatedTopic.subTopics.map((_, i) => i)));
       setStep('preview');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not read the course file.');
+      setFileName(null);
     } finally {
       setIsAnalysing(false);
     }
@@ -337,7 +364,10 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
   }, [importedTopic]);
 
   const handleConfirmImport = () => {
-    if (effectiveTopic) {
+    if (courseTopics.length && onImportTopics) {
+      onImportTopics(courseTopics);
+      handleClose();
+    } else if (effectiveTopic) {
       let finalTopic = effectiveTopic;
 
       if (markAsPastHSC) {
@@ -384,7 +414,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
           <div className="min-w-0 flex-1">
             <p className={CREATOR_KICKER}>Into "{courseName}"</p>
             <h2 id="topic-import-title" className={CREATOR_TITLE}>
-              Import a topic
+              {onImportTopics ? 'Import a topic or course selection' : 'Import a topic'}
             </h2>
           </div>
           <button type="button" onClick={handleClose} aria-label="Close" className={CREATOR_CLOSE}>
@@ -396,7 +426,9 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
           {step === 'upload' && (
             <>
               <p className="text-sm text-[rgb(var(--color-text-secondary))]">
-                Choose one topic JSON file to add to this course.
+                {onImportTopics
+                  ? 'Choose a JSON export from this course or a single topic file.'
+                  : 'Choose one topic JSON file to add to this course.'}
               </p>
               <FileDropzone onFileDrop={handleFileDrop} />
               {isAnalysing ? (
@@ -417,6 +449,39 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                   {error}
                 </p>
               )}
+            </>
+          )}
+
+          {step === 'preview' && courseTopics.length > 0 && (
+            <>
+              <p className="text-sm text-[rgb(var(--color-text-secondary))]">
+                Review “{fileName}” before merging into “{courseName}”. Included fields update
+                matching items. Omitted rows and existing questions in empty lists are kept. Course
+                settings and outcomes stay unchanged.
+              </p>
+              {jsonRepaired && (
+                <p role="status" className="text-sm text-amber-400 light:text-amber-700">
+                  JSON formatting was repaired automatically. Check the preview carefully.
+                </p>
+              )}
+              <ul className="space-y-3">
+                {courseTopics.map((topic) => {
+                  const plan = previewTopicMergePlan(existingTopics, topic);
+                  return (
+                    <li
+                      key={topic.id}
+                      className="rounded-xl border border-slate-200 dark:border-white/10 p-3 text-sm"
+                    >
+                      <p className="font-semibold">{topic.name}</p>
+                      <p>{describeMergePlan(topic.name, plan)}</p>
+                      <p className="mt-1 text-xs text-muted">
+                        {pluralize(plan.newDotPoints + plan.matchedDotPoints, 'dot point')} ·{' '}
+                        {pluralize(plan.newPrompts + plan.matchedPrompts, 'question')}
+                      </p>
+                    </li>
+                  );
+                })}
+              </ul>
             </>
           )}
 
@@ -708,17 +773,21 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
               <button
                 type="button"
                 onClick={handleConfirmImport}
-                disabled={!importedTopic || importedTopic.subTopics.length === 0}
+                disabled={
+                  !courseTopics.length && (!importedTopic || importedTopic.subTopics.length === 0)
+                }
                 className={CREATOR_PRIMARY_BUTTON}
               >
-                {mergePlan?.matchedTopic ? (
+                {courseTopics.length || mergePlan?.matchedTopic ? (
                   <GitMerge className="w-4 h-4" aria-hidden="true" />
                 ) : (
                   <Sparkles className="w-4 h-4" aria-hidden="true" />
                 )}
-                {mergePlan?.matchedTopic
-                  ? `Merge into "${mergePlan.matchedTopic.name}"`
-                  : 'Import topic'}
+                {courseTopics.length
+                  ? `Merge ${pluralize(courseTopics.length, 'topic')}`
+                  : mergePlan?.matchedTopic
+                    ? `Merge into "${mergePlan.matchedTopic.name}"`
+                    : 'Import topic'}
               </button>
             </>
           ) : (
