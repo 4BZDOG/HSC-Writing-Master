@@ -534,7 +534,61 @@
               {
                 "id": "dp-hx-12-constructing-history-key-questions-2-2",
                 "description": "The identity of specific producers of history",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-16",
+                    "question": "Assess how W. E. B. Du Bois’s stated position as a historical writer shapes the questions he asks about emancipation. Use both passages to distinguish the standpoint he brings to the inquiry from the evidence needed to support its conclusions.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — W. E. B. Du Bois, The Souls of Black Folk (1903), “The Forethought”**\n\nDu Bois frames the work around the “problem of the color line”. He explains that the first two chapters consider what emancipation meant to Black Americans and what followed it. He presents himself as personally connected to the people whose lives he describes and asks readers to study the book critically while recognising the faith and passion behind it.\n\n**Source B — Du Bois, “Of the Dawn of Freedom”, Chapter II**\n\nDu Bois sets the inquiry between 1861 and 1872 and takes the Freedmen’s Bureau as its central institution. He compares different military responses to people escaping slavery. In his conclusion he credits the Bureau with achievements and assesses its failures, including problems of local administration and the wider pressures under which it worked.\n\nThese are summaries of the original text. Read both sections in the Project Gutenberg edition (https://www.gutenberg.org/ebooks/408).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a judgement about how Du Bois’s stated standpoint shapes his historical inquiry. Integrates detailed evidence from both passages and distinguishes framing, source interpretation and claims requiring corroboration.\n16-20 marks: Develops a clear assessment using detailed references to both passages and explains how standpoint shapes historical questions or conclusions.\n11-15 marks: Explains relevant connections between Du Bois’s stated position and his inquiry, with references to both passages and some judgement.\n6-10 marks: Describes relevant features of Du Bois’s position or account with a basic connection to the inquiry.\n1-5 marks: Offers a limited relevant observation about Du Bois, emancipation or a passage.",
+                    "keywords": [
+                      "historical standpoint",
+                      "historical evidence",
+                      "emancipation",
+                      "Freedmen’s Bureau",
+                      "historical argument"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Reward analysis of specific choices about questions, scope and evidence. A writer’s identity can make neglected questions visible. It does not establish what every member of a community thought or whether a particular historical claim is correct."
+                    ],
+                    "commonStudentErrors": [
+                      "Reducing Du Bois’s argument to his identity or inferring that a claim is accurate or inaccurate solely from his personal connection to its subject."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-16-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Du Bois’s stated position helps explain why he asks what emancipation meant for Black Americans rather than making the legal end of slavery the conclusion of his inquiry. It affects the sequence he follows and the criteria by which he judges an institution created during the transition. His identification with the people in the account gives that inquiry a declared stake and makes the perspective of people affected by policy central to the historical problem. It does not exempt his conclusions from testing. The distinct value of these passages lies in the way a declared position generates historical questions that can then be pursued through evidence.\n\nIn the Forethought, Du Bois asks readers to consider what it meant to be Black at the beginning of the twentieth century. His reference to the colour line supplies a problem extending beyond the date of any one law or military decision. It helps explain why emancipation and its aftermath belong to the same inquiry. If the question is when an official change occurred, a proclamation or constitutional amendment can provide a point of reference. If the question is what that change meant to the people it affected, historians need to consider what people could do afterwards and the institutional barriers they faced. Du Bois’s opening announces that the latter question deserves priority without implying that dates, laws or political decisions are irrelevant.\n\nHis declared connection to the people he describes also changes the relation he establishes with the reader. He writes as someone belonging to the world into which he asks the reader to look. He asks readers to attend to the faith and passion of the writing while allowing that it can contain errors. This is a claim about why his inquiry matters and what he wants the reader to examine. It cannot provide direct knowledge about decisions made between 1861 and 1872. Distinguishing these things avoids two weak responses to the preface. A declared commitment is not sufficient reason to dismiss the inquiry as partisan. Nor is it a reason to treat the historian as speaking for every freed person without reference to the evidence.\n\nChapter II shows how the framing produces a different narrative. Du Bois begins with people moving towards Union lines and the different decisions made about them. Rather than telling the story only as a series of declarations from the national government, he shows how the actions of people escaping slavery presented authorities with decisions they could not avoid. Local military responses differed. His comparison of Butler’s treatment of people claimed as slave property and Frémont’s proclamation in Missouri is significant because it places disagreement inside a larger story often told in terms of a single advance towards freedom. These examples support a claim of variation and contingency. The weight of a further claim about how typical those decisions were would depend on how the examples were selected and what happened in other places.\n\nThe choice of the Freedmen’s Bureau as the central institution gives the account a way to track what followed emancipation in concrete terms. Du Bois can ask what federal authority did as people sought work, education, relief and a different legal position. He can also ask which aspects of freedom could be sustained after a temporary institution withdrew. The account does not merely count the Bureau’s existence as a success. It weighs achievements and failures. His discussion of difficulty in local administration gives readers a reason to distinguish stated policy, the capacities of officials and the outcomes of their actions. Attention to the consequences for freed people changes the criteria against which the Bureau is judged. It does not automatically decide what those consequences were.\n\nThe chapter’s larger claim about slavery and the Civil War illustrates why a reader still has work to do. Du Bois treats slavery as the underlying cause and distinguishes it from the narrower terms in which political actors could describe the conflict. The military examples support his contention that slavery became unavoidable in practice. They cannot on their own resolve a broader argument about the motives of political leaders, voters and soldiers. A historian examining that claim would need to consider other material, such as contemporary public statements and correspondence. Likewise, when evaluating the Bureau, administrative records can illuminate what officials reported while accounts from freed people can illuminate how particular arrangements worked. Neither category should stand in for the other.\n\nTogether the Forethought and Chapter II show why identity is best treated as part of the construction of a history rather than as a verdict on its truth. Du Bois’s position contributes to an inquiry that follows emancipation past its legal landmarks, pays attention to the actions of freed people and measures government action by more than the achievement of a formal change. His position makes the choice of those questions intelligible. His comparison of responses and his examination of the Bureau supply reasons a reader can assess independently. The approach is strongest when those reasons support the specific claims made for them, and when a reader can see where additional evidence would be necessary to extend the account.",
+                        "feedback": "Connects Du Bois’s stated position to concrete choices about scope, agency and criteria, then tests which historical claims his evidence can support.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-16-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Du Bois says that the colour line is a major problem and explains that he wants to show what emancipation meant for Black Americans. He has a personal connection to the people he writes about, so he treats their experience as an important part of the history. This means he looks beyond when slavery was formally ended.\n\nIn Chapter II he describes people escaping to Union lines and shows that military officers did not always respond in the same way. He then studies the Freedmen’s Bureau to see what happened after freedom. This helps him show why emancipation was a change that needed government action as well as laws. He discusses good results and problems, so he is not just praising or rejecting the Bureau.\n\nHis position affects the questions he asks. It does not show that all formerly enslaved people had the same experience. A historian could also use reports and letters to find out what the Bureau did in different towns.",
+                        "feedback": "Explains how standpoint shapes the inquiry. Develop the comparison of specific military responses and distinguish what those examples show from a wider claim about the war.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-16-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Du Bois writes about Black people after slavery. He says the colour line is important. He studies the Freedmen’s Bureau because it was supposed to help after people became free. His point of view affects his history.",
+                        "feedback": "Identifies relevant material. Explain how his position leads him to ask a particular historical question, and what evidence could help answer it.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-constructing-history-key-questions-2-3",
@@ -1415,7 +1469,61 @@
               {
                 "id": "dp-hx-12-constructing-history-key-questions-4-2",
                 "description": "Differing identities and contexts of the producers of history",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-17",
+                    "question": "Compare how Edmund Burke and Thomas Paine interpret the authority of earlier generations while writing about the French Revolution. Explain how their positions in the debate shape their accounts of the past, using both sources.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — Edmund Burke, Reflections on the Revolution in France (1790)**\n\nBurke, then a British parliamentarian, argues that political society is a “partnership not only between those who are living, but between those who are living, those who are dead, and those who are to be born.” He disputes the view that England’s Revolution of 1688 established a general right to choose or dismiss rulers at will.\n\nRead the discussion of the Revolution Society and search for “those who are dead” in the Project Gutenberg edition (https://www.gutenberg.org/ebooks/15679).\n\n**Source B — Thomas Paine, Rights of Man, Part One (1791)**\n\nPaine, who had publicly argued for American independence, replies to Burke and denies that the settlement of 1688 could bind later generations. He writes that “Every age and generation must be as free to act for itself in all cases as the age and generations which preceded it.”\n\nRead Part One’s reply to Burke on the 1688 Parliament in the Project Gutenberg edition (https://www.gutenberg.org/ebooks/3742).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a comparison of how both writers’ positions shape their use of historical precedent. Integrates precise references, distinguishes their claims and evaluates what their accounts establish about 1688.\n16-20 marks: Develops a clear comparison using detailed references and explains how positions or contexts shape the accounts.\n11-15 marks: Explains contrasting interpretations of the past using relevant references and some comparison of context.\n6-10 marks: Describes features of one or both sources with a basic comparison.\n1-5 marks: Offers a limited relevant observation about a writer or the debate.",
+                    "keywords": [
+                      "political context",
+                      "historical precedent",
+                      "inheritance",
+                      "popular sovereignty",
+                      "historical interpretation"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Credit subtler readings that distinguish Burke’s defence of constitutional continuity from a claim that no reform is possible, and Paine’s defence of generational authority from a claim that the past has no value."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating either polemic as a neutral record of 1688, or replacing the comparison of historical argument with fixed labels for the writers."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-17-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Burke and Paine dispute how the past can supply authority in the present. Both use England’s Revolution of 1688 while arguing about a revolution taking place in France. Burke interprets the English settlement through the continuity of an inherited constitution. Paine interprets it through the authority a people could claim at that time without thereby fixing the decisions of future generations. Their disagreement concerns the nature of a precedent: an extraordinary action may preserve an inheritance, or it may show that people remain entitled to decide how they will be governed. The context of their exchange makes those alternatives historically selective as well as politically consequential.\n\nBurke’s account responds to a use of English history that he believes turns 1688 into a general warrant for elective authority. In his discussion of the Revolution Society he distinguishes what was done to secure the constitution in particular circumstances from a standing right to choose and dismiss rulers. The distinction directs attention to what people believed they were preserving. An account of a change of ruler, by itself, would not prove that its supporters wanted to abandon inheritance as the normal basis of succession. Burke therefore asks readers to judge the event within a continuing order rather than treating the fact of a change as evidence that all political ties became voluntary.\n\nHis analogy of a partnership between the living, the dead and those still to be born gives that interpretation a broader justification. The past is the source of institutions whose value can depend on accumulated practices and obligations. The future also has a claim because present people could destroy arrangements that later people might need. A parliamentarian arguing about the British reception of the French Revolution has reason to press this account of authority. It makes prudence and continuity relevant to what contemporaries should learn from the English example. That position also encourages a selection. If 1688 is primarily a moment of preservation, the historian may understate the importance of the extraordinary choices and exclusions through which the new settlement was made. The metaphor interprets an event; it cannot by itself establish why everyone who accepted the settlement did so.\n\nPaine begins from a different distinction. He concedes that a parliament can exercise authority delegated to it in its own circumstances. He denies that this gives it the right to bind posterity indefinitely. This means he can recognise 1688 as a historical decision without accepting Burke’s account of how long that decision has normative force. His assertion that every generation must be able to act for itself makes a claim about the living, including readers debating what the French could legitimately do. Rather than judging change first by its resemblance to an inherited arrangement, he asks who has the authority to decide now. A historical settlement can be examined and learned from without being taken as a permanent instruction.\n\nPaine’s prior case for American independence gives context to the force of that argument. He had already written publicly in support of founding a government without accepting a hereditary claim to rule it. Writing a reply to Burke, he has reason to highlight the difference between exercising power at a particular date and owning the rights of people who will live later. Yet the form of a reply also creates a pressure to sharpen the contrast. Paine’s characterisation of Burke as placing the dead over the living captures the objection he wants readers to feel. It leaves less room for Burke’s idea that obligations to the future might restrain present people as well as protect the authority of the past. A historian must distinguish what an opponent says from the view a polemic attributes to that opponent.\n\nNeither argument is an uncomplicated statement of what 1688 meant. Burke draws explanatory force from the idea that people could change a ruler while preserving institutions. Paine draws it from the idea that an exceptional decision shows political authority can be exercised by a living people. A historian comparing their accounts would need to examine the actual terms of the settlement and evidence of what different participants understood by them. Formal language about succession might support Burke’s emphasis on continuity without proving that the actors rejected every broader claim to popular authority. Evidence of decisions to depart from an expected line might support Paine’s interest in political agency without establishing his proposition about the rights of all generations. The latter is a normative claim, not a result that a single event can demonstrate.\n\nThe French Revolution therefore gives the writers different reasons to narrate the same piece of English history. Burke makes the earlier settlement a warning against treating the capacity to change institutions as a general warrant to remake them. Paine makes it a warning against treating a historical decision as if it owned the choices of the future. The two accounts are valuable historical evidence of how revolutionary change set British political arguments in motion. Their authority as accounts of the seventeenth-century event depends on testing the interpretations they advance against evidence with a different purpose from that of the 1790 and 1791 polemics.",
+                        "feedback": "Compares the writers’ interpretations of a single precedent and evaluates how the circumstances of a public reply affect what they claim the past means.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-17-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Burke says political society includes the dead and people yet to be born as well as those alive now. This helps explain why he thinks people should not treat one revolution as permission to change government whenever they want. He sees 1688 as protecting the English constitution. As a British parliamentarian he is interested in what people in Britain are claiming about the French Revolution.\n\nPaine has previously supported American independence and replies to Burke. He argues that the people in 1688 had the right to act for themselves, but they did not have the right to make all later generations obey their decisions. This makes him look at who has power to make a decision now. Both writers use the same event to support different arguments about change.\n\nWe cannot tell what every person in 1688 thought from what Burke and Paine say a century later. Their accounts help explain a different debate and how people used the past in it.",
+                        "feedback": "Explains the contrast in their uses of 1688. Develop how the reply format and each writer’s political position affect what they foreground or omit.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-17-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Burke says the dead and future people matter to government. Paine says people alive today have the right to decide for themselves. They disagree about what 1688 proves and about how governments should change.",
+                        "feedback": "Identifies the contrast. Explain how their political debate shapes their different interpretations of the same past event.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-constructing-history-key-questions-4-3",
@@ -1606,7 +1714,60 @@
               {
                 "id": "dp-hx-12-constructing-history-key-questions-4-4",
                 "description": "Different philosophies of history",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-18",
+                    "question": "Evaluate how the two philosophies of history would lead historians to explain the same change differently. Apply both approaches to the fictional evidence and explain how you would test each resulting interpretation.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — Thomas Carlyle, On Heroes, Hero-Worship, and the Heroic in History, Lecture I (1840; published 1841)**\n\nCarlyle gives exceptional individuals a central role in historical change. He presents prominent leaders and thinkers as people whose ideas and actions help give shape to what others accomplish.\n\nParaphrase of the lecture’s opening (https://www.gutenberg.org/ebooks/1091).\n\n**Source B — Karl Marx, Preface to A Contribution to the Critique of Political Economy (1859)**\n\nMarx argues that the social relations through which people organise production help shape legal and political life. He describes periods of transformation arising when existing relations come into conflict with developing productive forces.\n\nParaphrase of the paragraphs on production and social change (https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm).\n\n**Source C — Fictional evidence about Northbank’s electricity cooperative**\n\n1910 annual report: three firms own the generators. Owners set household supply hours and charge different rates for factory contracts.\n1914 council record: engineer Hana Bell publishes a plan for one shared network. She speaks at several public meetings and revises the plan following objections.\n1915 charter and contracts: a cooperative takes ownership of the generators. Subscribers elect its committee. Two firms agree to transfer equipment subject to a guarantee of priority factory supply.\n\nThe Northbank case is fictional and is supplied only for applying the two approaches.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains an evaluation of both philosophies. Applies them precisely to the fictional evidence, explains what each makes visible or leaves uncertain, and proposes meaningful tests of the competing interpretations.\n16-20 marks: Develops a clear evaluation supported by both approaches and detailed use of the case. Identifies relevant evidence needed to test the interpretations.\n11-15 marks: Explains the two approaches and applies them to relevant case evidence with some judgement.\n6-10 marks: Describes features of one or both philosophies or the fictional change with a basic connection between them.\n1-5 marks: Offers a limited relevant observation about an approach or the case.",
+                    "keywords": [
+                      "historical agency",
+                      "materialist interpretation",
+                      "productive forces",
+                      "relations of production",
+                      "historical causation"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Credit recognition that a focus on agency and a focus on relations of production can give different causal weights to the same individual and events. Students need not adopt either philosophy as a complete explanation."
+                    ],
+                    "commonStudentErrors": [
+                      "Reducing Carlyle to the claim that no one other than a leader matters, or treating a materialist interpretation as proof that a technical change mechanically produces a fixed political outcome."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-18-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The sources allow historians to describe Northbank as a change in both political organisation and control of production. They also allow more than one explanation of why those changes occurred together. Carlyle’s approach would invite inquiry into the capacity of Hana Bell to formulate a shared plan and make it acceptable to people who could implement it. Marx’s approach would ask how ownership of generating equipment and the organisation of supply placed limits on what could be built and who could benefit. Each approach makes some evidence more significant than other evidence. Neither has been confirmed merely by finding a prominent engineer or a change of ownership in the chronology.\n\nSource A puts exceptional individuals at the centre of the way ideas become historical action. An inquiry guided by Carlyle would look for occasions on which a person offered a new direction and persuaded others to act on it. In Northbank, Bell put a single network on the agenda, argued for it in public and revised it. This sequence gives a historian a possible mechanism beyond the bare fact that a celebrated person was present. A technical plan might make a shared project imaginable, while public discussion and revision might secure cooperation between people whose aims had differed. It would be important to determine which features of the coalition or the project resulted from Bell’s intervention.\n\nThe case can also resist that reading. Publishing a proposal does not prove that no one had previously made one or that other people supported it because she persuaded them. A public record may name the engineer because she held an identifiable role, while the objections and revisions might show that members of the community supplied changes she could not have devised alone. A test would compare early proposals, drafts and records of public meetings. If the distinctive parts of the plan arose from Bell’s choices and supporters identify particular interventions that changed their positions, this would strengthen an interpretation centred on her. If a similar agreement had been developing before she spoke and the charter mostly reflects commitments made by others, the case for treating her as the decisive agent would be weaker.\n\nSource B gives a different meaning to the ownership records. The 1910 report places the generators and supply arrangements under three firms. The later charter changes who holds the equipment and how a committee is chosen. A materialist interpretation would examine how the equipment could be used, who controlled it and how different customers obtained access to it. A shared network might allow generating capacity to be organised in a way the separated arrangements could not. If growing demand, technical interconnection or dependence on steadier supply put pressure on those arrangements, a historian could ask whether the cooperative resolved a conflict between what the system could do and the existing relations through which it was operated. The three dates alone do not show there was such a conflict.\n\nThe contract guarantee also complicates any claim that the ownership change completely displaced previous power. Two firms would transfer equipment on condition that factories received priority. The cooperative gained title and gave subscribers an electoral role, but some of the old interests may have been able to preserve advantages because their equipment was necessary to the project. This is a reason to examine the practical allocation of electricity as well as the new legal terms. It does not prove that every factory owner had the same interest or that households failed to gain anything from the change. The significance of the settlement depends on whether the conditions recorded in the contracts affected actual supply.\n\nA test of the materialist account would require load records, evidence of household and factory demand, and negotiations about the cost and ownership of equipment. Comparisons with towns where the same technical opportunities existed under different ownership might help distinguish the effects of capacity from those of bargaining power. The inquiry could track whether supply pressure preceded Bell’s published plan and whether it constrained her revisions. If pressures were already apparent and alternative proposals repeatedly failed because firms controlled essential machinery, the transfer conditions would have strong explanatory significance. If the evidence shows little comparable pressure until Bell changed what people expected from the system, a materialist explanation based solely on the earlier pattern of ownership would have less force.\n\nThese approaches need not produce incompatible accounts of what happened. They direct attention to different causal claims. An inquiry centred on Bell would test what her particular decisions made possible. An inquiry centred on relations of production would test what made a cooperative feasible and why it took the form it did. The records make it plausible that Bell exercised agency within bargaining constraints, because the plan changed in discussion and the transfer carried contractual conditions. Explaining the relative weight of those factors would require evidence of the options before the agreement and what happened when the charter was implemented. The value of comparing the philosophies is that it turns a general preference for one type of explanation into specific claims that the historian can investigate.",
+                        "feedback": "Applies both philosophies to the same sequence, distinguishes evidence from causal inference and proposes checks that could shift the judgement.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-18-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Carlyle puts important people at the centre of historical events. This could lead a historian to look at Hana Bell because she drew up the plan for one network and spoke at meetings. Changing the plan after objections could mean she helped get agreement. We would need to see if people supported it because of what she did or whether there was already another plan they wanted.\n\nMarx would look more at who owns the generators and how electricity is produced and shared. There were three firms before and a cooperative bought or took over the equipment later. Two firms still got priority for factories in the agreement. This shows that the people who owned the equipment could still bargain. It does not say why the older system became a problem. Records of demand and discussions between the firms and the cooperative could help.\n\nBoth views could be used. Bell could be important at the same time as the ownership of the generators affected the choices she could make.",
+                        "feedback": "Uses both philosophies and identifies relevant tests. Develop how patterns of demand and the industry’s capacity could affect the particular form the agreement took.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-18-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Carlyle would look at the engineer who made the plan. Marx would look at the firms who had the generators. The cooperative changed who ran them, but factories were still important. Both people and money can affect history.",
+                        "feedback": "Identifies the different emphases. Use a specific event or agreement to explain what each approach would need to show.",
+                        "band": 3
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-constructing-history-key-questions-4-5",

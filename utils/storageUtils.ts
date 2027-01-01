@@ -278,7 +278,8 @@ import {
 // 2.179.0: Six History Extension questions covering the remaining Constructing History past-paper gaps.
 // 2.180.0: Two History Extension exam-transfer questions and a causal wording fix.
 // 2.181.0: Three Constructing History questions on historical roles, narrative structure and evidence.
-export const DATA_VERSION = '2.181.0';
+// 2.182.0: Three History Extension questions completing Constructing History coverage.
+export const DATA_VERSION = '2.182.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and
