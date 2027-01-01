@@ -36,6 +36,7 @@ vi.mock('../../api/_lib/qualityScreen', async (importOriginal) => ({
 }));
 
 import handler from '../../api/screen-contribution';
+import { resetShareLimit, SHARE_SCREENS_PER_WINDOW } from '../../api/_lib/shareStudentWork';
 
 const PROMPT = '11111111-2222-4333-8444-555555555555';
 const USER = 'student-user-id';
@@ -198,6 +199,7 @@ beforeEach(() => {
   getSupabaseAdmin.mockReturnValue(admin);
   consumeAiQuota.mockResolvedValue({ allowed: true });
   recordAiModelUsage.mockResolvedValue(undefined);
+  resetShareLimit();
   screenStudentCopy.mockResolvedValue({
     score: 80,
     notes: 'Clear and on the syllabus.',
@@ -367,12 +369,22 @@ describe('a student response', () => {
     expect(sampleWrites()[0].row).toMatchObject({ status: 'pending', quality_score: null });
   });
 
-  it('stops when the daily AI quota is spent, and saves nothing', async () => {
-    consumeAiQuota.mockResolvedValueOnce({ allowed: false });
+  it('is not charged to the daily AI allowance', async () => {
     const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
-    expect(res.payload).toEqual({ shared: false, reason: 'quota' });
+    expect(res.payload).toEqual({ shared: true, status: 'approved' });
+    expect(consumeAiQuota).not.toHaveBeenCalled();
+  });
+
+  it('stops after a few AI screens in a window, and saves nothing more', async () => {
+    for (let i = 0; i < SHARE_SCREENS_PER_WINDOW; i++) {
+      await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
+    }
+    const before = writes.length;
+    screenStudentCopy.mockClear();
+    const res = await call({ promptId: PROMPT, kind: 'response', authorship: 'human' });
+    expect(res.payload).toEqual({ shared: false, reason: 'rate-limited' });
     expect(screenStudentCopy).not.toHaveBeenCalled();
-    expect(writes).toHaveLength(0);
+    expect(writes).toHaveLength(before);
   });
 });
 
