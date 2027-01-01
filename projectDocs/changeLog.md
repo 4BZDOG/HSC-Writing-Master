@@ -1,3 +1,8 @@
+## [Unreleased] - 2027-01-01 (Signed out while the app is open)
+
+- **Fixed.** When a sign-in ended under an open tab (Log Out in another tab or on another device, or a session that expired), the app went on looking signed in. Nothing written after that reached the account, and the tab asked for the drafts once a minute and was refused. It now says "You've been signed out", with a "Sign in again" button, and stops asking.
+- **Kept.** The page stays as it is, so a student mid-sentence is not interrupted. Their words stay on the device and go to the account when they sign in again. If another student has signed in since, in another tab, the first student's drafts are no longer sent under that sign-in.
+
 ## [Unreleased] - 2027-01-01 (Sample answers: share your own answer later)
 
 - **Added.** A signed-in student's own answers in the Sample answers panel now say whether other students can read them: not shared, shared, or waiting for a check. An unshared one has a "Share this answer" button. A student who has not turned sharing on sees the existing notice and age question first. The line says what happened, including why a share was refused.

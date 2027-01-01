@@ -565,4 +565,53 @@ test.describe('Account draft sync (stubbed Supabase)', () => {
 
     await context.close();
   });
+
+  test('a sign-in that ends in another tab is said, and the words reach the account after it', async ({
+    browser,
+  }) => {
+    const device: Device = { persona: STUDENT, online: true, stores: new Map() };
+    const { context, page } = await openDevice(browser, device);
+    await signIn(page, STUDENT);
+    await expect(answerBox(page)).toBeVisible({ timeout: 30_000 });
+    await answerBox(page).fill('Saved while signed in.');
+    await expect
+      .poll(() => storeFor(device).drafts.get(PROMPT_LEGACY_ID)?.draft, { timeout: 30_000 })
+      .toBe('Saved while signed in.');
+
+    // Log Out in a second tab takes the session both tabs share.
+    const other = await context.newPage();
+    await other.goto('/');
+    await other.getByRole('button', { name: 'Open your profile' }).click({ timeout: 30_000 });
+    await other.getByRole('button', { name: 'Log Out', exact: true }).click();
+    await expect(other.locator('#username')).toBeVisible({ timeout: 30_000 });
+    await other.close();
+
+    const notice = page.getByRole('alert').filter({ hasText: "You've been signed out." });
+    await expect(notice).toBeVisible();
+
+    // The page stays usable, and asks the account for nothing while signed out.
+    const asked: string[] = [];
+    page.on('request', (request) => {
+      if (request.url().includes('response_draft')) asked.push(request.url());
+    });
+    await answerBox(page).fill('Written after the sign-in ended.');
+    await page.evaluate(() => window.dispatchEvent(new Event('focus')));
+    await page.waitForTimeout(5_000);
+    expect(asked).toEqual([]);
+    expect(storeFor(device).drafts.get(PROMPT_LEGACY_ID)?.draft).toBe('Saved while signed in.');
+
+    // Words typed a moment before pressing the button are kept too.
+    await answerBox(page).fill('Written after the sign-in ended, to the last word.');
+    await notice.getByRole('button', { name: 'Sign in again' }).click();
+    await submitCredentials(page, STUDENT);
+    await expect(answerBox(page)).toHaveValue(
+      'Written after the sign-in ended, to the last word.',
+      { timeout: 30_000 }
+    );
+    await expect(notice).toHaveCount(0);
+    await expect
+      .poll(() => storeFor(device).drafts.get(PROMPT_LEGACY_ID)?.draft, { timeout: 30_000 })
+      .toBe('Written after the sign-in ended, to the last word.');
+    await context.close();
+  });
 });

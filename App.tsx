@@ -33,6 +33,9 @@ import { useDraftSync } from './hooks/useDraftSync';
 import DraftSyncPanel from './components/DraftSyncPanel';
 import GuestDraftNotice from './components/GuestDraftNotice';
 import { claimGuestDraft, clearGuestDraft, keepGuestDraft } from './utils/guestDraft';
+import { forgetEndedSession } from './services/sessionWatch';
+import { useSessionEnded } from './hooks/useSessionEnded';
+import SessionEndedNotice from './components/SessionEndedNotice';
 import { hidePastHsc } from './utils/pastHscAccess';
 import { registerCalibrationLibrary } from './utils/pastPaperCalibration';
 import { clearAttemptCache } from './services/responseService';
@@ -146,6 +149,8 @@ const AnimatedBackground: React.FC = () => {
 
 interface AuthenticatedAppProps {
   user: User;
+  /** Their sign-in has ended while the app was open. Nothing can reach the account until they return. */
+  sessionEnded: boolean;
   onUpdateUser: (user: User) => void;
   handleLogout: () => void;
   /** Takes a guest to sign in, keeping the response they have open to offer afterwards. */
@@ -161,6 +166,7 @@ interface AuthenticatedAppProps {
 
 const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   user,
+  sessionEnded,
   onUpdateUser,
   handleLogout,
   onGuestSignIn,
@@ -653,9 +659,10 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
   const signInFromGuest = useCallback(() => onGuestSignIn(openResponse.current), [onGuestSignIn]);
 
   // Unsubmitted responses on the account, so a second device can pick one up (#619). Only a
-  // signed-in account on the shared library syncs; guests and local libraries never do.
+  // signed-in account on the shared library syncs; guests and local libraries never do. It stops
+  // when the sign-in ends: the requests would be refused, or go to whoever signed in since.
   const draftSync = useDraftSync({
-    enabled: !!user.accountId && user.role !== 'guest' && isCurriculumRemote(),
+    enabled: !!user.accountId && user.role !== 'guest' && isCurriculumRemote() && !sessionEnded,
     scope: user.accountId,
     ready: isReady,
     courses,
@@ -2001,6 +2008,20 @@ const App: React.FC = () => {
     hideToast();
   }, [hideToast]);
 
+  // The sign-in ended under an open app. Going back to the sign-in page unmounts the workspace,
+  // which writes the words on screen to this account's library on this device. Signing in to the
+  // same account opens that library again, and draft sync sends them on.
+  const sessionEnded = useSessionEnded(user?.accountId);
+  const handleSignInAgain = useCallback(() => {
+    forgetEndedSession();
+    setStaffRegistrationPath(null);
+    setUser(null);
+    setIsBrowsingQuestions(false);
+    setGuardianCheckoutReturns(0);
+    clearGuestDraft();
+    hideToast();
+  }, [hideToast]);
+
   const handleGuestSignIn = useCallback(
     (open?: { promptId: string; text: string }) => {
       handleLogout();
@@ -2232,6 +2253,7 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen relative z-10 selection:bg-indigo-500/30 selection:text-white">
       <AnimatedBackground />
+      {user && sessionEnded && <SessionEndedNotice onSignIn={handleSignInAgain} />}
       {!user ? (
         <LoginPage onLogin={setUser} />
       ) : isBlockedByAgreement ? null : user.role === 'parent' && !isBrowsingQuestions ? (
@@ -2261,6 +2283,7 @@ const App: React.FC = () => {
         <AuthenticatedApp
           key={user.accountId ?? user.username}
           user={user}
+          sessionEnded={sessionEnded}
           onUpdateUser={setUser}
           handleLogout={handleLogout}
           onGuestSignIn={handleGuestSignIn}
