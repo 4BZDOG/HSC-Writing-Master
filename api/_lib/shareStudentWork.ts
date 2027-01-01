@@ -1,6 +1,6 @@
 import { verifyRequestAuth, extractBearerToken } from './auth.js';
 import { getSupabaseAdmin } from './supabaseAdmin.js';
-import { consumeAiQuota, recordAiModelUsage } from './quota.js';
+import { recordAiModelUsage } from './quota.js';
 import { screenStudentCopy, type StudentCopyVerdict } from './qualityScreen.js';
 import {
   SHARE_TEXT_MAX_CHARS,
@@ -47,7 +47,7 @@ import {
  *
  * Fail-closed on the re-read: if it cannot be read, the copy is removed.
  * Fail-open elsewhere. A student's marking is saved before this runs. A missing
- * schema, a missing service key, an AI outage or a spent quota all answer 200
+ * schema, a missing service key, an AI outage or the share limit all answer 200
  * with `shared: false` and change nothing, so the app keeps working before schema
  * §40 is applied.
  *
@@ -56,6 +56,37 @@ import {
  */
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+/**
+ * How many AI screens one student may start in each window. Kept in memory, so it is
+ * per serverless instance, not global: the real ceiling is roughly the instance count
+ * times these figures. A share refused here saves nothing, and is not retried.
+ */
+export const SHARE_SCREENS_PER_WINDOW = 10;
+export const SHARE_WINDOW_MS = 10 * 60 * 1000;
+const SHARE_MAX_USERS = 5000;
+const shareStampsByUser = new Map<string, number[]>();
+
+/** Whether this student may start another share screen now. Counts the screen when they may. */
+export const admitShareScreen = (userId: string, now: number = Date.now()): boolean => {
+  const recent = (shareStampsByUser.get(userId) ?? []).filter((t) => now - t < SHARE_WINDOW_MS);
+  if (recent.length >= SHARE_SCREENS_PER_WINDOW) {
+    shareStampsByUser.set(userId, recent);
+    return false;
+  }
+  recent.push(now);
+  shareStampsByUser.set(userId, recent);
+  if (shareStampsByUser.size > SHARE_MAX_USERS) {
+    for (const [key, stamps] of shareStampsByUser) {
+      if (stamps.every((t) => now - t >= SHARE_WINDOW_MS)) shareStampsByUser.delete(key);
+    }
+    if (shareStampsByUser.size > SHARE_MAX_USERS) shareStampsByUser.clear();
+  }
+  return true;
+};
+
+/** Test hook: clears the share limit. */
+export const resetShareLimit = (): void => shareStampsByUser.clear();
 
 interface ShareBody {
   promptId: string;
@@ -268,14 +299,12 @@ export const shareStudentWork = async (
     return outcome(200, { shared: false, reason: 'invalid' });
   }
 
-  // The AI check reads the redacted copy, and the same quota that covers a
-  // screen of the student's own contribution covers this one.
+  // Sharing is not charged to the student's daily AI allowance (David, 1 Jan 2027),
+  // so it has its own cap. Without one, any signed-in user could post text as an
+  // improved share and run the AI check in a loop.
   const token = extractBearerToken(authHeader);
-  if (token) {
-    const quota = await consumeAiQuota(token);
-    if (quota && !quota.allowed) {
-      return outcome(200, { shared: false, reason: 'quota' });
-    }
+  if (!admitShareScreen(userId)) {
+    return outcome(200, { shared: false, reason: 'rate-limited' });
   }
   const verdict: StudentCopyVerdict | null = await screenStudentCopy(redacted, {
     gemini: process.env.GEMINI_API_KEY || process.env.API_KEY,
