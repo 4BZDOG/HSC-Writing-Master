@@ -2056,17 +2056,178 @@
               {
                 "id": "dp-hx-12-case-study-athenian-democracy-1-1",
                 "description": "The origins, nature and development of Athenian democracy",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-19",
+                    "question": "Assess how far Cleisthenes’ reforms can be explained as a response to elite rivalry. Compare the accounts in the source set and consider what each can establish about the development of Athenian democracy.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — Herodotus, Histories 5.66–73**\n\nHerodotus describes rivalry between Cleisthenes and Isagoras after the fall of the tyranny. He connects Cleisthenes’ appeal to the people with his position in that rivalry. In the ensuing intervention by the Spartan king Cleomenes, the council resisted and Athenians besieged Cleomenes and his supporters on the Acropolis. Cleisthenes and the exiles were recalled.\n\nParaphrase of G. C. Macaulay’s translation (https://www.gutenberg.org/ebooks/2456).\n\n**Source B — Athenian Constitution, attributed to Aristotle, sections 20–22**\n\nThe account also describes the contest with Isagoras. It sets out changes associated with Cleisthenes, including ten tribes, representation of the tribes on a Council of Five Hundred, and the importance of membership in a deme. It explains the reorganisation as a way of mixing the population and widening participation.\n\nRead sections 20–22 (https://avalon.law.yale.edu/ancient/athe2.asp and https://avalon.law.yale.edu/ancient/athe3.asp).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a judgement about elite rivalry and institutional change. Compares both accounts closely, distinguishes motive from effect and qualifies what the sources can establish about democratic development.\n16-20 marks: Develops a clear judgement with detailed comparison of both accounts and consideration of source limits.\n11-15 marks: Explains how rivalry and the reforms relate, using relevant historical evidence from both accounts.\n6-10 marks: Describes aspects of the rivalry or the reforms with a basic connection to democratic development.\n1-5 marks: Offers a limited relevant observation about a source, person or reform.",
+                    "keywords": [
+                      "elite rivalry",
+                      "Cleisthenic reforms",
+                      "demes",
+                      "Council of Five Hundred",
+                      "political participation"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Credit readings that distinguish an immediate reason for mobilising support from the institutions created and their later effects. The two accounts may share traditions, so their agreement does not automatically give independent confirmation."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the political effects of the changes as direct proof of what Cleisthenes intended, or reducing the resistance to Isagoras to one elite leader’s actions."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-19-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Elite rivalry is a strong explanation for the moment at which Cleisthenes enlisted popular support. It is a less complete explanation of the institutions through which that support acquired political consequences. Herodotus puts the dispute with Isagoras at the centre of his narrative; the later Athenian Constitution also records the contest but gives much more attention to reorganising the citizen body. Read together, the accounts support a connection between an immediate contest for influence and institutional changes that outlasted it. They do not give direct access to Cleisthenes’ private intentions or establish that an Athenian democracy of a later kind emerged at a single moment.\n\nIn Herodotus, the position of Cleisthenes in a contest with another prominent Athenian helps to explain his appeal to people outside that contest. The narrative gives the change an intelligible political incentive: drawing in the people could strengthen a competitor who was being outmatched by Isagoras. This reading avoids imagining that an abstract set of democratic principles was sufficient to cause the reforms. It also makes it possible to ask what was offered to secure that support. Herodotus links the appeal with the reorganisation of the tribes, suggesting that changes in political grouping could matter to a contest in which older connections gave one side an advantage. It remains a reported connection made by the historian, not a statement of motive from Cleisthenes himself.\n\nThe subsequent resistance gives Herodotus’ account a different centre of agency. The attempt to reorganise power with Spartan help did not pass uncontested. A council resisted and Athenians acted against Cleomenes and his supporters; the exiles were then recalled. Cleisthenes was important to the story, but the resistance shows that the contest did not remain something elite competitors could settle between themselves. Once an attempt was made to impose a different political arrangement, groups within Athens had room to make choices and affect who could return. It would go too far to take the episode as a vote for every later reform. The participants’ individual reasons are unknown. It is better evidence that opposition to the attempted settlement had acquired force beyond the person of Cleisthenes.\n\nThe Athenian Constitution provides a different kind of explanation through the mechanics of representation. Ten tribes, each contributing to the Council of Five Hundred, gave residents of different local areas a role in a new political organisation. The detailed account of grouping demes from different parts of Attica into tribes is important because it shows how geographical and political associations could be rearranged. A reform that merely moved supporters of one family into positions of advantage would not have needed to work in quite this way. The reorganisation made it possible for people identified through a deme to be connected to a council and tribal structure on terms different from older groupings. This does not mean influential families ceased to matter. It gives a reason to think the political effects went beyond replacing the victor in a rivalry.\n\nThe Constitution’s stated reason for mixing the population must still be read with care. The account was written well after the reforms, in a project interested in explaining how Athens acquired its institutions. Its description of council numbers and arrangements can guide a reconstruction of the changes. Its explanation of why a reformer chose those arrangements depends on a tradition whose origins are less clear. A later writer can present a reform as directed towards goals that become visible from its subsequent operation. That possibility matters as much for an attractive account of widening participation as it does for an account of selfish calculation. A historian can distinguish a plausible effect from knowledge of what the reformer intended.\n\nThe two works do not simply disagree. Their narratives can incorporate common traditions about the contest with Isagoras. Agreement makes a reconstruction more plausible, but cannot demonstrate that the writers arrived at it independently. Their different emphases let a historian ask different questions of that reconstruction. In Herodotus, evidence about who acted during the crisis helps explain why an attempt at elite control did not settle the matter. In the Constitution, the counting and grouping of participants explain how political relationships could change after the immediate crisis. Establishing how extensively those arrangements were used, including who was able to participate and how much older networks continued to influence office, requires evidence later than the account of the reform itself.\n\nI would therefore give rivalry substantial weight as an explanation of the timing and incentive for Cleisthenes’ intervention. I would give popular resistance weight in explaining why the political opening could persist when his rivals tried to reverse it. The significance of the reforms for democracy is best judged through the new forms of membership and representation and how they developed, rather than through an assumption about the reformer’s motives. The distinction makes it possible to acknowledge the strategic aims of an elite politician while explaining an institutional transformation that had consequences he did not necessarily control.",
+                        "feedback": "Weighs elite strategy, popular action and institutional change while testing the authority of both accounts.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-19-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Herodotus suggests Cleisthenes turned to the people because he was losing a contest with Isagoras. This helps explain the timing of his decision. The Spartans helped Isagoras, but the council and other Athenians resisted. Cleisthenes came back after that. It shows that the people had a part in what happened and it was not only a fight between leaders.\n\nThe Athenian Constitution also describes the rivalry but explains what Cleisthenes changed. There were ten tribes and a council with fifty from each. The demes from different areas were grouped together, so it changed how people were represented. This could have weakened older loyalties and helped more citizens participate. The author writes later and we cannot know whether that was Cleisthenes’ only intention.\n\nRivalry is a good explanation for looking for more support, but it does not tell us everything about how the reforms worked. Both sources help show that a political contest led into lasting changes.",
+                        "feedback": "Explains both accounts and the institutional effects. Make a more precise judgement about what evidence supports the motive and what it tells us only about effects.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-19-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Cleisthenes was fighting Isagoras for power and got the people to help him. The Spartans also became involved. The Constitution says he introduced ten tribes and a new council. These reforms changed who could take part.",
+                        "feedback": "Identifies relevant events and institutions. Explain why the sources support different parts of a judgement about the role of rivalry.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-case-study-athenian-democracy-1-2",
                 "description": "The relationship between Athenian democracy, war and empire",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-20",
+                    "question": "Evaluate the argument that Athenian naval empire strengthened democratic participation at home while restricting political choice among allies. Use the source set to distinguish the mechanisms each author describes from conclusions they cannot establish alone.",
+                    "verb": "EVALUATE",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — Thucydides, History of the Peloponnesian War 1.96–99**\n\nAthens assigned contributions of money or ships after taking leadership of the alliance. Thucydides describes allies preferring monetary contributions, the expansion of Athenian naval strength, and the loss of allied capacity to resist. Naxos is named as an ally brought back under control after revolt.\n\nRead Book I, sections 96–99 in Richard Crawley’s translation (https://www.gutenberg.org/ebooks/7142).\n\n**Source B — Athenian Constitution, attributed to Aristotle, sections 24 and 27**\n\nSection 24 connects imperial leadership and revenues with maintenance for a range of people serving Athens. Section 27 associates sea power with the growing confidence and political influence of ordinary Athenians. It also gives a separate account of Pericles’ introduction of pay in the courts and explains it partly through competition with Cimon.\n\nRead sections 24 and 27 (https://avalon.law.yale.edu/ancient/athe3.asp).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a two-sided evaluation using precise evidence from both works. Explains mechanisms linking naval power with participation and allied dependence, distinguishing documented changes from further causal claims.\n16-20 marks: Develops a clear evaluation of the domestic and allied effects using detailed evidence from both works and relevant qualifications.\n11-15 marks: Explains relevant links between naval power, democracy or imperial control using evidence from both works, with some judgement.\n6-10 marks: Describes features of the empire or Athenian democracy with a basic link to the argument.\n1-5 marks: Offers a limited relevant observation about a source or the topic.",
+                    "keywords": [
+                      "naval power",
+                      "allied tribute",
+                      "democratic participation",
+                      "Athenian empire",
+                      "causation"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Distinguish the effect of giving citizens resources or opportunities from proof of an increase in actual participation. Credit a qualified judgement that considers variation among allies."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming that all allies paid tribute from the start or that the original existence of an alliance establishes continued freedom to leave it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-20-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Athenian naval power produced a strong contrast between some opportunities it opened for Athenians and some choices it closed to allied communities. The contrast is clearest when examined as two connected processes, rather than treating a rise of democracy and a rise of empire as sufficient proof that one caused the other. Thucydides explains how the terms of participation in the alliance could distribute the means of naval action unevenly. The Athenian Constitution explains why the resulting resources and roles could matter to the influence of citizens within Athens. Their evidence supports a qualified connection between those processes, while giving less certainty about how widely each effect was shared or how directly one financed the other.\n\nThucydides begins from an alliance with more than one form of contribution. Some communities supplied ships and others provided money. The distinction matters because it assigns different roles to contributors. A community that equips and sends ships retains some experience and capacity in operating them. When payments support a navy increasingly supplied and controlled by Athens, the means of enforcing alliance decisions can become concentrated even while several communities still provide the resources. Thucydides’ account of allies preferring payment connects that concentration to choices made within the alliance. It does not require an account in which all allies were compelled to hand over identical contributions at the outset.\n\nThe account also shows why an initially preferred arrangement can have consequences that participants did not control. Once Athenian naval strength grew and another community had less experience or equipment for acting independently, failing to supply a contribution or seeking to withdraw became a harder political choice. The case of Naxos marks a transition with a visible consequence: an ally that revolted was brought back under control. It gives particularly strong evidence that Athens was prepared to deny one community the practical choice to leave. It does not show that every allied polis had the same resources, relationship or institutional arrangements. Thucydides’ explanation is most persuasive as an account of a mechanism by which allied choice could narrow and of one occasion on which it did.\n\nThe Athenian Constitution directs attention to effects of these developments within Athens. In Section 24, the historian places imperial leadership and income alongside provision for people carrying out public functions. That suggests a material connection between revenues and the ability to sustain service at scale. For citizens who could not easily forego earnings, maintenance or pay could make a period of military or civic service more feasible. To judge that argument, however, historians need to distinguish support for public functions from a precise audit of their funding. The passage does not prove that every payment came from allied money. Its retrospective figures and classifications can support questions about the scale and aims of expenditure without independently establishing how each payment affected a particular household.\n\nSection 27 proposes a different mechanism. Service in a sea power could make citizens conscious of their contribution to Athens and more confident in exercising political influence. This interpretation matters because increased participation need not be a simple purchase with new revenue. People performing collective work could gain leverage and recognise that others relied on their labour. The source attributes this development to the growth of sea power, but it offers a judgement about the masses rather than observations of how often particular people took part. The same section’s account of court pay identifies competition between Pericles and Cimon as a significant reason for an institutional decision. That explanation places domestic political competition alongside the imperial conditions that could help sustain public expenditure. An empire may have widened the range of things the city could afford without explaining the timing and purpose of every democratic measure.\n\nThese mechanisms also illuminate the limits of setting participation in Athens directly against political choice outside it. The texts ask different questions about those groups. The powers of an allied polis to resist Athens or leave an alliance do not measure the voting opportunities of people within that polis. Conversely, a description of citizens gaining influence at Athens tells us little about people excluded from citizen status. The strongest contrast is between an imperial concentration of decision-making capacity and opportunities for participation among citizens of the leading city. That is a precise historical claim. The larger argument that democracy for all Athenians was funded by political exclusion everywhere outside Athens exceeds what either work demonstrates.\n\nThe sources therefore support the view that alliance contributions and control of shipping could make withdrawal difficult for allies while helping Athens sustain institutions and roles through which citizens exercised influence. They also give reasons to resist a one-way explanation. Athens’ political institutions and conflicts within the citizen body could affect how the city used its resources. Different allied contributions could produce different consequences. Further work would compare particular allied agreements and evidence of Athenian expenditure and participation over time. The most persuasive judgement is that naval empire widened certain resources and opportunities at Athens while giving it mechanisms to narrow certain choices elsewhere. The form and extent of both gains and restrictions remain matters for comparison, rather than facts established by calling Athens a democracy and an empire.",
+                        "feedback": "Uses both works to test mechanisms at home and abroad. Qualifies what revenue, military service and the Naxos example can establish.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-20-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Thucydides says that allies could contribute ships or money. Athenian naval power grew as allies paid money instead of providing ships themselves. Some allies did not have as much ability to refuse what Athens wanted. Naxos shows that Athens would stop an ally from leaving. It does not show that all the allies faced exactly the same conditions.\n\nThe Athenian Constitution says that empire helped Athens pay or provide for people serving the city. This could make it easier for poorer citizens to take part. Section 27 also says sea power increased the influence of ordinary people. It gives another reason for pay in the courts, because Pericles was competing with Cimon. This suggests that pay was not only a result of the empire.\n\nI think the argument is mostly supported. Naval power increased the resources Athens had while making it harder for other communities to resist. We do not know how many Athenians took part because of naval power or whether any one reform had to be paid for by tribute.",
+                        "feedback": "Uses relevant evidence from both works. Develop the distinct mechanisms of revenue, naval service and domestic rivalry before weighing the causal claim.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-20-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Athens got money from allies and had a strong navy. Naxos was forced to come back. The Constitution says ordinary Athenians got more influence and that there was pay for courts. So Athenians could get more power but some allies had less choice.",
+                        "feedback": "Identifies evidence on both sides. Explain what connects the two processes and what the texts do not prove.",
+                        "band": 3
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-case-study-athenian-democracy-1-3",
                 "description": "The impact of Athenian democracy on later political thinking",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-21",
+                    "question": "Compare how Madison and Mill use Athenian democracy to argue about representative government. Use the ancient account as a check on what each later writer selects, simplifies or claims Athens can teach.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — Federalist No. 63 (1788), commonly attributed to James Madison**\n\nMadison disputes the claim that the ancients did not know representation. He uses Athenian offices and councils as part of his argument, while distinguishing American representative arrangements from the ancient participation of citizens acting collectively.\n\nRead the paragraphs beginning “The difference most relied on” and “In the most pure democracies of Greece” (https://avalon.law.yale.edu/18th_century/fed63.asp). The linked edition preserves the historical attribution to Hamilton or Madison. The worked answers use the common attribution to Madison.\n\n**Source B — John Stuart Mill, Considerations on Representative Government, Chapter III (1861)**\n\nMill uses the Athenian assembly and courts to argue that participation in public decisions can educate citizens. He compares those institutions with the more occasional experience of serving on juries or in parish offices in England.\n\nRead Chapter III and find the paragraph beginning “Still more salutary” and the discussion immediately before it (https://www.gutenberg.org/ebooks/5669).\n\n**Source C — Athenian Constitution, attributed to Aristotle, sections 21 and 26**\n\nSection 21 gives the Cleisthenic council as five hundred, with fifty from each tribe. Section 26 describes a later restriction on citizenship which required citizen parentage on both sides.\n\nRead sections 21 and 26 (https://avalon.law.yale.edu/ancient/athe3.asp).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a comparison of the later writers’ uses of Athens. Integrates evidence from all three sources to evaluate how political purpose shapes selection and where the historical analogy needs qualification.\n16-20 marks: Develops a clear comparison with detailed references to both later writers and an effective check against the ancient account.\n11-15 marks: Explains how both writers draw lessons from Athens, using relevant evidence and some comparison or qualification.\n6-10 marks: Describes a relevant feature of one or both arguments with a basic connection to Athens.\n1-5 marks: Offers a limited relevant observation about a writer, source or Athenian institution.",
+                    "keywords": [
+                      "historical reception",
+                      "representative government",
+                      "civic education",
+                      "Athenian citizenship",
+                      "historical analogy"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "If students locate Madison’s reported council numbers, accept a carefully qualified comparison with the Constitution. The source disagreement is useful evidence about reception, but students do not need to explain how Madison obtained his numbers."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying Madison thought Athens had no representation, or claiming that Mill wanted to reproduce Athenian government or proved universal civic education."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-21-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Madison and Mill both find something useful in Athenian democracy without proposing to recreate its institutions. Madison uses Athens to distinguish degrees and forms of representation while defending a constitutional design for the United States. Mill uses it to consider the effect of public duties on the people who perform them. The contrast is especially revealing because a collective practice that helps Madison distinguish the ancient case from the American one becomes valuable evidence for Mill’s idea of civic education. Source C supplies a check on the accuracy and scope of that reception. It makes it possible to distinguish what the later thinkers took from Athens from what their purposes led them to leave aside.\n\nIn Federalist No. 63, Madison disputes the assumption that ancient democracy meant an absence of any representation. The examples of offices and councils make room for delegation within institutions usually discussed as direct democracies. This allows him to make a more exact distinction. It is the continued share of ancient citizens acting collectively, rather than the absence of every representative practice, which separates the ancient cases from the American arrangement he is defending. His acknowledgement of delegated functions gives his argument force because he does not need to pretend that only modern reformers thought of placing power in smaller bodies. Instead he can argue that the particular combination of representation and scale available to the United States offers a different political arrangement.\n\nThe immediate purpose of the paper explains the evidence it selects. In defending the proposed federal constitution and its Senate, Madison is interested in the distribution, duration and accountability of political power. The Athenian material is compressed into a small set of examples illustrating a distinction, rather than used to describe changes in the polis generation by generation. His account gives a later council of six hundred within its discussion of annually elected bodies. Section 21 of the Athenian Constitution gives the Cleisthenic council as five hundred, fifty from each tribe. The comparison does not require assuming Madison had the same text before him or that both passages refer to every council at all times. It does show why the numbers in a constitutional argument should not be carried into a reconstruction of Cleisthenes without checking their referent. The general distinction between a council and citizens acting collectively can be useful even where such particulars are uncertain.\n\nMill selects another element of the ancient institutions. His emphasis on the courts and assembly concerns what ordinary citizens learn by attending to matters outside their own immediate interests. Participating in judgement can require considering the reasons and experiences of other people. To make that point credible for nineteenth-century readers he compares the frequency and variety of Athenian public duties with practical examples closer to home, such as jury service and parish offices. Athens gives him an illustration of the significance of civic activity that could be lost if the benefits of government were judged only by the policies it produced. The comparison is about the formation of citizens, not a plan to make every decision in a large state through a single assembly.\n\nThe evidence for the specific educational effect needs to be treated more carefully than the attractiveness of the proposition might suggest. Mill points to the quality of speeches intended to influence the Athenian public as a sign of the audience’s capacity. This is evidence of what some orators thought likely to be persuasive, and it gives an interesting reason to examine the habits of the people they addressed. It cannot on its own measure the education of an average citizen or establish that the assembly produced the capacities Mill ascribes to it. The surviving speeches could be selective, and a writer’s judgement about what will persuade an audience is an indirect measure of how that audience thinks. Treating the example as an argument for investigation leaves its insight intact without requiring the broadest comparative claim.\n\nSection 26 of the Athenian Constitution adds a limit that matters to both later arguments. A restriction requiring citizen parentage on both sides narrows the population to which the word citizen can apply. The collective participation Madison contrasts with America was participation by a bounded citizen body. The education Mill attributes to Athenian institutions was not an experience available to everyone who lived or worked in Athens. Neither point eliminates the constitutional distinction or the possibility of civic education. Both prevent a historian from using the example to make a claim about all residents. Likewise, the value of identifying boundaries of citizenship applies to the later writers’ own comparison societies.\n\nThe different uses of Athens are therefore successful at different levels. Madison makes an institutional argument that gains precision when it acknowledges delegation in the ancient world; the ancient account warns against borrowing all his details as facts. Mill makes an argument for public participation that gains plausibility from the range of Athenian duties, while requiring better evidence for claims about its effects and reach. Athens’ influence on later political thinking can be seen in these uses of a historical example. Reading the writers together shows that an example can remain historically significant precisely because different questions are asked of it, provided their answers are checked against what the ancient evidence can sustain.",
+                        "feedback": "Explains the different political uses of Athens and uses the ancient account to test both accuracy and the scope of the analogy.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-21-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Madison uses Athens to show that ancient democracies could give some duties to a group or an officer. This means the United States was not the first government to have any representation. He says the difference is that people in America act through representatives in governing, rather than the citizens acting together as in an ancient assembly. He uses this point to defend the American system.\n\nMill uses the assembly and courts to talk about education. He thinks people learn to consider matters affecting the community when they take part. He compares Athens with people serving on juries or in parish jobs. The main thing he takes from Athens is the value of citizens doing public work.\n\nThe Athenian Constitution says there were five hundred on the council and that citizenship was restricted. That means the participation both writers talk about was not open to all people living there. They use Athens for different arguments and leave out some details.",
+                        "feedback": "Explains the main contrast and notes the citizenship limit. Use the ancient evidence to check a specific historical claim and evaluate how much it matters to the later argument.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-21-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Madison thinks Athens had some representation but still let citizens act together. Mill says people learn by taking part in the courts and assembly. Only some people could be citizens in Athens, so not everyone could have done that.",
+                        "feedback": "Identifies the different uses of Athens. Explain why each writer selected those features for their own argument and use the ancient source to test one claim.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               }
             ]
           }
