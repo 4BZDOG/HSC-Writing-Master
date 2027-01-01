@@ -206,13 +206,13 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     expect(screen.getByText('Into "Fixture Course"')).toBeTruthy();
   });
 
-  it('disables Import JSON once the selection no longer resolves to one topic/course', () => {
+  it('allows reimport while a single dot point is selected', () => {
     renderStudio();
     fireEvent.click(screen.getByLabelText('Expand Fixture Topic'));
     fireEvent.click(screen.getByLabelText('Expand Fixture SubTopic'));
 
     fireEvent.click(screen.getByLabelText('Select describe an untouched dot point'));
-    expect(moreItem('Import JSON…').disabled).toBe(true);
+    expect(moreItem('Import JSON…').disabled).toBe(false);
   });
 
   it('disables Export JSON once the selection no longer resolves to one topic/course', () => {
@@ -225,6 +225,17 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     // target, so it stays disabled.
     fireEvent.click(screen.getByLabelText('Select describe an untouched dot point'));
     expect(moreItem('Export JSON').disabled).toBe(true);
+  });
+
+  it('offers course-wide gaps and limits a filtered parent tick to visible descendants', () => {
+    renderStudio();
+    fireEvent.click(screen.getByRole('button', { name: /no questions/i }));
+    selectWholeCourse();
+    expect(moreItem('Export No Questions JSON', 1).disabled).toBe(false);
+    expect(moreItem('Export Selected JSON').disabled).toBe(false);
+    expect(moreItem('Export JSON').disabled).toBe(true);
+    expect(moreItem('Clear Questions').disabled).toBe(true);
+    expect(moreItem('Marking Guides', 0).disabled).toBe(true);
   });
 
   it('Clear Questions is present but disabled with nothing selected', () => {

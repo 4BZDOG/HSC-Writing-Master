@@ -14,12 +14,12 @@ import {
 } from '../../types';
 import { outcomesForYear, yearOfTopic } from '../../utils/syllabusYear';
 import {
-  buildTopicExportPayload,
-  filterDataBySelection,
   getFocusAreas,
   mergeOrAddTopic,
   reconcileImportedTopicIds,
 } from '../../utils/dataManagerUtils';
+import { buildAuditExportPayload, reviewQuestion } from '../../utils/auditExportPayload';
+import { mergeAuditTopics } from './contentAudit/mergeAuditTopics';
 import { clearQuestionsInScopeDraft } from '../../utils/stateUtils';
 import {
   TreeNode,
@@ -469,35 +469,49 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     return [...scope.slice(0, 2), ...(questions ? [questions] : [])].join(' · ');
   }, [selectedIds, flatMap]);
 
-  /**
-   * The single course/topic a click on "Export JSON" would export, or `null`
-   * when the selection doesn't resolve to exactly one. `toggleSelect`
-   * cascades a course/topic pick down to every descendant, so this looks for
-   * the ROOT of the selection (a selected node whose parent isn't also
-   * selected) rather than counting every id — selecting one topic (which
-   * also selects its sub-topics/dot points/prompts) must still count as one
-   * exportable target, not many.
-   */
-  const exportTarget = useMemo(() => {
-    const roots: TreeNode[] = [];
-    selectedIds.forEach((id) => {
-      const node = flatMap.get(id);
-      if (!node) return;
-      if (node.parentId && selectedIds.has(node.parentId)) return;
-      roots.push(node);
-    });
-    if (roots.length !== 1) return null;
-    const [root] = roots;
-    return root.type === 'course' || root.type === 'topic' ? root : null;
+  // A filtered selection can contain a parent without all of its children.
+  // Whole-branch actions must never silently include those unchecked rows.
+  const { selectedCourse, wholeRoots, hasExportRows } = useMemo(() => {
+    const nodes = [...selectedIds].map((id) => flatMap.get(id)).filter((n): n is TreeNode => !!n);
+    const ids = new Set(nodes.map((n) => n.path.courseId));
+    const courseId = nodes[0]?.path.courseId;
+    const selectedCourse = ids.size === 1 && courseId ? flatMap.get(courseId) : undefined;
+    const roots = nodes.filter((n) => !n.parentId || !selectedIds.has(n.parentId));
+    const complete = (n: TreeNode): boolean =>
+      selectedIds.has(n.id) && (n.children ?? []).every(complete);
+    return {
+      selectedCourse,
+      wholeRoots: roots.every(complete) ? roots : [],
+      hasExportRows: nodes.some((n) => n.type !== 'course' && !n.children?.length),
+    };
   }, [selectedIds, flatMap]);
 
-  const handleExportJson = () => {
-    if (!exportTarget) return;
+  const root = wholeRoots.length === 1 ? wholeRoots[0] : null;
+  const exportTarget = root?.type === 'course' || root?.type === 'topic' ? root : null;
+  const gapCount = selectedCourse
+    ? selectedCourse.stats.totalDotPoints - selectedCourse.stats.coveredDotPoints
+    : 0;
 
-    const dataToExport =
-      exportTarget.type === 'topic'
-        ? buildTopicExportPayload(courses, exportTarget.path.courseId!, exportTarget.id)
-        : filterDataBySelection(courses, new Set([exportTarget.id]));
+  // Admins can see past papers that students cannot. Offer a second gap
+  // count only when the course actually contains past-paper-only points.
+  const practiceGapCount = useMemo(() => {
+    if (!selectedCourse) return 0;
+    let count = 0;
+    const visit = (node: TreeNode) => {
+      if (node.type === 'dotPoint') {
+        if (!node.children?.some((child) => !(child.dataRef as Prompt).isPastHSC)) count++;
+      } else node.children?.forEach(visit);
+    };
+    visit(selectedCourse);
+    return count;
+  }, [selectedCourse]);
+
+  const handleExportJson = (mode: 'whole' | 'selected' | 'noQuestions' | 'noPracticeQuestions') => {
+    if (!selectedCourse || (mode === 'whole' && !exportTarget)) return;
+    const dataToExport = buildAuditExportPayload(
+      selectedCourse.dataRef as Course,
+      mode === 'whole' || mode === 'selected' ? selectedIds : mode
+    );
 
     if (dataToExport.length === 0) {
       showToast('Nothing to export. Widen the filters, or select some items first.', 'info');
@@ -516,12 +530,21 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 
     const exportedCourse = dataToExport[0];
     const courseName = sanitize(exportedCourse.name);
+    const suffix =
+      mode === 'whole'
+        ? ''
+        : mode === 'selected'
+          ? 'Selected'
+          : mode === 'noQuestions'
+            ? 'NoQuestions'
+            : 'NoPracticeQuestions';
     const filename =
       exportedCourse.topics.length === 1
-        ? `${courseName}${sanitize(exportedCourse.topics[0].name)}${dateStr}`
-        : `${courseName}${dateStr}`;
+        ? `${courseName}${sanitize(exportedCourse.topics[0].name)}${suffix}${dateStr}`
+        : `${courseName}${suffix}${dateStr}`;
 
-    const dataStr = JSON.stringify(dataToExport, null, 2);
+    // Keep the review files compact for bulk editing in a model context.
+    const dataStr = JSON.stringify(dataToExport, null, mode === 'whole' ? 2 : undefined);
     const dataBlob = new Blob([dataStr], { type: 'application/json' });
     const url = URL.createObjectURL(dataBlob);
     const link = document.createElement('a');
@@ -531,50 +554,22 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     link.click();
     document.body.removeChild(link);
     URL.revokeObjectURL(url);
-    showToast(`Exported "${exportTarget.label}" as JSON.`, 'success');
+    showToast(`Exported ${filename}.json`, 'success');
   };
-
-  /**
-   * The course an "Import JSON…" click would import a topic into — the same
-   * single-root selection `exportTarget` resolves, just reported as a course
-   * id rather than a tree node: a selected topic imports into its own
-   * course, a selected course imports directly into itself.
-   */
-  const importTargetCourseId = useMemo(() => {
-    if (!exportTarget) return null;
-    return exportTarget.type === 'course' ? exportTarget.id : (exportTarget.path.courseId ?? null);
-  }, [exportTarget]);
 
   const importTargetCourse = useMemo(
     () => courses.find((c) => c.id === importCourseId) ?? null,
     [courses, importCourseId]
   );
 
-  /**
-   * Every selected root "Clear Questions" would act on — the same root-finding
-   * rule as `exportTarget` (a selected node whose parent isn't also selected,
-   * so a topic and one of its own dot points selected together only count as
-   * one scope), but allowing multiple roots at once rather than requiring
-   * exactly one. `clearQuestionsInScope` has no scope of its own for a lone
-   * `prompt` node (there's no "clear just this question" — that's already
-   * covered by the existing per-item delete), so prompt roots are dropped
-   * rather than silently doing nothing when clicked.
-   */
-  const clearTargets = useMemo(() => {
-    const roots: TreeNode[] = [];
-    selectedIds.forEach((id) => {
-      const node = flatMap.get(id);
-      if (!node) return;
-      if (node.parentId && selectedIds.has(node.parentId)) return;
-      roots.push(node);
-    });
-    // A faculty is a grouping, not a scope `clearQuestionsInScopeDraft` can
-    // take — it has no `courseId` of its own — so it resolves to the courses
-    // under it, which is what "clear this faculty" means anyway.
-    return roots
-      .flatMap((n) => (n.type === 'faculty' ? (n.children ?? []) : [n]))
-      .filter((n) => n.type !== 'prompt');
-  }, [selectedIds, flatMap]);
+  // Faculties resolve to their courses. Individual prompts have no clear scope.
+  const clearTargets = useMemo(
+    () =>
+      wholeRoots
+        .flatMap((n) => (n.type === 'faculty' ? (n.children ?? []) : [n]))
+        .filter((n) => n.type !== 'prompt'),
+    [wholeRoots]
+  );
 
   // Live count of questions the current selection would delete — computed
   // from the same per-node `stats.questions` totals the tree rows already
@@ -615,27 +610,44 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     setIsClearConfirmOpen(false);
   };
 
-  /**
-   * Applies an imported topic the same way `handleImportTopic`
-   * (`hooks/useSyllabusData.ts`) does from the main navigator:
-   * `reconcileImportedTopicIds` reconciles the imported topic's ids against
-   * the target course's CURRENT topics — matched nodes take on the existing
-   * node's id (so the merge below finds them directly, by id, no text
-   * fallback needed even when an external edit changed the matching text
-   * field), unmatched nodes get a fresh, collision-safe id exactly like the
-   * old `regenerateTopicIds` gave everything. Then `mergeOrAddTopic`
-   * (`utils/dataManagerUtils.ts`) merges it into an existing topic (matched
-   * by id-or-name) or pushes it as new — the same shared helper
-   * `handleImportTopic` calls, kept here as a direct `updateCourses` call
-   * because the Studio only has that, not `syllabusHandlers`.
-   *
-   * `importTargetCourse` (derived from the `courses` prop) is read before
-   * `updateCourses` runs, rather than looked up inside the updater, because
-   * the reconciliation needs the target course's existing topics as input,
-   * not just as something to mutate — it comes from the same `courses` /
-   * `updateCourses` pair, so it reflects the same pre-update state the
-   * updater's own `draft.find` would see.
-   */
+  const handleImportTopicsConfirm = (topics: Topic[]) => {
+    if (!importTargetCourse || !topics.length) return;
+    const reconciled = topics.map((topic) =>
+      reconcileImportedTopicIds(topic, importTargetCourse.topics)
+    );
+    updateCourses((draft: Course[]) => {
+      const course = draft.find((c) => c.id === importTargetCourse.id);
+      if (course) mergeAuditTopics(course.topics, reconciled);
+    });
+    // The shared library can only attach contributions to existing points.
+    // Queue practice items for explicit review and sync, never auto-publish.
+    if (isCurriculumRemote()) {
+      for (const topic of reconciled) {
+        for (const sub of topic.subTopics) {
+          for (const point of sub.dotPoints) {
+            if (!flatMap.has(point.id)) continue;
+            for (const prompt of point.prompts) {
+              const previous = flatMap.get(prompt.id)?.dataRef as Prompt | undefined;
+              if (prompt.isPastHSC || previous?.isPastHSC) continue;
+              touchedRef.current.set(prompt.id, {
+                promptAppId: prompt.id,
+                dotPointAppId: point.id,
+                label: prompt.question,
+              });
+            }
+          }
+        }
+      }
+      persistOutbox();
+    }
+    showToast(
+      `Imported ${topics.length} ${topics.length === 1 ? 'topic' : 'topics'} into ${importTargetCourse.name}.`,
+      'success'
+    );
+    setImportCourseId(null);
+  };
+
+  // Bare topic files still use the shared navigator's additive import.
   const handleImportTopicConfirm = (topic: Topic) => {
     if (!importCourseId || !importTargetCourse) return;
     const topicWithNewIds = reconcileImportedTopicIds(topic, importTargetCourse.topics);
@@ -863,7 +875,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   const toggleSelect = React.useCallback(
     (id: string, checked: boolean, extend = false) => {
       if (isProcessing) return;
-      const node = flatMap.get(id);
+      const node = filteredNodes.get(id);
       if (!node) return;
 
       const cascade = (into: Set<string>, n: TreeNode, isChecked: boolean) => {
@@ -894,7 +906,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           setSelectedIds((current) => {
             const newSelected = new Set(current);
             order.slice(lo, hi + 1).forEach((rowId) => {
-              const rowNode = flatMap.get(rowId);
+              const rowNode = filteredNodes.get(rowId);
               if (rowNode) cascade(newSelected, rowNode, true);
             });
             return newSelected;
@@ -910,7 +922,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         return newSelected;
       });
     },
-    [flatMap, isProcessing]
+    [filteredNodes, isProcessing]
   );
 
   const toggleExpand = React.useCallback(
@@ -1506,8 +1518,9 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         // along into the row, but the score column is server-owned now — a
         // number this client chose is exactly what the review queue must not
         // sort on — so a synced repair arrives unscored and leads the queue.
-        await savePromptContribution(t.dotPointAppId, prompt, 'pending');
-        for (const sa of prompt.sampleAnswers ?? []) {
+        const review = reviewQuestion(prompt);
+        await savePromptContribution(t.dotPointAppId, review, 'pending');
+        for (const sa of review.sampleAnswers ?? []) {
           await saveSampleAnswerContribution(prompt.id, sa, 'pending');
         }
 
@@ -2083,8 +2096,12 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             unshared={isCurriculumRemote() ? pendingSyncCount : 0}
             onShare={() => void handleSyncToLibrary()}
             fileTarget={exportTarget?.label ?? null}
+            courseName={selectedCourse?.label ?? null}
+            gapCount={gapCount}
+            practiceGapCount={practiceGapCount}
+            hasExportRows={hasExportRows}
             onExport={handleExportJson}
-            onImport={() => setImportCourseId(importTargetCourseId)}
+            onImport={() => setImportCourseId(selectedCourse?.id ?? null)}
             clearable={clearTargets.length > 0 ? clearQuestionsCount : null}
             onClearQuestions={() => setIsClearConfirmOpen(true)}
             engine={batchEngine}
@@ -2106,6 +2123,8 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           onClose={() => setImportCourseId(null)}
           courseName={importTargetCourse.name}
           existingTopics={importTargetCourse.topics}
+          courseId={importTargetCourse.id}
+          onImportTopics={handleImportTopicsConfirm}
           onImport={handleImportTopicConfirm}
         />
       )}

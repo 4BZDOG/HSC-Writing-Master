@@ -37,7 +37,11 @@ interface ActionBarProps {
   onShare: () => void;
   /** The one course or topic the selection comes down to, when it does. */
   fileTarget: string | null;
-  onExport: () => void;
+  courseName: string | null;
+  gapCount: number;
+  practiceGapCount: number;
+  hasExportRows: boolean;
+  onExport: (mode: 'whole' | 'selected' | 'noQuestions' | 'noPracticeQuestions') => void;
   onImport: () => void;
   clearable: number | null;
   onClearQuestions: () => void;
@@ -146,18 +150,52 @@ const MoreMenu: React.FC<ActionBarProps> = (props) => {
             props.onRemark
           )}
           <p className={MENU_HEADING}>Files</p>
+          <p className="px-3 pb-1 text-xs text-slate-400 light:text-slate-600">
+            {props.courseName
+              ? `No Questions covers all of ${props.courseName}. Selected includes only ticked items.`
+              : 'Tick items in one course to export or import JSON.'}
+          </p>
+          {item(
+            'Export Selected JSON',
+            null,
+            !!props.courseName && props.hasExportRows,
+            'Save just the ticked items and their syllabus paths',
+            () => props.onExport('selected')
+          )}
+          {item(
+            'Export No Questions JSON',
+            props.courseName ? props.gapCount : null,
+            props.gapCount > 0,
+            'Save every empty dot point in this course',
+            () => props.onExport('noQuestions')
+          )}
+          {props.practiceGapCount > props.gapCount && (
+            <>
+              {item(
+                'Export No Practice JSON',
+                props.practiceGapCount,
+                true,
+                'Include empty dot points and those with only past HSC questions',
+                () => props.onExport('noPracticeQuestions')
+              )}
+              <p className="px-3 pb-1 text-xs text-slate-400 light:text-slate-600">
+                No Practice also includes points with only past HSC questions. Paper content is
+                excluded.
+              </p>
+            </>
+          )}
           {item(
             'Export JSON',
             null,
             props.fileTarget !== null,
             props.fileTarget ? `Save "${props.fileTarget}" as a file` : 'Tick one topic or course',
-            props.onExport
+            () => props.onExport('whole')
           )}
           {item(
             'Import JSON…',
             null,
-            props.fileTarget !== null,
-            props.fileTarget ? 'Add a topic from a file' : 'Tick one topic or course',
+            props.courseName !== null,
+            props.courseName ? `Import into ${props.courseName}` : 'Tick items in one course',
             props.onImport
           )}
           <label htmlFor={engineId} className={`${MENU_HEADING} block`}>
