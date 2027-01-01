@@ -130,6 +130,9 @@ import {
 } from 'lucide-react';
 import { useAnswerMetrics } from '../hooks/useAnswerMetrics';
 import { usePhoneWidth } from '../hooks/usePhoneWidth';
+import { usePromptSharing } from '../hooks/usePromptSharing';
+import type { PromptSharing } from '../services/studentSharingService';
+import { ownShareStatus, type OwnShareStatus } from '../utils/ownAnswerSharing';
 import AnswerMetricsDisplay from './AnswerMetricsDisplay';
 import { freeTierLimits } from '../services/planPolicy';
 import {
@@ -143,6 +146,7 @@ import { PlusLockChip } from './UpgradeModal';
 import type { SyllabusKeywordContext } from '../services/geminiService';
 import { useViewer } from '../utils/viewerContext';
 import { marksLabel } from '../utils/marksLabel';
+import OwnAnswerSharing from './OwnAnswerSharing';
 import BandSpinner from './BandSpinner';
 import { lazyDialog } from './lazyDialog';
 
@@ -248,6 +252,17 @@ const DANGER_HOVER = 'can-hover:hover:text-red-700 dark:can-hover:hover:text-red
 const FLAG_ACTIVE =
   'flex items-center justify-center min-h-11 min-w-11 sm:min-h-0 sm:min-w-0 p-2 sm:p-1.5 rounded-lg text-amber-800 bg-amber-500/10 dark:text-amber-300 dark:bg-amber-400/10 transition-colors duration-200 touch-manipulation active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-slate-900/40 dark:focus-visible:ring-white/60';
 
+/** What the "Yours" chip adds about sharing. */
+const OWN_CHIP: Record<OwnShareStatus, string> = {
+  shared: 'shared',
+  checking: 'being checked',
+  declined: 'private',
+  'can-share': 'not shared',
+  older: 'private',
+  'ai-wording': 'private',
+  private: 'private',
+};
+
 /** Who wrote an exemplar: an official HSC answer, a student unaided ("Human
  *  written"), a student and the AI together ("AI + human": the AI's rewrite of a
  *  student's answer, or a student's answer built from that rewrite), or the AI
@@ -258,8 +273,10 @@ const SourceBadge: React.FC<
     /** On the model answer's solid band head, where the tinted tones would sit on a
      *  colour of their own: a white pill with slate ink holds its contrast on all six. */
     onSolid?: boolean;
+    /** Where the student's own answer stands with sharing, once it is known. */
+    shareStatus?: OwnShareStatus | null;
   }
-> = ({ onSolid = false, ...sample }) => {
+> = ({ onSolid = false, shareStatus, ...sample }) => {
   const origin = originOf(sample);
   const tone = SOURCE_TONE[origin];
   const label = ORIGIN_LABEL[origin];
@@ -292,7 +309,7 @@ const SourceBadge: React.FC<
           title="Saved from your own marking"
           className={`${CHIP} ${onSolid ? SAMPLE_PAGE_BAR_CHIP : SOURCE_TONE.ai}`}
         >
-          Yours
+          {shareStatus ? `Yours · ${OWN_CHIP[shareStatus]}` : 'Yours'}
         </span>
       )}
     </>
@@ -352,6 +369,9 @@ interface ExemplarRowProps {
   nextMark?: number;
   /** Opens another level and moves the reader to it. */
   onOpenLevel: (mark: number) => void;
+  /** The student's sharing on this question, or null when nothing is known of it. */
+  sharing: PromptSharing | null;
+  onRefreshSharing: () => Promise<PromptSharing | null>;
 }
 
 const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
@@ -370,6 +390,8 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
     criterion,
     nextMark,
     onOpenLevel,
+    sharing,
+    onRefreshSharing,
   }) => {
     useViewer(); // The lock below reads the plan from storage: draw again when the account changes.
     const [currentIndex, setCurrentIndex] = useState(0);
@@ -498,6 +520,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
 
     const copyLabel =
       copyState === 'copied' ? 'Copied' : copyState === 'failed' ? "Couldn't copy" : 'Copy';
+    const shareStatus = ownShareStatus(currentSample, prompt.sampleAnswers ?? [], sharing);
     const flagged = currentSample.contentFlag?.status === 'open';
     const hasPicker = group.answers.length > 1;
     const hiddenVariants = group.answers.length - visibleVariants.length;
@@ -555,6 +578,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                         derivedFromStudent={currentSample.derivedFromStudent}
                         authorship={currentSample.authorship}
                         savedAt={currentSample.savedAt}
+                        shareStatus={shareStatus}
                       />
                       <TextBadge text={currentSample.prescribedText} />
                     </>
@@ -879,6 +903,18 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                     </div>
                   </div>
 
+                  {/* The student's own answer says who else can read it, and can be shared. */}
+                  {sharing && shareStatus && (
+                    <OwnAnswerSharing
+                      key={currentSample.id}
+                      promptId={prompt.id}
+                      sample={currentSample}
+                      status={shareStatus}
+                      sharing={sharing}
+                      onRefresh={onRefreshSharing}
+                    />
+                  )}
+
                   {/* Zone two: the marker's commentary. It sits outside the paper, on the
                       desk, with a solid band bar down its edge. Its one label is the head
                       below: the feedback is the commentary, so it carries no label of its
@@ -1066,6 +1102,13 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
 
   const totalSamples = groupedAnswers.reduce((sum, g) => sum + g.answers.length, 0);
   const ownCount = readable.filter(isOwnSample).length;
+  // Read again when a new answer is saved and when a level opens, because marking shares
+  // in the background and the check takes a few seconds.
+  const { sharing, refresh: refreshSharing } = usePromptSharing(
+    prompt.id,
+    ownCount > 0,
+    `${ownCount}:${openGroupMark ?? ''}`
+  );
 
   /**
    * The header's second line: the question's marks, then the exemplar TOTAL and the
@@ -1370,6 +1413,8 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
               // The groups run from the highest mark down, so the one before is the next up.
               nextMark={shownGroups[index - 1]?.mark}
               onOpenLevel={goToLevel}
+              sharing={sharing}
+              onRefreshSharing={refreshSharing}
             />
           ))}
         </div>

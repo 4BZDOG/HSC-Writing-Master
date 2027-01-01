@@ -183,6 +183,13 @@ export const SAMPLE_PAGE_FOOT =
 export const SAMPLE_ABOUT =
   'px-3 py-2 sm:px-6 text-xs leading-relaxed text-pretty border-b border-slate-200 text-slate-600 dark:border-white/10 dark:text-slate-300';
 
+/** The line under a student's own answer that says who else can read it, with the share
+ *  button on the right. The button drops below the words when they need the width. It is
+ *  a white card, so it is not read as part of the paper above. Painted on the row's band
+ *  wash. */
+export const SAMPLE_SHARE =
+  'flex flex-wrap items-center justify-between gap-x-4 gap-y-2 max-sm:mx-3 rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm leading-relaxed text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200';
+
 /** The open row's last line: the way up to the next level, on the right. It is inset on
  *  a phone, where the zones above it run to the row's edges. Painted on the row's band
  *  wash. */

@@ -633,7 +633,10 @@ describe('a locked exemplar is a locked card in its row', () => {
 
 describe('the panel’s chrome is pinned', () => {
   const source = readFileSync('utils/sampleAnswerChrome.ts', 'utf8');
-  const component = readFileSync('components/SampleAnswersAccordion.tsx', 'utf8');
+  // The panel, and the part of it that says who else can read a student's own answer.
+  const component = ['SampleAnswersAccordion', 'OwnAnswerSharing']
+    .map((name) => readFileSync(`components/${name}.tsx`, 'utf8'))
+    .join('\n');
   const strings = Object.entries(sampleAnswerChrome).filter(
     ([, value]) => typeof value === 'string'
   ) as [string, string][];

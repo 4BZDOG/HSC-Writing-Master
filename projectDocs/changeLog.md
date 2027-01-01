@@ -1,3 +1,8 @@
+## [Unreleased] - 2027-01-01 (Sample answers: share your own answer later)
+
+- **Added.** A signed-in student's own answers in the Sample answers panel now say whether other students can read them: not shared, shared, or waiting for a check. An unshared one has a "Share this answer" button. A student who has not turned sharing on sees the existing notice and age question first. The line says what happened, including why a share was refused.
+- **Limits, unchanged on the server.** Only the latest marked answer to a question can be shared, never one with AI wording in it as the student's own, and never from a student under 15. The state is shown only when every part of it can be read, so an answer is never called private on a guess.
+
 ## [Unreleased] - 2027-01-01 (Sample answers: clearer, and harder to break)
 
 - **Clearer.** The panel says "sample answer" throughout, in place of "exemplar" and "model answer", since an answer at 1/6 is not a model. An open answer says in a sentence who wrote it, and that AI writing can contain mistakes. Each open level ends with "Compare with the 5/6 answer", which opens the next one up. Copy says so when the browser refuses it.
