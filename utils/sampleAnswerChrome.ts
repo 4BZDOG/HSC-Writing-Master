@@ -141,7 +141,7 @@ export const SAMPLE_ROW = 'sample-row';
 export const SAMPLE_PAGE =
   'sample-paper overflow-hidden rounded-none border-0 bg-white shadow-none dark:bg-[rgb(var(--color-bg-surface-inset))] sm:rounded-xl sm:border sm:border-slate-500 sm:shadow-lg dark:sm:border-white/20 dark:sm:shadow-none';
 
-/** The paper's head: "Model answer · 5/5" with the answer's length, its source and the
+/** The paper's head: "Sample answer · 5/5" with the answer's length, its source and the
  *  jump to its criterion, on the band's solid fill (`LADDER_SOLID`, added at the call
  *  site), the same bold heading the criterion zone used to carry. The ink is the
  *  solid's own near-black, which holds AA on all six hues in both themes, so no colour
@@ -176,6 +176,17 @@ export const SAMPLE_CRITERION_LABEL_SHORT = 'sample-criterion-short';
  *  the text. Painted on the paper. */
 export const SAMPLE_PAGE_FOOT =
   'sample-paper-foot border-t-2 border-slate-300 bg-slate-50 px-3 py-2.5 sm:px-6 dark:border-white/10 dark:bg-white/[0.03]';
+
+/** The line under the paper's head that says who wrote the answer, above its text and
+ *  divided from it by a hairline. It is the badge's tooltip said aloud, for a touch
+ *  screen. Painted on the page. */
+export const SAMPLE_ABOUT =
+  'px-3 py-2 sm:px-6 text-xs leading-relaxed text-pretty border-b border-slate-200 text-slate-600 dark:border-white/10 dark:text-slate-300';
+
+/** The open row's last line: the way up to the next level, on the right. It is inset on
+ *  a phone, where the zones above it run to the row's edges. Painted on the row's band
+ *  wash. */
+export const SAMPLE_NEXT = 'flex justify-end max-sm:px-3 max-sm:pb-3';
 
 /** The exemplar's text on the page: the reading face, at the reading size. The size
  *  is set inline from the zoom control, so it is not in this class. Painted on the

@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { Prompt, SampleAnswer } from '../types';
 import { generateSampleAnswer, type SyllabusKeywordContext } from '../services/geminiService';
@@ -164,15 +164,21 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
   // between prompts, so a mark selected for a previous (larger) question
   // would otherwise silently persist — and could even exceed the current
   // question's totalMarks. Default to the suggested mark (targeting a missing band).
+  //
+  // On opening only. The suggestion moves as each answer of a batch is saved, and
+  // resetting on that cleared the progress, the selection and the held-back repeats
+  // while the batch was still running.
+  const suggestedMarkRef = useRef(suggestedMark);
+  suggestedMarkRef.current = suggestedMark;
   useEffect(() => {
     if (isOpen) {
-      setSelectedMarks([suggestedMark]);
+      setSelectedMarks([suggestedMarkRef.current]);
       setIsLoading(false);
       setProgress(null);
       setError(null);
       setDuplicates([]);
     }
-  }, [isOpen, prompt.id, prompt.totalMarks, suggestedMark]);
+  }, [isOpen, prompt.id, prompt.totalMarks]);
 
   const toggleMark = (mark: number) => {
     setSelectedMarks((prev) =>
@@ -356,8 +362,8 @@ const SampleAnswerGeneratorModal: React.FC<SampleAnswerGeneratorModalProps> = ({
                 <div className="flex-1 min-w-0">
                   <h3 className="text-sm font-bold text-amber-300 light:text-amber-800">
                     {duplicates.length === 1
-                      ? 'One answer repeats an exemplar already at that mark'
-                      : `${duplicates.length} answers repeat exemplars already at their mark`}
+                      ? 'One answer repeats a sample answer already at that mark'
+                      : `${duplicates.length} answers repeat sample answers already at their mark`}
                   </h3>
                   <p className="text-xs leading-relaxed text-amber-200/80 light:text-amber-800/90 mt-1">
                     Nothing below has been saved yet. A level holding two answers that say the same

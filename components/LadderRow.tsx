@@ -218,7 +218,7 @@ const LadderRow: React.FC<LadderRowProps> = ({
       {linked && (
         <p className={LADDER_LINKED_BADGE}>
           <BookOpen className="w-3 h-3 shrink-0" aria-hidden="true" />
-          Matches the model answer you are reading
+          Matches the sample answer you are reading
         </p>
       )}
       {children}

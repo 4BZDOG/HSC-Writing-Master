@@ -8,6 +8,7 @@ import { getBandConfig } from '../utils/renderUtils';
 import { useEscapeKey } from '../hooks/useEscapeKey';
 import { useFocusTrap } from '../hooks/useFocusTrap';
 import { useScrollLock } from '../hooks/useScrollLock';
+import { useUnsavedChanges } from '../hooks/useUnsavedChanges';
 import {
   CREATOR_BACKDROP,
   CREATOR_SHELL,
@@ -39,9 +40,9 @@ const SampleAnswerEditorModal: React.FC<SampleAnswerEditorModalProps> = ({
   sampleToEdit,
   onSave,
 }) => {
-  // Escape closes this modal like every other modal surface.
-  useEscapeKey(isOpen, onClose);
   useScrollLock(isOpen);
+  // An imported answer can arrive with no mark, which the field shows as 0.
+  const startingMark = Number.isFinite(sampleToEdit.mark) ? sampleToEdit.mark : 0;
   const [answerText, setAnswerText] = useState('');
   const [mark, setMark] = useState(0);
   const [band, setBand] = useState(1);
@@ -62,12 +63,30 @@ const SampleAnswerEditorModal: React.FC<SampleAnswerEditorModalProps> = ({
 
   useEffect(() => {
     if (isOpen && sampleToEdit) {
-      setAnswerText(sampleToEdit.answer);
-      setMark(sampleToEdit.mark);
+      setAnswerText(sampleToEdit.answer ?? '');
+      setMark(startingMark);
       setBand(sampleToEdit.band);
       setError(null);
     }
   }, [isOpen, sampleToEdit]);
+
+  const isDirty =
+    isOpen &&
+    (answerText !== (sampleToEdit.answer ?? '') ||
+      mark !== startingMark ||
+      band !== sampleToEdit.band);
+  useUnsavedChanges(isDirty, 'This sample answer has changes that are not saved.');
+
+  // Escape and a press outside are easy to do by accident, so they never throw an edit
+  // away. Cancel and the close button are deliberate, so they do.
+  const handleStrayClose = () => {
+    if (isDirty) {
+      setError('You have unsaved changes. Save them, or choose Cancel to discard them.');
+      return;
+    }
+    onClose();
+  };
+  useEscapeKey(isOpen, handleStrayClose);
 
   const handleMarkChange = (val: number) => {
     setMark(val);
@@ -77,7 +96,11 @@ const SampleAnswerEditorModal: React.FC<SampleAnswerEditorModalProps> = ({
   };
 
   const handleSave = () => {
-    if (mark < 0 || mark > prompt.totalMarks) {
+    if (!answerText.trim()) {
+      setError('Write the answer before you save it.');
+      return;
+    }
+    if (!Number.isFinite(mark) || mark < 0 || mark > prompt.totalMarks) {
       setError(`Mark must be between 0 and ${prompt.totalMarks}.`);
       return;
     }
@@ -96,7 +119,7 @@ const SampleAnswerEditorModal: React.FC<SampleAnswerEditorModalProps> = ({
   if (!isOpen || !sampleToEdit) return null;
 
   return createPortal(
-    <div className={CREATOR_BACKDROP} onClick={onClose}>
+    <div className={CREATOR_BACKDROP} onClick={handleStrayClose}>
       <div
         ref={dialogRef}
         tabIndex={-1}
@@ -210,8 +233,19 @@ const SampleAnswerEditorModal: React.FC<SampleAnswerEditorModalProps> = ({
             </div>
           </div>
 
+          {(sampleToEdit.feedback || sampleToEdit.quickTip) &&
+            (answerText !== sampleToEdit.answer || mark !== sampleToEdit.mark) && (
+              <p className="text-xs text-muted">
+                The marker's commentary was written for the saved version. Recalibrate this answer
+                after you save to bring it up to date.
+              </p>
+            )}
+
           {error && (
-            <div className="p-4 rounded-xl border border-red-500/50 light:border-red-200 bg-red-500/10 light:bg-red-50 flex items-start gap-3 animate-fade-in">
+            <div
+              role="alert"
+              className="p-4 rounded-xl border border-red-500/50 light:border-red-200 bg-red-500/10 light:bg-red-50 flex items-start gap-3 animate-fade-in"
+            >
               <AlertCircle className="w-5 h-5 text-red-400 light:text-red-700 flex-shrink-0 mt-0.5" />
               <p className="text-xs text-red-300 light:text-red-700">{error}</p>
             </div>

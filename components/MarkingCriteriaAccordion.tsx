@@ -382,13 +382,13 @@ const MarkingCriteriaManager: React.FC<MarkingCriteriaAccordionProps> = ({
                         <button
                           type="button"
                           onClick={() => requestOpenExemplar(prompt.id, exemplarMark)}
-                          aria-label={`See the model answer for ${exemplarMark} ${exemplarMark === 1 ? 'mark' : 'marks'}`}
+                          aria-label={`See the sample answer for ${exemplarMark} ${exemplarMark === 1 ? 'mark' : 'marks'}`}
                           // On a phone the link is a small text link, and on a band's wash
                           // in the dark theme its ink is light (the slate-900 is the solid's).
                           className={`${LADDER_LINK} max-sm:dark:text-slate-100`}
                         >
                           <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
-                          Model answer
+                          Sample answer
                         </button>
                       ) : undefined
                     }

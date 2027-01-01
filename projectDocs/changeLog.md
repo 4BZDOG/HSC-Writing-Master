@@ -1,3 +1,9 @@
+## [Unreleased] - 2027-01-01 (Sample answers: clearer, and harder to break)
+
+- **Clearer.** The panel says "sample answer" throughout, in place of "exemplar" and "model answer", since an answer at 1/6 is not a model. An open answer says in a sentence who wrote it, and that AI writing can contain mistakes. Each open level ends with "Compare with the 5/6 answer", which opens the next one up. Copy says so when the browser refuses it.
+- **Fixed (reading).** A marking guide link to a level that the filter was hiding now clears the filter. An open level no longer carries over to the next question. An answer with no mark, a mark above the question's total or no text is left off the ladder, and staff get a button to fix it.
+- **Fixed (staff tools).** Generating a batch no longer loses its progress, its selection or its held-back repeats as answers land. Recalibrating no longer overwrites an answer edited during the run. The editor won't save a blank answer, and Escape or a press outside no longer discards an edit.
+
 ## [Unreleased] - 2026-12-29 (Modern History: fact-check of 4-mark questions, batch 9)
 
 - **Checked (DATA_VERSION 2.164.0).** Thirty-three 4-mark Year 12 questions from #758 across Cold War, Israel and Lebanon, the Pacific War, and the Vietnam and Gulf conflicts were checked against web pages. Unconfirmed details were corrected or removed. No ladder rows, marks or verbs changed.

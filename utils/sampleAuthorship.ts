@@ -54,6 +54,19 @@ export const describeOrigin = (
     : 'Written by the AI from the question and the marking guide';
 };
 
+/**
+ * The sentence an open sample answer carries about who wrote it. An answer with the
+ * AI's wording in it also says that it can be wrong, because a student reads a marked
+ * answer as a checked one and nobody has checked its facts.
+ */
+export const originNote = (
+  sample: Pick<SampleAnswer, 'source' | 'derivedFromStudent' | 'authorship'>
+): string => {
+  const origin = originOf(sample);
+  const note = `${describeOrigin(sample)}.`;
+  return origin === 'ai' || origin === 'ai-human' ? `${note} It can contain mistakes.` : note;
+};
+
 /** True for a sample this device saved from a student's own marking or improving. */
 export const isOwnSample = (sample: Pick<SampleAnswer, 'savedAt'>): boolean =>
   typeof sample.savedAt === 'number';

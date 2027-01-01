@@ -145,7 +145,7 @@ export const LADDER_BODY = `flex-1 min-w-0 p-4 ${LADDER_ROW_PHONE_INSET}`;
 export const LADDER_FOOTER = 'mt-3 flex flex-wrap items-center gap-2';
 
 /** The jump between a guide row and its exemplar, in both directions: the guide's
- *  "Model answer" and the exemplar's "View marking criterion". The two are one link, so
+ *  "Sample answer" and the exemplar's "View marking criterion". The two are one link, so
  *  they share this token and differ only in their icon and wording.
  *
  *  From `sm` it is a white pill with slate ink, the same in both themes, so it reads on
@@ -172,7 +172,7 @@ export const LADDER_LINK_TRAILING = `${LADDER_LINK} ml-auto`;
  *  shadow. */
 export const LADDER_LINKED = 'ladder-linked';
 
-/** The badge that says why a linked row is lit: "Matches the model answer you are
+/** The badge that says why a linked row is lit: "Matches the sample answer you are
  *  reading". A white pill with slate ink in the light theme and a smoked one in the
  *  dark, the same chip ground `LADDER_LINK` uses, so it reads as a label on the
  *  row and not as part of its fill. Painted on the row's band fill, which is strongest

@@ -7,7 +7,7 @@ import { LADDER_LINK } from '../../utils/ladderChrome';
 import type { Prompt, PromptVerb, SampleAnswer } from '../../types';
 
 /**
- * A guide row that has an exemplar at its level shows a "Model answer" control.
+ * A guide row that has an exemplar at its level shows a "Sample answer" control.
  * Pressing it asks the Sample Answers panel for that mark, and the row says which
  * mark it will open in its label, so the student is never sent to an exemplar
  * they did not ask for.
@@ -46,7 +46,7 @@ const renderGuide = (criteria: string, p: Prompt) =>
     />
   );
 
-const chips = () => screen.queryAllByRole('button', { name: /see the model answer/i });
+const chips = () => screen.queryAllByRole('button', { name: /see the sample answer/i });
 
 const FOUR_ROWS = [
   '4 marks: Provides a complete analysis',
@@ -55,22 +55,22 @@ const FOUR_ROWS = [
   '1 mark: Identifies a point',
 ].join('\n');
 
-describe('the Model answer control on a guide row', () => {
+describe('the Sample answer control on a guide row', () => {
   it('appears on each row that has an exemplar, and only on those', () => {
     renderGuide(FOUR_ROWS, prompt('ANALYSE', 4, [4, 2]));
 
     expect(chips()).toHaveLength(2);
-    expect(screen.getByRole('button', { name: 'See the model answer for 4 marks' })).toBeTruthy();
-    expect(screen.getByRole('button', { name: 'See the model answer for 2 marks' })).toBeTruthy();
-    expect(screen.queryByRole('button', { name: /model answer for 3 marks/i })).toBeNull();
-    expect(screen.queryByRole('button', { name: /model answer for 1 mark/i })).toBeNull();
+    expect(screen.getByRole('button', { name: 'See the sample answer for 4 marks' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'See the sample answer for 2 marks' })).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /sample answer for 3 marks/i })).toBeNull();
+    expect(screen.queryByRole('button', { name: /sample answer for 1 mark/i })).toBeNull();
   });
 
-  it('is labelled with the words "Model answer" on the face of the control', () => {
+  it('is labelled with the words "Sample answer" on the face of the control', () => {
     renderGuide(FOUR_ROWS, prompt('ANALYSE', 4, [4]));
     expect(
-      screen.getByRole('button', { name: /see the model answer for 4 marks/i }).textContent
-    ).toMatch(/Model answer/);
+      screen.getByRole('button', { name: /see the sample answer for 4 marks/i }).textContent
+    ).toMatch(/Sample answer/);
   });
 
   it('is not shown when the question has no exemplars at all', () => {
@@ -84,7 +84,7 @@ describe('the Model answer control on a guide row', () => {
     window.addEventListener(OPEN_EXEMPLAR_EVENT, listen);
 
     renderGuide(FOUR_ROWS, prompt('ANALYSE', 4, [4, 2]));
-    fireEvent.click(screen.getByRole('button', { name: 'See the model answer for 2 marks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'See the sample answer for 2 marks' }));
 
     window.removeEventListener(OPEN_EXEMPLAR_EVENT, listen);
     expect(heard).toEqual([{ promptId: 'p-model', mark: 2 }]);
@@ -96,7 +96,7 @@ describe('the Model answer control on a guide row', () => {
     window.addEventListener(OPEN_EXEMPLAR_EVENT, listen);
 
     renderGuide('3-4 marks: Sound analysis\n1-2 marks: Basic', prompt('ANALYSE', 4, [3, 4, 1]));
-    fireEvent.click(screen.getByRole('button', { name: 'See the model answer for 4 marks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'See the sample answer for 4 marks' }));
 
     window.removeEventListener(OPEN_EXEMPLAR_EVENT, listen);
     expect(heard).toEqual([{ promptId: 'p-model', mark: 4 }]);
@@ -106,7 +106,7 @@ describe('the Model answer control on a guide row', () => {
     // EVALUATE on 4 marks: mark 4 earns Band 5, so the Band 5 row has the exemplar.
     renderGuide('Band 5: Comprehensive evaluation\nBand 3: Basic', prompt('EVALUATE', 4, [4]));
 
-    expect(screen.getByRole('button', { name: 'See the model answer for 4 marks' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'See the sample answer for 4 marks' })).toBeTruthy();
     expect(chips()).toHaveLength(1);
     // The band row says its band once, in its label, and gets no second caption.
     expect(screen.getAllByText('Band 5')).toHaveLength(1);
@@ -114,12 +114,12 @@ describe('the Model answer control on a guide row', () => {
 
   it('uses the singular for a single mark', () => {
     renderGuide('1 mark: Identifies a point', prompt('IDENTIFY', 1, [1]));
-    expect(screen.getByRole('button', { name: 'See the model answer for 1 mark' })).toBeTruthy();
+    expect(screen.getByRole('button', { name: 'See the sample answer for 1 mark' })).toBeTruthy();
   });
 
   it('keeps a touch target of at least 44px on a phone', () => {
     renderGuide(FOUR_ROWS, prompt('ANALYSE', 4, [4]));
-    const chip = screen.getByRole('button', { name: /see the model answer/i });
+    const chip = screen.getByRole('button', { name: /see the sample answer/i });
     expect(chip.className).toContain(LADDER_LINK);
     expect(chip.className).toContain('min-h-11');
   });

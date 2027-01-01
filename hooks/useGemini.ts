@@ -780,7 +780,10 @@ export const useGemini = ({
       const samples = sampleIds ? all.filter((s) => sampleIds.includes(s.id)) : all;
       if (samples.length === 0) return;
 
-      showToast(`Recalibrating ${samples.length} sample answers…`, 'info');
+      showToast(
+        `Recalibrating ${samples.length} sample answer${samples.length === 1 ? '' : 's'}…`,
+        'info'
+      );
 
       // Create a "Clean" prompt context with no existing samples.
       // This forces the AI to grade purely against the rubric, preventing circular validation
@@ -821,7 +824,6 @@ export const useGemini = ({
         } catch (e) {
           console.error(`Failed to recalibrate sample ${sample.id}`, e);
           failedIds.push(sample.id);
-          updates.push(sample); // Keep original on failure
         } finally {
           // Report after every sample — succeeded or failed — so the modal's
           // progress bar advances one step per metered call, not just on wins.
@@ -837,7 +839,14 @@ export const useGemini = ({
         const byId = new Map(updates.map((u) => [u.id, u]));
         updateCourses((draft) => {
           findAndUpdateItem(draft, statePath, (p: Draft<Prompt>) => {
-            p.sampleAnswers = (p.sampleAnswers || []).map((s) => byId.get(s.id) ?? s);
+            p.sampleAnswers = (p.sampleAnswers || []).map((s) => {
+              const marked = byId.get(s.id);
+              // An answer rewritten while the batch ran keeps its new text, and its own
+              // mark: the one that came back belongs to the old words.
+              if (!marked || marked.answer !== s.answer) return s;
+              const { mark, band, feedback, quickTip } = marked;
+              return { ...s, mark, band, feedback, quickTip };
+            });
           });
         });
         if (failedIds.length > 0) {

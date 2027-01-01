@@ -9,9 +9,11 @@ import {
   ORIGIN_ORDER,
   describeOrigin,
   isOwnSample,
+  originNote,
   originOf,
   type SampleOrigin,
 } from '../utils/sampleAuthorship';
+import { splitReadableSamples } from '../utils/readableSamples';
 import {
   onText,
   prescribedTextsOf,
@@ -48,6 +50,7 @@ import {
   useOpenExemplarRequest,
 } from '../utils/ladderLink';
 import {
+  SAMPLE_ABOUT,
   SAMPLE_ACTION,
   SAMPLE_ACTION_DIVIDER,
   SAMPLE_ACTION_GROUP,
@@ -69,6 +72,7 @@ import {
   SAMPLE_EMPTY,
   SAMPLE_LOCKED,
   SAMPLE_LOCKED_CTA,
+  SAMPLE_NEXT,
   SAMPLE_NOTE_TEXT,
   SAMPLE_NOTE_TOGGLE,
   SAMPLE_PAGE,
@@ -110,8 +114,10 @@ import {
   User as UserIcon,
   BookOpen,
   Zap,
+  ArrowUp,
   Copy,
   Check,
+  X,
   Bookmark,
   ZoomIn,
   ZoomOut,
@@ -154,6 +160,12 @@ interface GroupedSampleAnswers {
   /** Band for this mark level, derived via the Verb Gate (promptBandForMark). */
   calculatedBand: number;
 }
+
+/** "1 word", "126 words". */
+const wordsLabel = (text: string | undefined): string => {
+  const words = countWords(text);
+  return `${words} ${words === 1 ? 'word' : 'words'}`;
+};
 
 /** Exemplar chips shown at a mark level before the rest fold behind "+N more". */
 const VISIBLE_VARIANTS = 4;
@@ -336,6 +348,10 @@ interface ExemplarRowProps {
   fontSize: number;
   /** The guide's row for this level, when the guide has one. */
   criterion?: MarkingCriteriaItem;
+  /** The mark of the level above this one, when there is one to compare with. */
+  nextMark?: number;
+  /** Opens another level and moves the reader to it. */
+  onOpenLevel: (mark: number) => void;
 }
 
 const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
@@ -352,10 +368,12 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
     canModify,
     fontSize,
     criterion,
+    nextMark,
+    onOpenLevel,
   }) => {
     useViewer(); // The lock below reads the plan from storage: draw again when the account changes.
     const [currentIndex, setCurrentIndex] = useState(0);
-    const [isCopied, setIsCopied] = useState(false);
+    const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle');
     const [feedbackExpanded, setFeedbackExpanded] = useState(true);
     // A generated batch can leave a dozen exemplars at one mark. The picker
     // shows the first few — which, after the trustworthiness sort, are the ones
@@ -371,7 +389,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
     const phone = usePhoneWidth();
     // The tabs by index, so the arrow keys can move focus with the selection.
     const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
-    // The "Copied" confirmation's timer. It is cleared when the row unmounts, so it
+    // The copy button's result, "Copied" or "Couldn't copy", and its timer. It is cleared when the row unmounts, so it
     // cannot set state on a row that has gone.
     const copiedTimer = useRef<number | undefined>(undefined);
     useEffect(() => () => window.clearTimeout(copiedTimer.current), []);
@@ -441,16 +459,17 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
     };
 
     const handleCopy = async () => {
+      let result: 'copied' | 'failed' = 'copied';
       try {
         await navigator.clipboard.writeText(cleanMarkdown(currentSample.answer));
       } catch {
-        // The browser refused the clipboard, so nothing was copied and nothing
-        // should say "Copied". The text is still on the page to select by hand.
-        return;
+        // The browser refused the clipboard. Say so, or the press looks like it
+        // worked. The text is still on the page to select by hand.
+        result = 'failed';
       }
-      setIsCopied(true);
+      setCopyState(result);
       window.clearTimeout(copiedTimer.current);
-      copiedTimer.current = window.setTimeout(() => setIsCopied(false), 2000);
+      copiedTimer.current = window.setTimeout(() => setCopyState('idle'), 2500);
     };
 
     // The selector is a tablist, so it takes the arrow keys, Home and End, and only the
@@ -477,6 +496,8 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
       tabRefs.current[next]?.focus();
     };
 
+    const copyLabel =
+      copyState === 'copied' ? 'Copied' : copyState === 'failed' ? "Couldn't copy" : 'Copy';
     const flagged = currentSample.contentFlag?.status === 'open';
     const hasPicker = group.answers.length > 1;
     const hiddenVariants = group.answers.length - visibleVariants.length;
@@ -549,12 +570,10 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                     </span>
                   )}
                   {!locked && (
-                    <span className={SAMPLE_ROW_FIGURE}>
-                      {countWords(currentSample.answer)} words
-                    </span>
+                    <span className={SAMPLE_ROW_FIGURE}>{wordsLabel(currentSample.answer)}</span>
                   )}
                   {hasPicker && (
-                    <span className={SAMPLE_ROW_FIGURE}>{group.answers.length} exemplars</span>
+                    <span className={SAMPLE_ROW_FIGURE}>{group.answers.length} answers</span>
                   )}
                 </span>
                 <ChevronDown
@@ -618,12 +637,12 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                       chooses which paper is shown, and the paper is the centre of the
                       row. The paper is headed by the band's solid bar, and its foot holds
                       the metrics and the actions, so they belong to the answer. */}
-                  <div role="group" aria-label="Model answer" className={SAMPLE_ANSWER}>
+                  <div role="group" aria-label="Sample answer" className={SAMPLE_ANSWER}>
                     {hasPicker && (
                       <div className={SAMPLE_PICKER_ROW}>
                         <div
                           role="tablist"
-                          aria-label="Exemplars at this mark"
+                          aria-label="Answers at this mark"
                           className={SAMPLE_PICKER}
                           onKeyDown={handleTabKey}
                         >
@@ -683,7 +702,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                       {!phone && (
                         <div className={`${SAMPLE_PAGE_BAR} ${LADDER_SOLID}`}>
                           <span className="flex items-center gap-2 max-sm:hidden">
-                            <span className={ZONE_LABEL}>Model answer</span>
+                            <span className={ZONE_LABEL}>Sample answer</span>
                             <span className={ZONE_FIGURE} aria-hidden="true">
                               ·
                             </span>
@@ -727,12 +746,12 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                               />
                             </div>
                             <p className="text-sm font-semibold text-slate-900 dark:text-white">
-                              A Band {displayBand} exemplar at {group.mark}/{prompt.totalMarks}
+                              A Band {displayBand} answer at {group.mark}/{prompt.totalMarks}
                             </p>
                             <p className="text-xs leading-relaxed text-slate-700 dark:text-slate-300 max-w-xl">
-                              It is written and marked. Exemplars above Band{' '}
-                              {freeTierLimits().maxSampleBand} are held back until your plan covers
-                              them. {describeAccess('sampleAnswers').explanation}
+                              This answer is ready to read. Your plan covers sample answers up to
+                              Band {freeTierLimits().maxSampleBand}.{' '}
+                              {describeAccess('sampleAnswers').explanation}
                             </p>
                             <button
                               onClick={() => requestUpgrade('sampleAnswers')}
@@ -744,6 +763,9 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                         </div>
                       ) : (
                         <>
+                          {/* Who wrote it, in a sentence. The badge above has the same
+                              words as a tooltip, which a touch screen never shows. */}
+                          <p className={SAMPLE_ABOUT}>{originNote(currentSample)}</p>
                           {/* The exemplar, in the reading face at the shared size. */}
                           <div className={SAMPLE_PAGE_TEXT} style={{ fontSize: `${fontSize}px` }}>
                             {renderFormattedText(
@@ -786,26 +808,33 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                                 <button
                                   type="button"
                                   onClick={handleCopy}
-                                  aria-label={isCopied ? 'Copied' : 'Copy'}
+                                  aria-label={copyLabel}
                                   className={`${SAMPLE_ACTION} ${SAMPLE_ACTION_PHONE_ICON}`}
                                 >
-                                  {isCopied ? (
+                                  {copyState === 'copied' ? (
                                     <Check className="w-3 h-3" aria-hidden="true" />
+                                  ) : copyState === 'failed' ? (
+                                    <X className="w-3 h-3" aria-hidden="true" />
                                   ) : (
                                     <FileText className="w-3 h-3" aria-hidden="true" />
                                   )}
-                                  <span className="max-sm:hidden">
-                                    {isCopied ? 'Copied' : 'Copy'}
-                                  </span>
+                                  <span className="max-sm:hidden">{copyLabel}</span>
                                 </button>
+                                <span role="status" className="sr-only">
+                                  {copyState === 'copied'
+                                    ? 'Answer copied'
+                                    : copyState === 'failed'
+                                      ? "Couldn't copy. Select the text and copy it instead."
+                                      : ''}
+                                </span>
                                 <button
                                   type="button"
                                   onClick={() => onFlag(currentSample)}
                                   className={flagged ? FLAG_ACTIVE : SAMPLE_ACTION_ICON}
                                   title={
                                     flagged
-                                      ? 'This sample is flagged for review — click to view'
-                                      : 'Something off about this sample? Flag it for review'
+                                      ? 'This answer is flagged for review. Open the flag.'
+                                      : 'Does something look wrong? Flag this answer for review'
                                   }
                                 >
                                   <Flag
@@ -880,7 +909,7 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                             aria-hidden="true"
                             className={`w-3 h-3 transition-transform duration-200 ${feedbackExpanded ? '' : '-rotate-90'}`}
                           />
-                          {feedbackExpanded ? 'Hide Feedback' : 'Show Feedback'}
+                          {feedbackExpanded ? 'Hide feedback' : 'Show feedback'}
                         </button>
                       </div>
                       <div
@@ -919,6 +948,21 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
                       </div>
                     </div>
                   )}
+
+                  {/* The point of a ladder is the difference between two rungs, so the
+                      row ends with a way up to the next one. */}
+                  {nextMark !== undefined && (
+                    <div className={SAMPLE_NEXT}>
+                      <button
+                        type="button"
+                        onClick={() => onOpenLevel(nextMark)}
+                        className={SAMPLE_ACTION}
+                      >
+                        <ArrowUp className="w-3.5 h-3.5" aria-hidden="true" />
+                        Compare with the {nextMark}/{prompt.totalMarks} answer
+                      </button>
+                    </div>
+                  )}
                 </div>
               </div>
             </div>
@@ -943,7 +987,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
   onFontSizeChange,
 }) => {
   const [openGroupMark, setOpenGroupMark] = useState<number | null>(null);
-  // Bumped to open the panel from outside it: a guide row's "Model answer", or a
+  // Bumped to open the panel from outside it: a guide row's "Sample answer", or a
   // batch of exemplars that has just been generated. AccordionSection opens on a
   // change to this number, so the panel never has to own its own open state here.
   const [openSignal, setOpenSignal] = useState(0);
@@ -986,9 +1030,16 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
     [prompt.totalMarks, prompt.verb]
   );
 
+  // An answer with no usable mark or no text has no place on the ladder: it drew a
+  // blank page or a row marked "undefined". It is left off, and a curator is told.
+  const { readable, unreadable } = useMemo(
+    () => splitReadableSamples(prompt.sampleAnswers, prompt.totalMarks),
+    [prompt.sampleAnswers, prompt.totalMarks]
+  );
+
   const groupedAnswers = useMemo(() => {
     const groups: Record<number, GroupedSampleAnswers> = {};
-    (prompt.sampleAnswers || []).forEach((sa) => {
+    readable.forEach((sa) => {
       if (!groups[sa.mark]) {
         groups[sa.mark] = {
           mark: sa.mark,
@@ -1000,7 +1051,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
     });
     Object.values(groups).forEach((g) => g.answers.sort(byTrustworthiness));
     return Object.values(groups).sort((a, b) => b.mark - a.mark);
-  }, [prompt]);
+  }, [prompt, readable]);
 
   // The marks already on the question, for the revision dialog. A fresh array per
   // render would hand that dialog a new prop every time the panel re-renders.
@@ -1014,7 +1065,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
   );
 
   const totalSamples = groupedAnswers.reduce((sum, g) => sum + g.answers.length, 0);
-  const ownCount = (prompt.sampleAnswers ?? []).filter(isOwnSample).length;
+  const ownCount = readable.filter(isOwnSample).length;
 
   /**
    * The header's second line: the question's marks, then the exemplar TOTAL and the
@@ -1024,10 +1075,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
    */
   // A question answered on the student's own text holds a ladder for every text.
   // The reader picks theirs once; every level then shows the answers on it.
-  const prescribedTexts = useMemo(
-    () => prescribedTextsOf(prompt.sampleAnswers ?? []),
-    [prompt.sampleAnswers]
-  );
+  const prescribedTexts = useMemo(() => prescribedTextsOf(readable), [readable]);
   const [chosenText, setChosenText] = useState<string | null>(() =>
     rememberedTextAmong(prescribedTexts)
   );
@@ -1038,7 +1086,11 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
   // answers, or for the ones written without AI, finds them without opening each
   // level and stepping through its strip.
   const [originFilter, setOriginFilter] = useState<OriginFilter>('all');
-  useEffect(() => setOriginFilter('all'), [prompt.id]);
+  // Another question is another ladder: neither the filter nor the open level carries over.
+  useEffect(() => {
+    setOriginFilter('all');
+    setOpenGroupMark(null);
+  }, [prompt.id]);
   const onChosenText = useMemo(
     () => groupedAnswers.map((g) => ({ ...g, answers: onText(g.answers, chosenText) })),
     [groupedAnswers, chosenText]
@@ -1086,26 +1138,33 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
 
   const subtitle =
     groupedAnswers.length > 0
-      ? `${marksLabel(prompt.totalMarks)} · ${totalSamples} exemplar${totalSamples === 1 ? '' : 's'} · ${groupedAnswers.length} level${groupedAnswers.length === 1 ? '' : 's'}${ownCount > 0 ? ` · ${ownCount} yours` : ''}`
-      : `${marksLabel(prompt.totalMarks)} · No exemplars yet`;
+      ? `${marksLabel(prompt.totalMarks)} · ${totalSamples} answer${totalSamples === 1 ? '' : 's'} · ${groupedAnswers.length} level${groupedAnswers.length === 1 ? '' : 's'}${ownCount > 0 ? ` · ${ownCount} yours` : ''}`
+      : `${marksLabel(prompt.totalMarks)} · No answers yet`;
 
   /** Opens the panel, then the row at `mark`. The one way both an outside request
    *  and a freshly generated exemplar open the panel, so they cannot drift. */
   const openLevel = (mark: number) => {
+    // A filter can be hiding the level that was asked for. Without this the panel
+    // opened on nothing and the link looked broken.
+    if (!shownGroups.some((g) => g.mark === mark)) setOriginFilter('all');
     setOpenSignal((n) => n + 1);
     setOpenGroupMark(mark);
   };
 
-  // A guide row's "Model answer" asks for its level. The nearest level stands in
+  /** Opens a level and, once it is drawn, brings it into view with the focus on it. */
+  const goToLevel = (mark: number) => {
+    pendingFocusMark.current = mark;
+    openLevel(mark);
+  };
+
+  // A guide row's "Sample answer" asks for its level. The nearest level stands in
   // when the mark does not match one exactly, so the panel opens somewhere sensible.
   useOpenExemplarRequest(prompt.id, (requested) => {
     const target = nearestExemplarMark(
       groupedAnswers.map((g) => g.mark),
       requested
     );
-    if (target === undefined) return;
-    pendingFocusMark.current = target;
-    openLevel(target);
+    if (target !== undefined) goToLevel(target);
   });
 
   // After a cross-link has opened its level, bring that row into view and move
@@ -1152,7 +1211,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
           a row of its own above the exemplars. */}
       <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
         <p className="t-label text-slate-600 dark:text-slate-400">
-          Model answers for each mark, with the criterion they meet.
+          Read an answer at each mark, compare it with yours, then see what the next mark adds.
         </p>
         <div className={SAMPLE_TOOLS}>
           <div className={SAMPLE_ZOOM}>
@@ -1189,7 +1248,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
                   className={`${SAMPLE_AI_BUTTON} sm:px-2.5 sm:h-[30px]`}
                   aria-label="Recalibrate samples with AI"
                   aria-busy={isRecalibrating || undefined}
-                  title="Recalibrate samples with AI — choose which ones"
+                  title="Mark the sample answers again with AI. You choose which ones."
                 >
                   {isRecalibrating ? (
                     <BandSpinner size="sm" />
@@ -1270,9 +1329,28 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
           })}
         </div>
       )}
+      {canCurate && unreadable.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 rounded-xl border border-amber-600/50 bg-amber-500/10 px-3 py-2 text-sm text-amber-900 dark:border-amber-400/40 dark:text-amber-200">
+          <span>
+            {unreadable.length === 1
+              ? '1 sample answer is hidden because its mark or text is missing or wrong.'
+              : `${unreadable.length} sample answers are hidden because their marks or text are missing or wrong.`}
+          </span>
+          {unreadable.map((sa, i) => (
+            <button
+              key={sa.id ?? i}
+              type="button"
+              onClick={() => setEditorTarget(sa)}
+              className={SAMPLE_ACTION}
+            >
+              {unreadable.length === 1 ? 'Fix it' : `Fix answer ${i + 1}`}
+            </button>
+          ))}
+        </div>
+      )}
       {groupedAnswers.length > 0 ? (
         <div className={LADDER_STACK}>
-          {shownGroups.map((group) => (
+          {shownGroups.map((group, index) => (
             <ExemplarRow
               // Keyed by the text and the filter too: a row's place in its strip of
               // exemplars means nothing once the strip holds different ones.
@@ -1289,6 +1367,9 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
               canModify={canCurate}
               fontSize={fontSize}
               criterion={criterionForMark(guideRows, group.mark, group.calculatedBand)}
+              // The groups run from the highest mark down, so the one before is the next up.
+              nextMark={shownGroups[index - 1]?.mark}
+              onOpenLevel={goToLevel}
             />
           ))}
         </div>
@@ -1299,13 +1380,13 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
             aria-hidden="true"
           />
           <p className="t-label text-slate-700 dark:text-slate-300">
-            No model responses available yet.
+            No sample answers for this question yet.
           </p>
-          {canCurate && (
-            <p className="t-label text-slate-700 dark:text-slate-300">
-              Click generate to create exemplary answers.
-            </p>
-          )}
+          <p className="t-label text-slate-700 dark:text-slate-300">
+            {canGenerate
+              ? 'Use Generate to write the first one.'
+              : 'The marking guide shows what each mark needs.'}
+          </p>
         </div>
       )}
     </div>
@@ -1340,6 +1421,8 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
           // Open the panel behind the modal as the batch lands. A teacher who
           // just generated five exemplars into a folded card had nothing to
           // show for it but a toast, and the panel defaults to folded.
+          // Its author may not be the kind the filter is showing, so the filter goes too.
+          setOriginFilter('all');
           openLevel(answer.mark);
           onSampleAnswerGenerated(answer);
         }}
@@ -1414,7 +1497,7 @@ const SampleAnswersAccordion: React.FC<SampleAnswersAccordionProps> = ({
           if (deleteTargetId) onDeleteSampleAnswer(deleteTargetId);
         }}
         title="Delete this sample answer?"
-        message="The model response will be removed from this question. This cannot be undone."
+        message="The answer will be removed from this question. This cannot be undone."
         confirmButtonText="Delete"
         isDestructive
       />

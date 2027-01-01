@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Prompt, SampleAnswer } from '../types';
 import { ORIGIN_LABEL, originOf } from '../utils/sampleAuthorship';
@@ -117,15 +117,19 @@ const RecalibrateSamplesModal: React.FC<RecalibrateSamplesModalProps> = ({
     [rows]
   );
 
+  // On opening only. `rows` changes whenever the question does, and resetting on that
+  // threw away the selection, and the progress of a run that was still going.
+  const defaultIdsRef = useRef<string[]>([]);
+  // Default to the samples that look wrong, falling back to everything when
+  // nothing does — the common case is "fix the drift", not "re-mark the lot".
+  defaultIdsRef.current = mismatchedIds.length > 0 ? mismatchedIds : rows.map((r) => r.sample.id);
   useEffect(() => {
     if (isOpen) {
-      // Default to the samples that look wrong, falling back to everything when
-      // nothing does — the common case is "fix the drift", not "re-mark the lot".
-      setSelected(mismatchedIds.length > 0 ? mismatchedIds : rows.map((r) => r.sample.id));
+      setSelected(defaultIdsRef.current);
       setIsRunning(false);
       setProgress(null);
     }
-  }, [isOpen, prompt.id, mismatchedIds, rows]);
+  }, [isOpen, prompt.id]);
   const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
 
   if (!isOpen) return null;

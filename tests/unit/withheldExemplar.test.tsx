@@ -72,7 +72,7 @@ describe('an exemplar the server withheld', () => {
     renderWith([sample({ mark: 14, answer: '', withheld: true })]);
     // The band and the mark: enough for a student to judge whether it is worth
     // paying for, which is the entire argument for keeping the row.
-    expect(screen.getByText(/A Band \d exemplar at 14\/15/)).toBeTruthy();
+    expect(screen.getByText(/A Band \d answer at 14\/15/)).toBeTruthy();
     expect(screen.getByRole('button', { name: /coming soon/i })).toBeTruthy();
   });
 
