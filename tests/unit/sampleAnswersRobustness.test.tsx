@@ -148,12 +148,14 @@ describe('the editor keeps an edit from being lost or saved broken', () => {
 });
 
 describe('a batch outlives the changes it makes to the question', () => {
-  it('stays busy while each new answer lands in the question', async () => {
-    let finishSecond: (s: SampleAnswer) => void = () => {};
-    vi.mocked(generateSampleAnswer)
-      .mockResolvedValueOnce(sample({ id: 'g1', mark: 1, answer: 'Short.' }))
-      .mockImplementationOnce(() => new Promise((resolve) => (finishSecond = resolve)));
+  it('still says what failed once the answers that worked have landed', async () => {
+    vi.mocked(generateSampleAnswer).mockImplementation(async (_prompt, mark) => {
+      if (mark < 4) throw new Error('Model unavailable.');
+      return sample({ id: `g${mark}`, mark, answer: 'A longer answer.' });
+    });
 
+    // A parent that saves each answer, as the app does, so the question changes and the
+    // dialog's suggested mark moves while the batch is running.
     const Host = () => {
       const [answers, setAnswers] = React.useState<SampleAnswer[]>([
         sample({ id: 'top', mark: 6, answer: 'A full answer already here.' }),
@@ -171,11 +173,8 @@ describe('a batch outlives the changes it makes to the question', () => {
     fireEvent.click(screen.getByTitle(/every band that has no exemplar yet/));
     fireEvent.click(screen.getByText(/^Generate 2 sample answers$/));
     await waitFor(() => expect(generateSampleAnswer).toHaveBeenCalledTimes(2));
-    // The first answer has changed the question, and the second is still being written.
-    expect((screen.getByRole('button', { name: 'Close' }) as HTMLButtonElement).disabled).toBe(
-      true
-    );
-    await act(async () => finishSecond(sample({ id: 'g2', mark: 3, answer: 'Longer.' })));
+    await act(async () => {});
+    expect(screen.getByText(/1 of 2 could not be generated/)).toBeTruthy();
   });
 
   it('keeps the recalibration picks when the question changes underneath', () => {
