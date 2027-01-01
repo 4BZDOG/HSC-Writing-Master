@@ -50,6 +50,7 @@ const makePrompt = (verb: string, sampleAnswers: SampleAnswer[]): Prompt =>
 
 afterEach(() => {
   cleanup();
+  vi.unstubAllGlobals();
   vi.restoreAllMocks();
 });
 
@@ -97,6 +98,26 @@ describe('the Sample Answers gutter on a phone', () => {
     expect(tokensOf(shutRow)).not.toContain('max-sm:[--ladder-ring-left:4px]');
     // The other rows stay closed, so they keep the narrow gutter.
     expect(tokensOf(gutterOfLevel(3))).toContain('max-sm:w-14');
+  });
+
+  it('shows an open row its mark on a phone, where the gutter is a bare strip', () => {
+    vi.stubGlobal(
+      'matchMedia',
+      (query: string) =>
+        ({
+          matches: query.includes('max-width'),
+          media: query,
+          addEventListener: vi.fn(),
+          removeEventListener: vi.fn(),
+        }) as unknown as MediaQueryList
+    );
+    renderOpenPanel();
+    expect(document.querySelector('[data-phone-mark]')).toBeNull();
+    const level = document.querySelector<HTMLElement>('[data-exemplar-mark="5"]')!;
+    fireEvent.click(level);
+    expect(level.querySelector('[data-phone-mark]')?.textContent).toBe('5/6');
+    // The sentence for a screen reader already names the mark, so it is not said twice.
+    expect(level.querySelector('[data-phone-mark]')?.getAttribute('aria-hidden')).toBe('true');
   });
 
   it('sets an open row’s mark at the top of its gutter, beside the row header', () => {

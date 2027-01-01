@@ -561,10 +561,17 @@ const ExemplarRow: React.FC<ExemplarRowProps> = React.memo(
               </span>
               <span className={SAMPLE_ROW_HEAD}>
                 <span className={SAMPLE_ROW_META}>
+                  {/* Open on a phone, the gutter is a bare strip, so the mark is shown
+                      here. The line above already names it to a screen reader. */}
+                  {isOpen && phone && (
+                    <span aria-hidden="true" data-phone-mark className={SAMPLE_ROW_FIGURE}>
+                      {group.mark}/{prompt.totalMarks}
+                    </span>
+                  )}
                   {/* The same line whether the row is open or shut: the source and the
                       text, the flag, the length and the exemplar count. The open row
-                      does not restate its summary, because the gutter already gives the
-                      mark and the band. */}
+                      does not restate its summary, because the gutter (or, on a
+                      phone, the figure above) already gives the mark. */}
                   {locked ? (
                     <span
                       className={`${CHIP} border-slate-500 text-slate-700 dark:border-white/25 dark:text-slate-300`}
