@@ -562,6 +562,11 @@ export default defineConfig(({ mode }) => {
             if (
               id.includes('/components/Prompt') ||
               id.includes('/components/SampleAnswer') ||
+              // The sharing line on a student's own sample answer, and the question it asks.
+              // `workspace` uses the question too; left to Rollup it landed there, and
+              // `prompts` then imported `workspace` back, which is a chunk cycle.
+              id.includes('/components/OwnAnswerSharing') ||
+              id.includes('/components/StudentSharingQuestion') ||
               id.includes('/components/ReferenceMaterials')
             ) {
               return eager ? 'prompts' : undefined;
