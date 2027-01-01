@@ -55,6 +55,11 @@ const STEPS = [
   { file: 'supabase/tests/ci/03_reapply_guard.sql', what: 'arm the re-apply guard' },
   { file: 'supabase/schema.sql', what: 'schema, a second time' },
   { file: 'supabase/tests/ci/03_reapply_guard.sql', what: 'check the re-apply guard', check: true },
+  {
+    file: 'supabase/tests/student_share_tests.sql',
+    what: 'student sharing (schema §40)',
+    tests: true,
+  },
   { file: 'supabase/tests/rls_negative_tests.sql', what: 'RLS negative tests', tests: true },
   { file: 'supabase/tests/entitlement_tests.sql', what: 'entitlement tests', tests: true },
   { file: 'supabase/tests/class_roll_tests.sql', what: 'class roll tests', tests: true },

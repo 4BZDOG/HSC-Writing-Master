@@ -6549,3 +6549,167 @@ create policy answers_past_hsc on public.sample_answers as restrictive for selec
     or (select public.past_hsc_visible())
     or exists (select 1 from public.prompts p where p.id = sample_answers.prompt_id)
   );
+
+-- =============================================================================
+-- §40 · Anonymised student work in the shared library (opt-in, 31 Dec 2026)
+--
+-- Sharing is OFF until the student says yes. Their switch is `profiles.sharing_on`
+-- (default false). The app asks once, after a marked answer, with "Yes" and
+-- "Not now" as equal choices, and records when it asked in `sharing_asked_at`.
+-- The same question asks the student's age: 15 or over, or under 15
+-- (`sharing_under_15`). The student states their own age. Sharing is not offered
+-- to students under 15: answering under 15 turns the switch off, and the server
+-- refuses ('under-15'). There is no parent or carer step. Accepting the terms is
+-- not a yes.
+--
+-- Each marked human response, and its AI-improved version, can become one library
+-- sample per question. The sample carries no author (created_by is null), and
+-- student_shares is the only link back. The server (api/_lib/shareStudentWork.ts)
+-- writes copies with the service role: pending first, then approved only after it
+-- has re-read the switch and the under-15 answer.
+--
+-- Who can read a copy (restrictive policy on sample_answers, below):
+--   pending or rejected copies: admins only, not teachers;
+--   approved copies: signed-in users only, not anonymous visitors.
+--
+-- Switching sharing off, answering under 15, or deleting the account DELETES
+-- every copy and its link (withdraw_student_shares). Nothing is only archived.
+-- The student's own copies are listed by my_student_copies(), which the data
+-- download uses.
+--
+-- The app works without this section: the endpoint answers 'unavailable'.
+-- Safe to re-run: every statement is idempotent.
+-- =============================================================================
+
+alter table public.profiles
+  add column if not exists sharing_on boolean not null default false;
+alter table public.profiles
+  add column if not exists sharing_under_15 boolean not null default false;
+alter table public.profiles
+  add column if not exists sharing_asked_at timestamptz;
+
+-- True on a library sample that is a rewrite of a student's own response
+-- (source 'AI'); the library badges it as AI-improved student work.
+alter table public.sample_answers
+  add column if not exists derived_from_student boolean not null default false;
+
+-- True on a library sample that is a copy of a student's work (written by the
+-- endpoint, with created_by null). The reading rule below keys off this column.
+alter table public.sample_answers
+  add column if not exists student_copy boolean not null default false;
+
+create table if not exists public.student_shares (
+  user_id          uuid not null references public.profiles (id) on delete cascade,
+  prompt_id        uuid not null references public.prompts (id) on delete cascade,
+  kind             text not null check (kind in ('response', 'improved')),
+  sample_answer_id uuid references public.sample_answers (id) on delete set null,
+  shared_at        timestamptz not null default now(),
+  revoked_at       timestamptz,
+  primary key (user_id, prompt_id, kind)
+);
+create index if not exists idx_student_shares_sample on public.student_shares (sample_answer_id);
+
+alter table public.student_shares enable row level security;
+revoke all on public.student_shares from anon, authenticated;
+grant select on public.student_shares to authenticated;
+drop policy if exists student_shares_read on public.student_shares;
+create policy student_shares_read on public.student_shares for select
+  using (user_id = auth.uid());
+-- No insert, update or delete policy: only the service role writes these rows.
+
+-- Deleting every copy a student shared, and their links. Returns how many copies
+-- were deleted. Only the triggers below and the service role may run it.
+create or replace function public.withdraw_student_shares(p_user uuid)
+returns integer language plpgsql security definer set search_path = public as $$
+declare
+  n integer;
+begin
+  delete from public.sample_answers sa
+   where sa.id in (
+     select s.sample_answer_id
+       from public.student_shares s
+      where s.user_id = p_user
+        and s.sample_answer_id is not null);
+  get diagnostics n = row_count;
+
+  delete from public.student_shares where user_id = p_user;
+  return n;
+end; $$;
+revoke execute on function public.withdraw_student_shares(uuid) from public, anon, authenticated;
+
+-- Runs when sharing is switched off, or when the student answers under 15.
+create or replace function public.withdraw_shares_on_switch_off()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if (old.sharing_on and not new.sharing_on)
+     or (not old.sharing_under_15 and new.sharing_under_15) then
+    perform public.withdraw_student_shares(new.id);
+  end if;
+  return new;
+end; $$;
+revoke execute on function public.withdraw_shares_on_switch_off() from public, anon, authenticated;
+
+drop trigger if exists trg_profiles_withdraw_on_switch_off on public.profiles;
+create trigger trg_profiles_withdraw_on_switch_off
+  after update of sharing_on, sharing_under_15 on public.profiles
+  for each row execute function public.withdraw_shares_on_switch_off();
+
+create or replace function public.withdraw_shares_on_delete()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  perform public.withdraw_student_shares(old.id);
+  return old;
+end; $$;
+revoke execute on function public.withdraw_shares_on_delete() from public, anon, authenticated;
+
+drop trigger if exists trg_profiles_withdraw_on_delete on public.profiles;
+create trigger trg_profiles_withdraw_on_delete
+  before delete on public.profiles
+  for each row execute function public.withdraw_shares_on_delete();
+
+-- Answering under 15 turns the switch off before the row is written, so the
+-- switch can never read "on" for a student under 15. The after-update trigger
+-- above then deletes their copies. Answering 15 or over does not turn sharing on:
+-- only the student's own yes does that.
+create or replace function public.under_15_stops_sharing()
+returns trigger language plpgsql set search_path = public as $$
+begin
+  if new.sharing_under_15 then
+    new.sharing_on := false;
+  end if;
+  return new;
+end; $$;
+revoke execute on function public.under_15_stops_sharing() from public, anon, authenticated;
+
+drop trigger if exists trg_profiles_under_15_stops_sharing on public.profiles;
+create trigger trg_profiles_under_15_stops_sharing
+  before update of sharing_under_15 on public.profiles
+  for each row execute function public.under_15_stops_sharing();
+
+-- Who can read a student's copy. A restrictive policy is combined with the
+-- existing read policy, so it can only remove access: pending and rejected copies
+-- go to admins, and approved copies need a signed-in session. It reads the
+-- student_copy column, not a function, so the anonymous role needs no execute
+-- rights for it.
+drop policy if exists student_copies_visibility on public.sample_answers;
+create policy student_copies_visibility on public.sample_answers
+  as restrictive for select
+  using (
+    not student_copy
+    or public.is_admin()
+    or (auth.uid() is not null and status = 'approved')
+  );
+
+-- The student's own copies, for the data download. Returns nothing for anyone else.
+create or replace function public.my_student_copies()
+returns table (prompt_id uuid, kind text, status text, shared_at timestamptz, answer text)
+language sql stable security definer set search_path = public as $$
+  select s.prompt_id, s.kind, sa.status::text, s.shared_at, sa.answer
+    from public.student_shares s
+    join public.sample_answers sa on sa.id = s.sample_answer_id
+   where s.user_id = auth.uid()
+     and s.revoked_at is null
+   order by s.shared_at;
+$$;
+revoke execute on function public.my_student_copies() from public, anon;
+grant execute on function public.my_student_copies() to authenticated;

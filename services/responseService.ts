@@ -18,6 +18,7 @@ import { getSupabase } from './supabaseClient';
 import { isCurriculumRemote } from './curriculumService';
 import { resolvePromptRowId, resolvePromptRowIds } from './contributionService';
 import type { EvaluationResult, UserFeedback } from '../types';
+import type { ShareAs } from './studentSharingService';
 import {
   REPORT_HISTORY_LIMIT,
   toOwnAttempts,
@@ -565,6 +566,11 @@ export interface MarkedAttempt extends ResponsePersistInput {
   promptAppId: string;
   totalMarks: number;
   at: string;
+  /**
+   * What to add to the shared library once this attempt is saved (schema §40).
+   * Absent for teachers, guests and anything the marking did not produce.
+   */
+  shareAs?: ShareAs;
 }
 
 export const persistResponse = async (attempt: MarkedAttempt): Promise<boolean> => {

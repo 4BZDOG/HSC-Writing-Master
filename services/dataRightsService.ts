@@ -69,6 +69,18 @@ export interface DataExport {
   unsubmittedDrafts?: ExportedDraft[];
   /** Versions set aside when two devices disagreed about a response (schema §37). */
   keptDraftCopies?: ExportedDraft[];
+  /** The copies of this student's own work that are in the shared library (schema §40). */
+  sharedCopies?: ExportedSharedCopy[];
+}
+
+export interface ExportedSharedCopy {
+  promptId: string;
+  /** 'response' (the marked answer) or 'improved' (the AI-improved version). */
+  kind: string;
+  /** 'approved' when readers can see it, 'pending' while a reviewer checks it. */
+  status: string;
+  sharedAt: string | null;
+  answer: string;
 }
 
 export interface ExportedDraft {
@@ -93,6 +105,7 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
   let staffRegistrationRequests: DataExport['staffRegistrationRequests'];
   let unsubmittedDrafts: ExportedDraft[] | undefined;
   let keptDraftCopies: ExportedDraft[] | undefined;
+  let sharedCopies: ExportedSharedCopy[] | undefined;
 
   if (isSupabaseConfigured && user.role !== 'guest') {
     try {
@@ -123,6 +136,32 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
               submittedAt: (row.updated_at as string) ?? null,
             });
           });
+        }
+        // The student's own shared copies (schema §40), through a function that
+        // returns only the caller's rows. Left out, not guessed, if it is missing.
+        if (user.role === 'user') {
+          try {
+            const copies = await supabase.rpc('my_student_copies');
+            if (copies && !copies.error && Array.isArray(copies.data)) {
+              sharedCopies = (
+                copies.data as Array<{
+                  prompt_id: string;
+                  kind: string;
+                  status: string;
+                  shared_at: string | null;
+                  answer: string;
+                }>
+              ).map((row) => ({
+                promptId: row.prompt_id,
+                kind: row.kind,
+                status: row.status,
+                sharedAt: row.shared_at ?? null,
+                answer: row.answer,
+              }));
+            }
+          } catch {
+            /* A failed copies read leaves them out; the rest of the export is still made. */
+          }
         }
         const staff = await supabase
           .from('staff_registration_requests')
@@ -199,6 +238,7 @@ export const buildDataExport = async (user: User): Promise<DataExport> => {
     responses,
     ...(unsubmittedDrafts ? { unsubmittedDrafts } : {}),
     ...(keptDraftCopies ? { keptDraftCopies } : {}),
+    ...(sharedCopies ? { sharedCopies } : {}),
   };
 };
 
@@ -236,10 +276,11 @@ export interface DeletionResult {
  *
  * Server-side this calls `delete_my_account()` (schema §16), which derives the
  * target from `auth.uid()` and removes the auth user; the profile, responses
- * and usage rows follow by cascade. Content the user contributed to the shared
- * library survives with its author unlinked — other schools are relying on it,
- * and it carries no personal data once `created_by` is nulled. The Privacy
- * Notice says exactly this.
+ * and usage rows follow by cascade. Questions and sample answers the user
+ * contributed to the shared library survive with their author unlinked — other
+ * schools are relying on it, and it carries no personal data once `created_by`
+ * is nulled. Copies of the user's own work that were shared (schema §40) are
+ * deleted instead, by a trigger on the profile. The Privacy Notice says exactly this.
  *
  * Before that, `/api/prepare-account-deletion` cancels in Stripe every subscription
  * the user holds or pays for, because the database cannot reach Stripe: a parent's

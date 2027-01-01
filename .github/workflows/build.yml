@@ -276,6 +276,7 @@ jobs:
           psql -v ON_ERROR_STOP=1 -f supabase/schema.sql
           psql -v ON_ERROR_STOP=1 -v check=1 -f supabase/tests/ci/03_reapply_guard.sql
 
+          psql -v ON_ERROR_STOP=1 -f supabase/tests/student_share_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/rls_negative_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/entitlement_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/class_roll_tests.sql

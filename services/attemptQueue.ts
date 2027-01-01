@@ -1,5 +1,6 @@
 import { openDB, type DBSchema } from 'idb';
 import { persistResponse, type MarkedAttempt } from './responseService';
+import { shareMarkedWork } from './studentSharingService';
 
 interface Queue extends DBSchema {
   attempts: { key: string; value: MarkedAttempt; indexes: { owner: string } };
@@ -36,6 +37,8 @@ async function send(attempt: MarkedAttempt, alreadyQueued: boolean): Promise<Syn
   }
   try {
     if (!(await persistResponse(attempt))) return durable ? 'queued' : 'failed';
+    // Shared only once the marked answer is saved, so the server finds it.
+    if (attempt.shareAs) void shareMarkedWork(attempt.promptAppId, attempt.shareAs);
     // A failed cleanup is safe: the server deduplicates by attempt ID.
     await db?.delete('attempts', attempt.id).catch(() => {});
     return 'synced';
