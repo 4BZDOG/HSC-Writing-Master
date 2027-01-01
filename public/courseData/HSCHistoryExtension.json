@@ -32,7 +32,61 @@
               {
                 "id": "dp-hx-12-constructing-history-key-questions-1-1",
                 "description": "The nature, role and status of history in different eras",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-13",
+                    "question": "Compare what Herodotus and Bede present as the work of history in their opening remarks. Use the two sources to explain how era, audience and purpose shape both their methods and the authority they claim.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — Herodotus, Histories, opening and Book I, section 5 (fifth century BCE)**\n\nHerodotus introduces his work as an inquiry intended to preserve memorable human deeds on both sides and explain why Greeks and others went to war. After giving competing accounts attributed to Persians and Phoenicians, he declines to decide which version happened. He proceeds from the first person he says he knows committed wrongs against the Greeks and gives attention to cities both large and small.\n\nParaphrase of G. C. Macaulay’s translation (https://www.gutenberg.org/ebooks/2707).\n\n**Source B — Bede, Ecclesiastical History of the English People, Preface (completed in 731 CE)**\n\nBede sends the work to King Ceolwulf to be copied and studied. He says accounts of good and bad actions can guide readers’ conduct. He credits Abbot Albinus and the priest Nothelm for evidence about Kent, including written records and traditions. Nothelm also brought back letters found in church archives in Rome. Bede acknowledges the possibility of error in what he has gathered.\n\nParaphrase of A. M. Sellar’s translation (https://www.gutenberg.org/ebooks/38326).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a comparison of the roles and authority of history across both eras, integrating precise source evidence and qualifying what the openings reveal about method, purpose and audience.\n16-20 marks: Develops a clear comparison using detailed references to both sources and explains relevant effects of era, purpose or audience.\n11-15 marks: Explains similarities or differences between the accounts of historical work using relevant evidence from both sources.\n6-10 marks: Describes relevant features of one or both sources with a basic comparison.\n1-5 marks: Offers a limited relevant observation about a source or the role of history.",
+                    "keywords": [
+                      "historical inquiry",
+                      "historical authority",
+                      "provenance",
+                      "moral instruction",
+                      "ecclesiastical history"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Reward precise distinctions between the authors’ stated aims and what historians can infer about their original audience. Avoid treating one writer as representative of every historian of that era."
+                    ],
+                    "commonStudentErrors": [
+                      "Equating Bede’s religious purposes with a lack of attention to evidence, or treating Herodotus’ decision to report conflicting traditions as a guarantee of neutrality."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-13-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Herodotus and Bede both claim that record-making can carry the past beyond the memories of those who first told it. Their openings differ in the work they think that record should do. Herodotus asks readers to follow an inquiry into human deeds and the origins of conflict. Bede presents an ecclesiastical account meant to instruct conduct and to circulate through a king and the institutions that supplied its evidence. Neither writer merely reports events. Each uses an opening to explain why the events deserve to be recorded and to tell readers how much authority to give the account.\n\nHerodotus begins by defining a problem that memory alone cannot solve. Human deeds can be forgotten, and memorable acts can lose their reputation over time. The decision to include things done by Greeks and others gives the project a wider frame than a history concerned only with the glory of one side. Its announced concern with the causes of war also promises more than commemoration. Causes have to be investigated across communities that may tell very different stories about the same conflict. In Source A, the work announces its authority through the act of making an inquiry and showing readers competing accounts. Its claim to attention is connected to its chosen subject and to the way the author will handle disagreement.\n\nThat method is made visible when the Phoenician and Persian accounts diverge. Herodotus reports the incompatible traditions and declines to settle them on their own terms. He then identifies the point from which he thinks he can begin a more assured account. A reader can see the distinction between hearing a story and knowing enough to give it a causal role in the narrative. The decision does not make the work neutral. By choosing an act described as a wrong against the Greeks as the point of departure, he adopts a position from which to organise the account. His commitment to remembering both large and small cities also interprets the past through a proposition about the instability of prosperity. What counts as worth remembering is being argued rather than merely recorded.\n\nBede’s preface, by contrast, identifies a named initial reader and a plan of transmission. Ceolwulf is to have the work copied and studied. That setting gives instruction a political as well as personal dimension because a ruler can disseminate the account to others. Bede presents good deeds as examples to imitate and bad deeds as examples to avoid. For this author, a history can help readers decide how to act. Its authority is related to a religious and moral conception of what the past can teach and to a network that can preserve and distribute the writing. The named dedication is stronger evidence about who received the work at first than Herodotus’ broad opening is about the identity of all his early listeners or readers.\n\nBede’s purpose does not make the evidence incidental. The preface identifies different routes by which information reached him. Albinus contributes knowledge of Kent, transmitted by Nothelm, and Nothelm brings letters from the Roman archives. Written records, oral traditions and the testimony of named intermediaries are treated as distinguishable kinds of material. Naming the chain allows readers to see some of the grounds for confidence and explains why the author may have comparatively rich information about one area. It also reveals a limitation. The surviving correspondence and the people in a church network are especially likely to preserve events they regard as ecclesiastically significant. Their access supports a study of the Church’s development more directly than a comprehensive account of everyone who lived in the same places.\n\nThe comparison consequently changes if the question is where each writer locates uncertainty. Herodotus makes uncertainty conspicuous at the point where traditions offer conflicting origins. Bede asks readers to consider the possibility of error in material faithfully gathered through others. Bede’s concern with the reliability of transmission has something in common with Herodotus’ concern with attribution. The first treats a named intermediary and an archive as reasons to give certain reports weight. The second shows how tracing reports to different speakers can give reasons to suspend a judgement. The methods are different responses to the evidence and institutions available, rather than opposite choices between inquiry and belief. A source list cannot establish that every transmitted story is true, just as an open disagreement cannot establish that every later claim has been independently confirmed.\n\nThe openings therefore suggest a change in the role of historical writing without proving a single evolution from one model to the other. Herodotus makes inquiry into conflict and remembrance of human achievements a sufficient reason to write. Bede links preservation and inquiry to instruction, Christian conduct and the circulation of the book through a named ruler. Both invite readers to trust the work partly because they describe how they reached it. The comparison is strongest when limited to those claims. It shows how a work can retain the purpose of preserving the past while changing the community to which that past speaks and the kinds of authority through which it becomes credible.",
+                        "feedback": "Compares both roles and tests how each writer’s declared purpose and route to evidence shape their authority.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-13-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Herodotus says he wants to remember what people did and investigate why they went to war. He includes accounts from Persians and Phoenicians and does not decide which is true. He chooses a point where he believes he has better knowledge. This shows that he is interested in explaining the past rather than telling one story without checking it.\n\nBede writes for a king and wants people to learn from the good and bad actions described. This gives his history a religious and moral role. He also names people who brought him information. Nothelm obtained letters from Rome as well as passing on traditions from Kent. Bede knows that some of what he has received could be wrong.\n\nBoth writers want to preserve information and show readers why it can be trusted. Herodotus pays more attention to competing stories about the causes of conflict. Bede traces where church history comes from and wants the work to be copied and read. The texts have different subjects and aims, but both recognise that the historian relies on other accounts.",
+                        "feedback": "Explains both writers’ purposes and methods. Develop what each opening can and cannot establish about its intended readers and why its method suits its purpose.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-13-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Herodotus wanted to write down what people had done and why there were wars. He gave different stories. Bede wanted the king to read his history and learn from good and bad people. He got some material from church records. They wanted readers to remember the past.",
+                        "feedback": "Identifies relevant differences. Use the sources to explain how each writer claims authority for the history they produce.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-constructing-history-key-questions-1-2",
@@ -1114,7 +1168,61 @@
               {
                 "id": "dp-hx-12-constructing-history-key-questions-3-3",
                 "description": "Subject matter and structure of historical works",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-14",
+                    "question": "Analyse how the arrangement of events and documents shapes what each writer’s life narrative can tell us about slavery. Compare Douglass and Equiano using both source summaries and the chapters they identify.",
+                    "verb": "DISCUSS",
+                    "totalMarks": 25,
+                    "scenario": "**Source A — Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave, Written by Himself (1845)**\n\nChapter I opens with Douglass’s statement that he does not know his exact age. Chapter X describes his confrontation with Edward Covey and presents it as a turning point. Chapter XI withholds detailed information about his escape while explaining that decision. The appendix distinguishes the Christianity Douglass values from the slaveholding Christianity he criticises.\n\nRead Chapters I, X and XI and the appendix (https://www.gutenberg.org/ebooks/23).\n\n**Source B — Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African (1789)**\n\nThe dedication addresses the British Parliament and identifies opposition to the slave trade as the book’s aim. Chapter I opens with an account of the society in which Equiano says he grew up. Chapter II moves from kidnapping to the Atlantic crossing. Chapter VII describes his purchase of freedom and reproduces his manumission document.\n\nRead the dedication and Chapters I, II and VII (https://www.gutenberg.org/ebooks/15399).\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains a comparative analysis of how both narratives arrange events, documents and omissions. Integrates precise references and explains how structure shapes the historical claims readers can make.\n16-20 marks: Develops a clear comparative analysis with detailed references to both narratives and an explanation of how their structure shapes interpretation.\n11-15 marks: Explains relevant structural choices using evidence from both narratives and makes some comparison.\n6-10 marks: Describes relevant parts of one or both narratives with a basic connection to their structure.\n1-5 marks: Offers a limited relevant observation about one narrative or the topic.",
+                    "keywords": [
+                      "autobiography",
+                      "chronology",
+                      "selection",
+                      "documentary evidence",
+                      "abolition"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Credit alternative comparisons grounded in the chapters. Equiano’s account of his origins is evidence of what he narrates and how he frames the story. Independently establishing his birthplace would require other evidence."
+                    ],
+                    "commonStudentErrors": [
+                      "Retelling the authors’ lives without analysing why events, documents or explanations appear at particular points in the works."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-14-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "Frederick Douglass and Olaudah Equiano construct historical arguments by deciding where their narratives begin, which events become turning points and what readers can examine directly. Douglass starts with knowledge withheld from him and later withholds certain details himself. Equiano begins by placing his narrator within a society before describing captivity and reproduces a document at the moment his legal status changes. Each structure makes a different part of enslavement visible. The works are strongest as evidence of experience and abolitionist argument when that arrangement is read as part of the evidence, rather than treating each narrative as a complete transcript of a life.\n\nDouglass opens Chapter I by identifying his birthplace but saying he has no accurate knowledge of his age. That is an unusual opening for an account organised around a person’s life. The absence of a date becomes part of the subject because he associates it with a wider denial of knowledge to enslaved people. Readers begin by confronting a limit created by the social system the book describes. The problem does not arise only because an adult has forgotten an event from childhood. Access to reliable information about birth is shown to be distributed by status. As historical evidence, the passage allows a reader to ask what institutions withheld from him. It does not supply the missing date, or establish the procedure on every plantation.\n\nEquiano’s Chapter I also makes the account of origins a structural choice, but it supplies a substantial description of the society he identifies as his childhood home. Before the narrative describes a person being traded, it asks readers to consider social practices, family and political life. Placing that material first means the kidnapping and removal of Chapter II are experienced as ruptures in an existing world. The opening has special significance alongside the dedication addressed to Parliament. An audience being asked to consider the slave trade encounters a narrator who situates his life within a society with customs and institutions of its own. The account is direct evidence of how Equiano presents his origins and their importance to the narration. Its position does not independently authenticate every detail of childhood or establish that a region was uniform.\n\nBoth authors give episodes of changed agency a prominent place, but the changes are of different kinds. In Chapter X, Douglass describes resisting Covey and calls the encounter a turning point. It is important that the narrative can mark that change while he remains legally enslaved. The sequence lets the reader distinguish renewed confidence and a capacity to resist from a formal change of status. Equiano, in Chapter VII, recounts the purchase of his freedom and includes the text of his manumission. The movement from narrated bargaining to documentary language puts the reader in contact with the terms by which an institution recognised the change. It is persuasive in part because the reader can compare Equiano’s description of being freed with a formal instrument that specifies what was done. Its presence also shows that the record of freedom belongs to a system in which legal status had been controlled through ownership.\n\nThese structural decisions make a comparison possible that neither narrative dictates on its own. Equiano’s legal document records one kind of change that can be named and dated. Douglass places a crucial change in the interpretation of his own actions, which would not appear in a document of release. Historians can read each as evidence of what freedom or resistance meant in that episode. Neither episode can serve as the sole model of how enslaved people acted or achieved a change in circumstances. The chapter structure makes exceptional turning points especially legible, but a subject that includes long periods of repeated constraint will always lose something when a life is divided around events a reader can remember.\n\nThe end of Douglass’s narrative also makes an absence explicit. In Chapter XI he discusses why he will not disclose the full route or means of his escape. That decision limits what readers can reconstruct about one event, while supplying evidence of the responsibilities attached to publishing it. Protecting avenues of escape can matter more to a living author than giving later historians a complete account. The appendix makes a different intervention. Placed outside the life sequence, it explains the distinction Douglass intends readers to draw between the Christianity he values and slaveholding Christianity. By interrupting or following the chronology in this way, he answers a possible interpretation of the book instead of assuming that readers will draw the distinction for themselves. Equiano’s dedication does comparable work at the other end of the book by naming the political audience before the memories begin.\n\nThe order in both works matters because these are published accounts with readers to persuade as well as records of past events. Equiano uses the opening to establish a world before captivity and documentary insertion to expose the legal terms of a later change. Douglass uses the opening to show the effect of denied knowledge, distinguishes resistance from formal freedom and tells readers why some details cannot be published. Their authority grows when historians match the type of evidence to what it can show. A document can support a claim about a legal act, a deliberate omission can support a claim about the conditions of publication, and the place given to each can show what the author wants readers to understand about slavery.",
+                        "feedback": "Analyses how openings, turning points, documents and omissions shape evidentiary authority in both narratives.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-14-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "Douglass starts his narrative by saying he does not know his exact age. This makes the reader aware that enslaved people could be denied information about themselves. Later he presents fighting Covey as a turning point because he starts to feel he can resist, even though this does not make him legally free. He also leaves out parts of his escape and explains why. This means he is choosing details with the effect of publishing them in mind.\n\nEquiano opens with the society he says he grew up in, before he tells the reader about being taken away. This makes the separation more significant because readers already know something about the life he describes losing. His dedication tells Parliament he wants to oppose the slave trade. Later he includes the manumission document where he writes about becoming free. This gives a different kind of evidence from just his memory.\n\nIn both books the arrangement helps the reader understand slavery. Douglass shows what was withheld from him and what he decides to withhold. Equiano gives historical and legal detail to support parts of his account. Neither book contains every event in the writer’s life.",
+                        "feedback": "Identifies relevant structural choices and their effects. Extend the comparison by distinguishing a legal change from the turning point Douglass describes.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-14-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "Douglass starts by saying he does not know his age. Equiano describes his home before he is taken. Equiano also puts in the paper that shows he became free. Their books tell what they experienced and how they came out of slavery.",
+                        "feedback": "Identifies relevant passages. Explain what the placement of each one allows the reader to learn.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-constructing-history-key-questions-3-4",
@@ -1248,7 +1356,61 @@
               {
                 "id": "dp-hx-12-constructing-history-key-questions-4-1",
                 "description": "The changing nature and availability of evidence",
-                "prompts": []
+                "prompts": [
+                  {
+                    "id": "prompt-hx-practice-15",
+                    "question": "Assess how far the newly available household records would require a historian to revise the published account of the move. Bring the new and previously accessible sources into the same argument.",
+                    "verb": "ASSESS",
+                    "totalMarks": 25,
+                    "scenario": "Original fictional sources about the Rook Point lighthouse station.\n\n**Source A — Authority’s annual report, 1956**\n\nThe keepers were transferred from the offshore houses to mainland accommodation in September 1956. The previous system required households to take provisions across in a station boat. The transfer removed that duty. The lights continued to be maintained throughout the change.\n\n**Source B — Extract from a local history published in 1982**\n\nThe transfer was a straightforward saving of time for the station households. The station boat no longer had to be used to provision their homes, and keeping the lights tended did not present a problem. This account draws on the authority’s annual reports. The household deposit in Source C was not open at the time.\n\n**Source C — Archive finding aid for a household deposit opened in 2024**\n\nThe donor supplied a 1956 notebook and letters kept by one station family. The notebook records mainland rent, boat times and time spent waiting for transfer to the light. Before the relocation it records no rent payments. A letter three weeks after the relocation says the family can now shop and attend appointments on the mainland, but the keeper has to wait for the duty boat and sometimes stays overnight. The copy of the notebook includes ten weeks before and ten weeks after the move. No parallel household records have been located. The deposit was previously closed under a family agreement.\n\n_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "21-25 marks: Sustains an assessment of how newly available evidence changes the published interpretation. Integrates all three sources, revises justified claims and qualifies what a single family’s records can establish.\n16-20 marks: Develops a clear assessment with detailed use of all three sources and relevant qualifications about what is corroborated or changed.\n11-15 marks: Explains what the new material adds using relevant source evidence and some judgement about the earlier account.\n6-10 marks: Describes relevant aspects of the report or new records with a basic connection to revision.\n1-5 marks: Offers a limited relevant observation about the sources or the move.",
+                    "keywords": [
+                      "archival access",
+                      "historical revision",
+                      "provenance",
+                      "corroboration",
+                      "scale of evidence"
+                    ],
+                    "linkedOutcomes": [
+                      "HX-12-01",
+                      "HX-12-02",
+                      "HX-12-04"
+                    ],
+                    "markerNotes": [
+                      "Reward conclusions that preserve supported claims while revising unsupported generalisations. Distinguish a closed deposit from an unnecessarily ignored source and the finding aid from direct access to the notebook."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming the new material represents every household, or treating the absence of a recorded rent payment as proof of zero prior housing costs."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-hx-practice-15-s1",
+                        "source": "AI",
+                        "mark": 25,
+                        "answer": "The newly accessible household deposit would warrant a substantial revision of the local history’s judgement that the move was a straightforward saving of time for station households. It would not require a historian to discard the report of the relocation or its claim that one duty ended. The new records make it possible to ask who performed which journeys after the move, how responsibility was redistributed and whether all benefits can be expressed in time saved. Because the deposit concerns one household and is described here through a finding aid, it is strongest as a challenge to the earlier generalisation and a basis for further investigation. It is weaker as a basis for saying how the move affected the households as a group.\n\nSource A records an administrative change. It identifies when keepers were transferred to mainland accommodation, says that households had previously ferried provisions to their homes and records that maintaining the lights continued during the change. For an annual report, the continuity of the service is a relevant measure of success. If the report is accurate, a particular household duty ceased. The language does not specify how much time that duty used, whether duty journeys increased or how continuity was achieved. The account could describe an uninterrupted service even if the work needed to maintain it shifted substantially. A historian should record both the report’s usefulness and the difference between the question it answers and the one the local history puts to it.\n\nSource B makes two important moves beyond the annual report. It treats the disappearance of one journey as evidence of a net saving of time and reads continued operation as showing that keeping the lights tended presented no problem. Neither inference is demonstrated by the report. The second is especially dependent on a change of scale. A service can continue because workers absorb a difficulty, such as extra waiting, and a record focused on service output may have no reason to mention the extra work. The local history tells the reader what it used. That transparency makes it possible to locate the inference even though the household deposit was closed. The earlier writer could have held the interpretation more tentatively, but it is unfair to claim that the writer should have consulted the inaccessible material.\n\nThe new sources have different uses. The letter supports part of the previous account by describing advantages of living on the mainland. Shopping and appointments could be reached there without using the boat to provision an offshore home. That is compatible with the reported disappearance of the provision trip. At the same time, the letter records waits for the duty boat and says the keeper sometimes remained overnight. Instead of treating this as a simple reversal, the historian can distinguish domestic journeys from duty journeys and examine which members of the family gained time and which faced a new demand. The letter’s early date makes it especially valuable for the immediate transition. It offers no assurance that the same difficulties persisted once new arrangements settled down.\n\nThe notebook could allow some of those impressions to be tested more precisely. It covers ten weeks on either side of the move and records items that matter to a household, including rent, transfers and waiting. The finding aid does not give enough numerical entries to calculate a saving. To do so, a historian would need to inspect the notebook and ask whether its entries are equally complete before and after, how waiting was timed, and whether older trips were recorded under comparable headings. The appearance of recorded rent is a clue about an effect beyond time. The absence of rent payments in the earlier section does not show that life in the offshore houses carried no other costs. The deposit is valuable partly because it gives the historian better questions that can be answered only by further reading of the records.\n\nThe provenance of the deposit also limits a general claim. These records survived because one family kept them and granted access under particular conditions. Another household might have worked different shifts or managed the new location differently. The absence of parallel records from the finding aid cannot be filled by treating this family as typical. Other evidence, such as boat logs, duty rosters, payroll or correspondence from the authority, could establish the timing and frequency of duty transfers. Oral or written accounts from other families could help distinguish experiences that were shared from those peculiar to a schedule or household. Those checks would not erase the importance of the new evidence; they would help determine the scale at which it could support a revision.\n\nI would retain the relocation, the ending of the old provisioning duty and the reported continuity of the light. I would replace the overall judgement with a more bounded account: the move created mainland conveniences and removed one type of journey, while a contemporary family account records new time and housing demands. Whether those changes produced an overall saving, and for whom, remains open. The change in archival access therefore changes the status of claims in the historical account. A conclusion once presented as straightforward can now be seen as one inference from an administrative record, while some of the consequences left out of that record can be examined for the first time.",
+                        "feedback": "Shows how the new deposit qualifies the earlier interpretation while preserving supported facts and identifying what further evidence would test.",
+                        "band": 6
+                      },
+                      {
+                        "id": "prompt-hx-practice-15-s2",
+                        "source": "AI",
+                        "mark": 15,
+                        "answer": "The annual report says the keepers moved to the mainland and no longer had to carry provisions to the offshore houses. It also says that the lights were still maintained. The local history uses this to say families saved time and there was no difficulty. The report does not show how much time the families saved or what the keepers had to do to keep the lights working.\n\nThe letter supports the idea that living on the mainland was better for things like shopping and appointments. But it says the keeper had to wait for the duty boat. The notebook might help find out how long this took and what costs changed. There could be both advantages and disadvantages from moving.\n\nThe local historian did not have access to the household records. The new historian should change the idea that everyone saved time, but the evidence is from one family and only covers a short period. They could look at boat records or other families’ letters if they can find them.",
+                        "feedback": "Uses the three sources and gives a qualified revision. Develop how the finding aid limits what can be calculated and why service continuity is compatible with increased waiting.",
+                        "band": 4
+                      },
+                      {
+                        "id": "prompt-hx-practice-15-s3",
+                        "source": "AI",
+                        "mark": 7,
+                        "answer": "The old history says the move saved time. The family could shop on the mainland but one person had to wait for a boat to work. The family evidence was only opened later so historians can add a bit more about how it felt.",
+                        "feedback": "Identifies a reason to revise the account. Explain which claims remain supported and why one family cannot establish what happened to everyone.",
+                        "band": 3
+                      }
+                    ],
+                    "bandCeiling": 6
+                  }
+                ]
               },
               {
                 "id": "dp-hx-12-constructing-history-key-questions-4-2",
