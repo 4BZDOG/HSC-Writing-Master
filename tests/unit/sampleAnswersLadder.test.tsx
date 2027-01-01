@@ -205,10 +205,10 @@ describe('the exemplar no longer repeats the criterion; the guide lights the one
     expect(linkedGuideMarks()).toEqual(['5']);
     const row = guideRowFor('5');
     expect(row.className).toContain('ladder-linked');
-    expect(within(row).getByText('Matches the model answer you are reading')).toBeTruthy();
+    expect(within(row).getByText('Matches the sample answer you are reading')).toBeTruthy();
     // Only that row: every other row is as it was.
     expect(guideRowFor('3').className).not.toContain('ladder-linked');
-    expect(screen.getAllByText('Matches the model answer you are reading')).toHaveLength(1);
+    expect(screen.getAllByText('Matches the sample answer you are reading')).toHaveLength(1);
   });
 
   it('moves the light to the next row when the student opens another level', () => {
@@ -224,7 +224,7 @@ describe('the exemplar no longer repeats the criterion; the guide lights the one
     expect(linkedGuideMarks()).toEqual(['5']);
     fireEvent.click(levelOf(5));
     expect(linkedGuideMarks()).toEqual([]);
-    expect(screen.queryByText('Matches the model answer you are reading')).toBeNull();
+    expect(screen.queryByText('Matches the sample answer you are reading')).toBeNull();
   });
 
   it('clears the light when the whole Sample Answers panel is folded', () => {
@@ -355,7 +355,7 @@ describe('an exemplar’s "View marking criterion" takes the student to the guid
       // getByRole throws on a second copy, so this also says there is only one.
       const jump = jumpButton();
       expect(jump.textContent).toBe('Criterion');
-      expect(within(screen.getByTestId('samples')).queryByText('Model answer')).toBeNull();
+      expect(within(screen.getByTestId('samples')).queryByText('Sample answer')).toBeNull();
       fireEvent.click(jump);
       expect(document.activeElement).toBe(guideRowFor('4'));
     } finally {
@@ -479,7 +479,7 @@ describe('an exemplar’s "View marking criterion" takes the student to the guid
   });
 });
 
-describe('a guide row’s "Model answer" opens the matching level here', () => {
+describe('a guide row’s "Sample answer" opens the matching level here', () => {
   const prompt = makePrompt('p-cross', [sample(6), sample(4), sample(1)]);
 
   it('opens the panel, the level, and focuses its disclosure, from the guide’s own control', () => {
@@ -487,7 +487,7 @@ describe('a guide row’s "Model answer" opens the matching level here', () => {
     fireEvent.click(guideToggle());
     expect(samplesToggle().getAttribute('aria-expanded')).toBe('false');
 
-    fireEvent.click(screen.getByRole('button', { name: 'See the model answer for 4 marks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'See the sample answer for 4 marks' }));
 
     expect(samplesToggle().getAttribute('aria-expanded')).toBe('true');
     expect(levelOf(4).getAttribute('aria-expanded')).toBe('true');
@@ -498,7 +498,7 @@ describe('a guide row’s "Model answer" opens the matching level here', () => {
   it('brings the level into view, smoothly, unless the student asks for less motion', () => {
     renderBoth(prompt);
     fireEvent.click(guideToggle());
-    fireEvent.click(screen.getByRole('button', { name: 'See the model answer for 4 marks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'See the sample answer for 4 marks' }));
     const scroll = Element.prototype.scrollIntoView as ReturnType<typeof vi.fn>;
     expect(scroll).toHaveBeenCalledWith({ block: 'nearest', behavior: 'smooth' });
   });
@@ -515,7 +515,7 @@ describe('a guide row’s "Model answer" opens the matching level here', () => {
     try {
       renderBoth(prompt);
       fireEvent.click(guideToggle());
-      fireEvent.click(screen.getByRole('button', { name: 'See the model answer for 4 marks' }));
+      fireEvent.click(screen.getByRole('button', { name: 'See the sample answer for 4 marks' }));
       expect(Element.prototype.scrollIntoView).toHaveBeenCalledWith({
         block: 'nearest',
         behavior: 'auto',
@@ -528,7 +528,7 @@ describe('a guide row’s "Model answer" opens the matching level here', () => {
   it('records the panel as read, as it is when the student opens it themselves', () => {
     renderBoth(prompt);
     fireEvent.click(guideToggle());
-    fireEvent.click(screen.getByRole('button', { name: 'See the model answer for 4 marks' }));
+    fireEvent.click(screen.getByRole('button', { name: 'See the sample answer for 4 marks' }));
     expect(readSupportUsage('p-cross').opened).toContain('sampleAnswers');
   });
 
@@ -682,10 +682,10 @@ describe('the three ladders read as one', () => {
     ).toContain(LADDER_STACK);
   });
 
-  it('draws a guide’s "Model answer" and an exemplar’s "View marking criterion" as one link', () => {
+  it('draws a guide’s "Sample answer" and an exemplar’s "View marking criterion" as one link', () => {
     renderThree();
     const modelAnswer = within(screen.getByTestId('guide')).getByRole('button', {
-      name: /^See the model answer for 5 marks/,
+      name: /^See the sample answer for 5 marks/,
     });
     expect(tokens(modelAnswer)).toEqual(expect.arrayContaining(LADDER_LINK.split(' ')));
     // The exemplar's link lives on the open paper, so open the level to reach it.

@@ -151,7 +151,7 @@ describe('a generated answer that repeats one already at that mark', () => {
   it('holds it back rather than writing a second copy', async () => {
     await generateAt6([existing(ORIGINAL)], PARAPHRASE);
 
-    await screen.findByText(/repeats an exemplar already at that mark/i);
+    await screen.findByText(/repeats a sample answer already at that mark/i);
     expect(onGenerated).not.toHaveBeenCalled();
     // The modal cannot close over an undecided answer — that would be the
     // silent discard this check exists to prevent.
@@ -161,7 +161,7 @@ describe('a generated answer that repeats one already at that mark', () => {
   it('shows both answers and how alike they are, so the call is the reader’s', async () => {
     await generateAt6([existing(ORIGINAL)], PARAPHRASE);
 
-    await screen.findByText(/repeats an exemplar already at that mark/i);
+    await screen.findByText(/repeats a sample answer already at that mark/i);
     expect(screen.getByText(/(Very similar|Near-identical) · \d+% overlap/)).toBeTruthy();
     // Both are on screen, told apart by the words that differ — the reader is
     // being asked to judge, so they need the evidence, not a verdict.
@@ -182,14 +182,14 @@ describe('a generated answer that repeats one already at that mark', () => {
     fireEvent.click(await screen.findByRole('button', { name: /discard/i }));
 
     expect(onGenerated).not.toHaveBeenCalled();
-    expect(screen.queryByText(/repeats an exemplar already at that mark/i)).toBeNull();
+    expect(screen.queryByText(/repeats a sample answer already at that mark/i)).toBeNull();
   });
 
   it('never stands in the way of a genuinely new answer', async () => {
     await generateAt6([existing(ORIGINAL)], SAME_TOPIC);
 
     await waitFor(() => expect(onGenerated).toHaveBeenCalledTimes(1));
-    expect(screen.queryByText(/repeats an exemplar/i)).toBeNull();
+    expect(screen.queryByText(/repeats a sample answer/i)).toBeNull();
   });
 
   it('compares only against the same mark — a tight ladder is not a duplicate', async () => {
@@ -199,6 +199,6 @@ describe('a generated answer that repeats one already at that mark', () => {
     await generateAt6([existing(ORIGINAL, 4)], PARAPHRASE);
 
     await waitFor(() => expect(onGenerated).toHaveBeenCalledTimes(1));
-    expect(screen.queryByText(/repeats an exemplar/i)).toBeNull();
+    expect(screen.queryByText(/repeats a sample answer/i)).toBeNull();
   });
 });

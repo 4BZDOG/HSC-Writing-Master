@@ -262,12 +262,12 @@ describe('LadderRow shape', () => {
 describe('LadderRow footer', () => {
   it('renders a footer inside the body, beneath the content', () => {
     render(
-      <LadderRow band={4} markLabel="4" footer={<button>Model answer</button>}>
+      <LadderRow band={4} markLabel="4" footer={<button>Sample answer</button>}>
         <p>criterion text</p>
       </LadderRow>
     );
 
-    const button = screen.getByRole('button', { name: 'Model answer' });
+    const button = screen.getByRole('button', { name: 'Sample answer' });
     const text = screen.getByText('criterion text');
     // The footer follows the content, and both sit in the body, not the gutter.
     expect(text.compareDocumentPosition(button) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
@@ -339,7 +339,7 @@ describe('LadderRow linked state', () => {
     expect(row.className).not.toContain(LADDER_LINKED);
     expect(row.getAttribute('data-linked')).toBeNull();
     expect(row.hasAttribute('tabindex')).toBe(false);
-    expect(screen.queryByText(/matches the model answer/i)).toBeNull();
+    expect(screen.queryByText(/matches the sample answer/i)).toBeNull();
     // No stray space from an empty class slot.
     expect(row.className).toBe(row.className.trim().replace(/\s+/g, ' '));
   });
@@ -357,7 +357,7 @@ describe('LadderRow linked state', () => {
     expect(row.className).toContain(LADDER_EDGE_SHUT);
     expect(row.getAttribute('data-linked')).toBe('true');
     expect(row.style.getPropertyValue('--band-rgb')).toBe(getBandRgb(5));
-    const badge = screen.getByText('Matches the model answer you are reading');
+    const badge = screen.getByText('Matches the sample answer you are reading');
     expect(badge.className).toContain(LADDER_LINKED_BADGE);
     // The badge leads the body, above the criterion it explains.
     const text = screen.getByText('criterion text');

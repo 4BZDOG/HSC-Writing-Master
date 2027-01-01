@@ -112,14 +112,14 @@ describe('the open row is two labelled zones, in reading order', () => {
     });
     const groups = within(row).getAllByRole('group');
     expect(groups.map((g) => g.getAttribute('aria-label'))).toEqual([
-      'Model answer',
+      'Sample answer',
       "Marker's commentary",
     ]);
     expect(within(row).queryByRole('group', { name: 'Marking criterion' })).toBeNull();
     // The criterion's own words are the guide's to print, not the exemplar row's.
     expect(row.textContent).not.toContain('Explains the membrane with accurate detail');
     // Each zone's label is written on the zone itself, so it reads as a heading as well.
-    expect(zone(row, 'Model answer').textContent).toContain('Model answer');
+    expect(zone(row, 'Sample answer').textContent).toContain('Sample answer');
     expect(zone(row, "Marker's commentary").textContent).toContain("Marker's commentary");
   });
 
@@ -128,17 +128,19 @@ describe('the open row is two labelled zones, in reading order', () => {
       sampleAnswers: [sample({ quickTip: TIP })],
     });
     expect(SAMPLE_ZONES).toContain('gap-4');
-    const column = zone(row, 'Model answer').parentElement!;
+    const column = zone(row, 'Sample answer').parentElement!;
     expect(column.className).toBe(SAMPLE_ZONES);
     expect(zone(row, "Marker's commentary").parentElement).toBe(column);
   });
 
-  it('heads the paper with the band’s solid bar, "Model answer · 4/6"', () => {
+  it('heads the paper with the band’s solid bar, "Sample answer · 4/6"', () => {
     const { row } = renderOpen({ sampleAnswers: [sample()] });
-    const paper = zone(row, 'Model answer').querySelector<HTMLElement>(`[class="${SAMPLE_PAGE}"]`)!;
+    const paper = zone(row, 'Sample answer').querySelector<HTMLElement>(
+      `[class="${SAMPLE_PAGE}"]`
+    )!;
     const bar = paper.firstElementChild as HTMLElement;
     expect(bar.className).toBe(`${SAMPLE_PAGE_BAR} ${LADDER_SOLID}`);
-    expect(bar.textContent).toContain('Model answer');
+    expect(bar.textContent).toContain('Sample answer');
     expect(bar.textContent).toContain('4/6');
     // The bar reads the band from the row, so it is the band's solid, not a fixed colour.
     expect(row.style.getPropertyValue('--band-rgb')).toBe(getBandRgb(2));
@@ -170,8 +172,9 @@ describe('the paper’s head jumps to the marking criterion in the Marking Guide
 
   it('offers "View marking criterion" on the bar, with the list-check glyph, named for the mark', () => {
     const { row } = renderOpen({ sampleAnswers: [sample()] });
-    const bar = (zone(row, 'Model answer').querySelector(`[class="${SAMPLE_PAGE}"]`) as HTMLElement)
-      .firstElementChild as HTMLElement;
+    const bar = (
+      zone(row, 'Sample answer').querySelector(`[class="${SAMPLE_PAGE}"]`) as HTMLElement
+    ).firstElementChild as HTMLElement;
     const button = within(bar).getByRole('button', { name: 'View marking criterion for 4 marks' });
     expect(button.className).toBe(SAMPLE_CRITERION_LINK);
     // Two labels, one shown at a time by the head's width (index.css); the name is the aria-label.
@@ -220,8 +223,8 @@ describe('the marker’s commentary has one label, and is read in italics', () =
     expect(within(commentary).queryByText('Feedback')).toBeNull();
     // The Coach's Tip is a different thing, so it is named.
     expect(within(commentary).getAllByText("Coach's Tip")).toHaveLength(1);
-    // The fold toggle still reads Hide/Show Feedback.
-    expect(within(commentary).getByRole('button', { name: 'Hide Feedback' })).toBeTruthy();
+    // The fold toggle still reads Hide/Show feedback.
+    expect(within(commentary).getByRole('button', { name: 'Hide feedback' })).toBeTruthy();
   });
 
   it('puts the feedback directly under the one label, and the tip after it', () => {
@@ -243,7 +246,9 @@ describe('the marker’s commentary has one label, and is read in italics', () =
     expect(feedback.classList.contains('italic')).toBe(true);
     const tipText = commentary.querySelector<HTMLElement>('[data-note="tip"] .italic')!;
     expect(tipText.textContent).toContain('Explain how the membrane controls transport');
-    const paper = zone(row, 'Model answer').querySelector<HTMLElement>(`[class="${SAMPLE_PAGE}"]`)!;
+    const paper = zone(row, 'Sample answer').querySelector<HTMLElement>(
+      `[class="${SAMPLE_PAGE}"]`
+    )!;
     expect(paper.querySelector('.italic')).toBeNull();
   });
 
@@ -263,7 +268,7 @@ describe('the marker’s commentary has one label, and is read in italics', () =
 describe('the answer and the commentary are kept apart', () => {
   it('holds the answer and the commentary as siblings, neither inside the other', () => {
     const { row } = renderOpen({ sampleAnswers: [sample({ quickTip: TIP, feedback: FEEDBACK })] });
-    const answer = zone(row, 'Model answer');
+    const answer = zone(row, 'Sample answer');
     const commentary = zone(row, "Marker's commentary");
     expect(answer.contains(commentary)).toBe(false);
     expect(commentary.contains(answer)).toBe(false);
@@ -271,7 +276,7 @@ describe('the answer and the commentary are kept apart', () => {
 
   it('puts the exemplar on the paper, and keeps the notes off it', () => {
     const { row } = renderOpen({ sampleAnswers: [sample({ quickTip: TIP, feedback: FEEDBACK })] });
-    const answer = zone(row, 'Model answer');
+    const answer = zone(row, 'Sample answer');
     const paper = answer.querySelector<HTMLElement>(`[class="${SAMPLE_PAGE}"]`)!;
     expect(paper).toBeTruthy();
     expect(paper.textContent).toContain(ANSWER);
@@ -290,7 +295,9 @@ describe('the answer and the commentary are kept apart', () => {
       onUseSampleAnswer: vi.fn(),
       sampleAnswers: [sample({ quickTip: TIP })],
     });
-    const paper = zone(row, 'Model answer').querySelector<HTMLElement>(`[class="${SAMPLE_PAGE}"]`)!;
+    const paper = zone(row, 'Sample answer').querySelector<HTMLElement>(
+      `[class="${SAMPLE_PAGE}"]`
+    )!;
     expect(within(paper).getByRole('button', { name: /^copy$/i })).toBeTruthy();
     expect(
       within(zone(row, "Marker's commentary")).queryByRole('button', { name: /^copy$/i })
@@ -301,9 +308,11 @@ describe('the answer and the commentary are kept apart', () => {
     const { row } = renderOpen({
       sampleAnswers: [sample({ answer: 'Five words in this one.', source: 'USER' })],
     });
-    const paper = zone(row, 'Model answer').querySelector<HTMLElement>(`[class="${SAMPLE_PAGE}"]`)!;
+    const paper = zone(row, 'Sample answer').querySelector<HTMLElement>(
+      `[class="${SAMPLE_PAGE}"]`
+    )!;
     const bar = paper.firstElementChild as HTMLElement;
-    expect(within(bar).getByText('Model answer')).toBeTruthy();
+    expect(within(bar).getByText('Sample answer')).toBeTruthy();
     // The open row keeps the same meta line as the shut one, so the figures are
     // read there, once, and the paper's bar does not repeat them.
     expect(within(bar).queryByText('5 words')).toBeNull();
@@ -368,10 +377,10 @@ describe('a locked exemplar keeps its card in the answer zone, and shows no comm
         }),
       ],
     });
-    const answer = zone(row, 'Model answer');
+    const answer = zone(row, 'Sample answer');
     // The lock is named once, in the row's meta line, which is the same open or shut.
     expect(within(row).getByText('Locked')).toBeTruthy();
-    expect(answer.textContent).toMatch(/A Band \d exemplar at 4\/6/);
+    expect(answer.textContent).toMatch(/A Band \d answer at 4\/6/);
     expect(within(answer).getByRole('button', { name: /coming soon/i })).toBeTruthy();
     expect(within(row).queryByRole('group', { name: "Marker's commentary" })).toBeNull();
     expect(row.textContent).not.toContain('Hidden tip.');
@@ -388,14 +397,14 @@ describe('the exemplar selector is a tablist, and the paper is its panel', () =>
 
   it('keeps only the selected tab in the tab order', () => {
     const { row } = renderOpen({ sampleAnswers: three });
-    const tabs = within(zone(row, 'Model answer')).getAllByRole('tab');
+    const tabs = within(zone(row, 'Sample answer')).getAllByRole('tab');
     expect(tabs.map((tab) => tab.tabIndex)).toEqual([0, -1, -1]);
     expect(tabs[0].getAttribute('aria-selected')).toBe('true');
   });
 
   it('moves the selection and the focus with the arrow keys, Home and End', () => {
     const { row } = renderOpen({ sampleAnswers: three });
-    const tablist = within(zone(row, 'Model answer')).getByRole('tablist');
+    const tablist = within(zone(row, 'Sample answer')).getByRole('tablist');
     const tabs = within(tablist).getAllByRole('tab');
     tabs[0].focus();
 
@@ -420,8 +429,10 @@ describe('the exemplar selector is a tablist, and the paper is its panel', () =>
 
   it('names the paper as the panel of the selected tab', () => {
     const { row } = renderOpen({ sampleAnswers: three });
-    const tabs = within(zone(row, 'Model answer')).getAllByRole('tab');
-    const paper = zone(row, 'Model answer').querySelector<HTMLElement>(`[class="${SAMPLE_PAGE}"]`)!;
+    const tabs = within(zone(row, 'Sample answer')).getAllByRole('tab');
+    const paper = zone(row, 'Sample answer').querySelector<HTMLElement>(
+      `[class="${SAMPLE_PAGE}"]`
+    )!;
     expect(paper.getAttribute('role')).toBe('tabpanel');
     expect(paper.getAttribute('aria-labelledby')).toBe(tabs[0].id);
     fireEvent.click(tabs[1]);
@@ -432,9 +443,9 @@ describe('the exemplar selector is a tablist, and the paper is its panel', () =>
   it('keeps the "more" fold outside the tablist, which owns only its tabs', () => {
     const many = [1, 2, 3, 4, 5].map((n) => sample({ id: `m${n}`, answer: `Exemplar ${n}.` }));
     const { row } = renderOpen({ sampleAnswers: many });
-    const tablist = within(zone(row, 'Model answer')).getByRole('tablist');
+    const tablist = within(zone(row, 'Sample answer')).getByRole('tablist');
     expect(within(tablist).getAllByRole('tab')).toHaveLength(4);
-    const more = within(zone(row, 'Model answer')).getByRole('button', { name: /\+1 more/i });
+    const more = within(zone(row, 'Sample answer')).getByRole('button', { name: /\+1 more/i });
     expect(tablist.contains(more)).toBe(false);
   });
 });
@@ -448,7 +459,7 @@ describe('copying the exemplar says "Copied" only when the browser did copy it',
     const writeText = vi.fn().mockResolvedValue(undefined);
     stubClipboard(writeText);
     const { row } = renderOpen({ sampleAnswers: [sample()] });
-    const copy = within(zone(row, 'Model answer')).getByRole('button', { name: /^copy$/i });
+    const copy = within(zone(row, 'Sample answer')).getByRole('button', { name: /^copy$/i });
     await act(async () => {
       fireEvent.click(copy);
     });
@@ -456,16 +467,49 @@ describe('copying the exemplar says "Copied" only when the browser did copy it',
     expect(copy.textContent).toContain('Copied');
   });
 
-  it('leaves the label alone, and raises nothing, when the browser refuses the clipboard', async () => {
+  it('says that it could not copy, and raises nothing, when the browser refuses the clipboard', async () => {
     const writeText = vi.fn().mockRejectedValue(new Error('Permission denied'));
     stubClipboard(writeText);
     const { row } = renderOpen({ sampleAnswers: [sample()] });
-    const copy = within(zone(row, 'Model answer')).getByRole('button', { name: /^copy$/i });
+    const copy = within(zone(row, 'Sample answer')).getByRole('button', { name: /^copy$/i });
     await act(async () => {
       fireEvent.click(copy);
     });
     expect(writeText).toHaveBeenCalled();
     expect(copy.textContent).not.toContain('Copied');
-    expect(copy.textContent).toContain('Copy');
+    expect(copy.textContent).toContain("Couldn't copy");
+    expect(within(row).getByText(/Select the text and copy it instead/)).toBeTruthy();
+  });
+});
+
+describe('an open answer says who wrote it', () => {
+  it('says so in a sentence, and warns that AI writing can be wrong', () => {
+    const { row } = renderOpen({ sampleAnswers: [sample()] });
+    expect(zone(row, 'Sample answer').textContent).toContain(
+      'Written by the AI from the question and the marking guide. It can contain mistakes.'
+    );
+  });
+
+  it('gives no such warning on an answer written without AI wording', () => {
+    const { row } = renderOpen({ sampleAnswers: [sample({ source: 'USER' })] });
+    expect(zone(row, 'Sample answer').textContent).toContain('Written by a student');
+    expect(zone(row, 'Sample answer').textContent).not.toContain('It can contain mistakes');
+  });
+});
+
+describe('the way up to the next level', () => {
+  const ladder = [sample(), sample({ id: 's6', mark: 6, answer: 'A fuller answer.' })];
+
+  it('opens the next answer up and moves focus to it', () => {
+    renderOpen({ sampleAnswers: ladder });
+    fireEvent.click(screen.getByRole('button', { name: 'Compare with the 6/6 answer' }));
+    const top = screen.getByRole('button', { name: /^6\/6 marks/ });
+    expect(top.getAttribute('aria-expanded')).toBe('true');
+    expect(document.activeElement).toBe(top);
+  });
+
+  it('is not offered at the top of the ladder', () => {
+    const { row } = renderOpen({ sampleAnswers: ladder, mark: 6 });
+    expect(within(row).queryByRole('button', { name: /^Compare with/ })).toBeNull();
   });
 });

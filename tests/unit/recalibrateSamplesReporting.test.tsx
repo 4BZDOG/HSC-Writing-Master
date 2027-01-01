@@ -21,7 +21,6 @@ vi.mock('../../services/geminiService', async (importOriginal) => {
   return { ...actual, evaluateAnswer: vi.fn() };
 });
 
-
 // A signed-in free student, so the metered path is exercised as in production.
 vi.mock('../../services/authService', () => ({
   authService: {
@@ -169,5 +168,37 @@ describe('recalibrateSamples — completion reporting', () => {
     expect(onProgress).toHaveBeenNthCalledWith(1, 1, 3);
     expect(onProgress).toHaveBeenNthCalledWith(2, 2, 3);
     expect(onProgress).toHaveBeenNthCalledWith(3, 3, 3);
+  });
+
+  it('leaves an answer that was rewritten during the run, and one that failed, as they are', async () => {
+    const prompt = makePrompt();
+    vi.mocked(gemini.evaluateAnswer).mockImplementation(async (answer: string) => {
+      if (answer === 'b') throw new Error('provider down');
+      return evaluation as never;
+    });
+    const props = baseProps(prompt, vi.fn());
+    const { result } = renderHook((p) => useGemini(p), { initialProps: props });
+    await act(async () => {
+      await result.current.recalibrateSamples(prompt);
+    });
+
+    // The library as it stands when the marks come back: the first two answers were
+    // edited while the run was going.
+    const live = makePrompt();
+    live.sampleAnswers![0].answer = 'a, rewritten';
+    live.sampleAnswers![1].answer = 'b, rewritten';
+    const draft = [
+      {
+        id: 'c',
+        topics: [{ id: 't', subTopics: [{ id: 's', dotPoints: [{ id: 'd', prompts: [live] }] }] }],
+      },
+    ];
+    props.updateCourses.mock.calls[0][0](draft);
+
+    expect(live.sampleAnswers).toMatchObject([
+      { answer: 'a, rewritten', mark: 1 },
+      { answer: 'b, rewritten', mark: 2 },
+      { answer: 'c', mark: 3, band: 2, feedback: 'Good.' },
+    ]);
   });
 });

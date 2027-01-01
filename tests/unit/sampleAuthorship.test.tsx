@@ -203,7 +203,7 @@ describe('the sample answers filter', () => {
       'AI + human1',
       'AI only1',
     ]);
-    expect(screen.getByText(/4 exemplars · 3 levels · 2 yours/)).toBeTruthy();
+    expect(screen.getByText(/4 answers · 3 levels · 2 yours/)).toBeTruthy();
   });
 
   it('narrows every level to the student’s own answers', () => {

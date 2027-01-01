@@ -35,7 +35,7 @@ import type { Prompt, PromptVerb, SampleAnswer, UserRole } from '../../types';
  * control, and the class vocabulary. The colours themselves are measured in the
  * browser.
  *
- * The cross-link (a guide's "Model answer" opening a level here) and the parity
+ * The cross-link (a guide's "Sample answer" opening a level here) and the parity
  * with the guide's gutter are in `sampleAnswersLadder.test.tsx`.
  */
 
@@ -128,12 +128,12 @@ describe('the header is the Marking Guide’s header', () => {
     expect(title.className).toContain(PANEL_NAME);
     expect(toggleOf().querySelector('span.font-bold')).toBe(title);
     // The marks lead the sublabel: the same ladder for every question, read off the total.
-    expect(screen.getByText('6 marks · 2 exemplars · 2 levels').className).toContain('t-label');
+    expect(screen.getByText('6 marks · 2 answers · 2 levels').className).toContain('t-label');
   });
 
   it('says there are no exemplars yet when none are written, on the same marks line', () => {
     renderPanel({ sampleAnswers: [] });
-    expect(screen.getByText('6 marks · No exemplars yet')).toBeTruthy();
+    expect(screen.getByText('6 marks · No answers yet')).toBeTruthy();
   });
 
   it('is a secondary hero: a glowing tile always, and a lit edge only while open', () => {
@@ -175,7 +175,7 @@ describe('the header is the Marking Guide’s header', () => {
       expect(html).not.toContain(token);
     }
     expect(container.querySelector(`[class="${RIBBON_MINI_STAIR}"]`)).toBeNull();
-    expect(container.querySelector('[title^="Model answers at"]')).toBeNull();
+    expect(container.querySelector('[title^="Sample answers at"]')).toBeNull();
     expect(panelOf(container).style.borderColor).toBe('');
     expect(panelOf(container).style.boxShadow).toBe('');
   });
@@ -243,7 +243,7 @@ describe('the tools sit in the body, in the guide’s slim row', () => {
   it('gives a teacher the two AI actions beside the reading size', () => {
     renderPanel({ userRole: 'teacher', onRecalibrate: vi.fn().mockResolvedValue(undefined) });
     expect(screen.getByRole('button', { name: /generate a sample answer/i })).toBeTruthy();
-    expect(screen.getByTitle(/Recalibrate samples with AI/i)).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Recalibrate samples with AI/i })).toBeTruthy();
     const row = screen.getByTitle(/Increase text size/i).parentElement!.parentElement!;
     expect(row.contains(screen.getByRole('button', { name: /generate a sample answer/i }))).toBe(
       true
@@ -332,7 +332,7 @@ describe('the disclosure is the whole of a shut row', () => {
     // The student's own response leads, as it is the one the trust order puts first.
     expect(within(disclosure).getByText('Human written')).toBeTruthy();
     expect(within(disclosure).getByText('3 words')).toBeTruthy();
-    expect(within(disclosure).getByText('2 exemplars')).toBeTruthy();
+    expect(within(disclosure).getByText('2 answers')).toBeTruthy();
   });
 
   it('names the exemplar’s opening as a two-line clamp while it is shut', () => {
@@ -464,7 +464,7 @@ describe('an open row: the picker, the page, then the actions', () => {
     );
     renderPanel({ defaultCollapsed: false, sampleAnswers: many });
     fireEvent.click(disclosureFor(6));
-    const strip = screen.getByRole('tablist', { name: /exemplars at this mark/i });
+    const strip = screen.getByRole('tablist', { name: /answers at this mark/i });
     expect(within(strip).getAllByRole('tab')).toHaveLength(4);
     fireEvent.click(screen.getByRole('button', { name: /\+2 more/i }));
     expect(within(strip).getAllByRole('tab')).toHaveLength(6);
@@ -524,7 +524,7 @@ describe('an open row: the picker, the page, then the actions', () => {
     expect(screen.getByRole('button', { name: /^copy$/i })).toBeTruthy();
     // Sharing is automatic now: there is no Submit control to press.
     expect(screen.queryByRole('button', { name: /submit/i })).toBeNull();
-    expect(screen.getByTitle(/Flag it for review/i)).toBeTruthy();
+    expect(screen.getByTitle(/Flag this answer for review/i)).toBeTruthy();
     expect(screen.getByTitle('Revise with AI')).toBeTruthy();
     expect(screen.getByTitle('Edit manually')).toBeTruthy();
     expect(screen.getByTitle('Delete')).toBeTruthy();
@@ -578,11 +578,11 @@ describe('the Coach’s Tip and Feedback are neutral notes, folded by the reader
   it('folds the notes away from the reader’s own toggle', () => {
     renderPanel({ defaultCollapsed: false, sampleAnswers: noted });
     fireEvent.click(disclosureFor(6));
-    const toggle = screen.getByRole('button', { name: /Hide Feedback/i });
+    const toggle = screen.getByRole('button', { name: /Hide feedback/i });
     expect(toggle.getAttribute('aria-expanded')).toBe('true');
     fireEvent.click(toggle);
     expect(
-      screen.getByRole('button', { name: /Show Feedback/i }).getAttribute('aria-expanded')
+      screen.getByRole('button', { name: /Show feedback/i }).getAttribute('aria-expanded')
     ).toBe('false');
   });
 
@@ -614,7 +614,7 @@ describe('a locked exemplar is a locked card in its row', () => {
       sampleAnswers: [sample({ id: 'a', mark: 6, answer: '', withheld: true })],
     });
     fireEvent.click(disclosureFor(6));
-    expect(screen.getByText(/A Band \d exemplar at 6\/6/)).toBeTruthy();
+    expect(screen.getByText(/A Band \d answer at 6\/6/)).toBeTruthy();
     expect(screen.getByRole('button', { name: /coming soon/i })).toBeTruthy();
     expect(screen.queryByRole('button', { name: /^copy$/i })).toBeNull();
     expect(screen.queryByTitle('Delete')).toBeNull();

@@ -5,13 +5,13 @@ import { useCallback, useEffect, useRef, useSyncExternalStore } from 'react';
  *
  * The Marking Guide and the Sample Answers panel are two views of one ladder:
  * a guide row says what earns a mark, and the exemplar for that mark shows it.
- * A row's "Model answer" control has to bring up the matching exemplar, and the
+ * A row's "Sample answer" control has to bring up the matching exemplar, and the
  * two panels are sibling components with no shared parent state, so the request
  * travels as a window event. Keeping it a window event, and not a prop or a
  * context, means the guide does not need to know which panel is listening, or
  * whether one is mounted at all.
  *
- * The link runs both ways. A guide row's "Model answer" asks for an exemplar
+ * The link runs both ways. A guide row's "Sample answer" asks for an exemplar
  * (`requestOpenExemplar`), and an exemplar's "View marking criterion" asks for the
  * guide's row (`requestOpenCriterion`). A third signal keeps the pair honest while
  * a student reads: the exemplar that is open is announced

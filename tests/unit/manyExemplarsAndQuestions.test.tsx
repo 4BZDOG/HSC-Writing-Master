@@ -77,14 +77,14 @@ describe('many exemplars at one mark', () => {
 
   it('says how many exemplars there are, not just how many levels', () => {
     renderSamples([...six, sample('b1', { mark: 4 })]);
-    expect(screen.getByText(/7 exemplars · 2 levels/i)).toBeTruthy();
+    expect(screen.getByText(/7 answers · 2 levels/i)).toBeTruthy();
   });
 
   it('offers a named exemplar per variant instead of blind arrows', () => {
     renderSamples(six);
     fireEvent.click(screen.getByRole('button', { name: /6\/6 Marks/i }));
 
-    const strip = screen.getByRole('tablist', { name: /exemplars at this mark/i });
+    const strip = screen.getByRole('tablist', { name: /answers at this mark/i });
     // The verified exemplar leads — it is the one closest to a real marked HSC
     // response, so it is what a student should read first.
     const tabs = within(strip).getAllByRole('tab');
@@ -97,7 +97,7 @@ describe('many exemplars at one mark', () => {
     renderSamples(six);
     fireEvent.click(screen.getByRole('button', { name: /6\/6 Marks/i }));
 
-    const strip = screen.getByRole('tablist', { name: /exemplars at this mark/i });
+    const strip = screen.getByRole('tablist', { name: /answers at this mark/i });
     expect(within(strip).getAllByRole('tab')).toHaveLength(4);
 
     fireEvent.click(screen.getByRole('button', { name: /\+2 more/i }));
@@ -108,7 +108,7 @@ describe('many exemplars at one mark', () => {
     renderSamples([sample('only')]);
     fireEvent.click(screen.getByRole('button', { name: /6\/6 Marks/i }));
 
-    expect(screen.queryByRole('tablist', { name: /exemplars at this mark/i })).toBeNull();
+    expect(screen.queryByRole('tablist', { name: /answers at this mark/i })).toBeNull();
   });
 });
 

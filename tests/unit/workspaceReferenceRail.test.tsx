@@ -222,7 +222,7 @@ describe('SampleAnswersAccordion', () => {
     );
     fireEvent.click(screen.getByRole('button', { name: /Sample Answers/i }));
     expect(screen.getByRole('button', { name: /Generate/i })).toBeTruthy();
-    expect(screen.getByTitle(/Recalibrate samples with AI/i)).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Recalibrate samples with AI/i })).toBeTruthy();
   });
 
   it('can be asked to start open', () => {
