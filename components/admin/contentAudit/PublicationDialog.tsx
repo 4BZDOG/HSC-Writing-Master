@@ -204,6 +204,20 @@ export default function PublicationDialog({
           </button>
         </header>
         <div className={`${CREATOR_BODY} space-y-3 text-sm`}>
+          {history && !batch && (
+            <p>
+              <a
+                href="https://github.com/4BZDOG/HSC-Writing-Master/actions/workflows/backup-publications.yml"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold underline underline-offset-2"
+              >
+                Back up publications to GitHub
+              </a>{' '}
+              opens the manual workflow in a new tab. Choose a course file or leave it blank for all
+              courses. Review the changes before merging.
+            </p>
+          )}
           {error ? (
             <p role="alert" className={CREATOR_ALERT}>
               {error}
