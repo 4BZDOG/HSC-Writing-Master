@@ -6921,6 +6921,7 @@ declare
   pos int;
   fingerprints text[] := '{}';
   changes jsonb[] := '{}';
+  field_changes jsonb;
   snapshots jsonb[] := '{}';
   entry jsonb;
   token text;
@@ -7053,8 +7054,16 @@ begin
       if conflict or wordings ? wording then raise exception 'Duplicate % wording: %', levels[depth],app_id; end if;
       wordings := wordings || jsonb_build_object(wording,true);
     end if;
+    if p_action = 'preview' then
+      select coalesce(jsonb_agg(jsonb_build_object(
+        'field', f.key, 'before', prior->f.key, 'after', f.value
+      ) order by f.key), '[]'::jsonb) into field_changes
+      from jsonb_each(patch) f
+      where inserting or reviving or prior->f.key is distinct from f.value;
+    end if;
     changes := array_append(changes,jsonb_build_object('id',app_id,'kind',levels[depth],
-      'label',left(n.item->>labels[depth],160),'action',case when inserting or reviving then 'insert' else 'update' end));
+      'label',left(n.item->>labels[depth],160),'action',case when inserting or reviving then 'insert' else 'update' end) ||
+      case when p_action = 'preview' then jsonb_build_object('fields',field_changes) else '{}'::jsonb end);
 
     if p_action='publish' then
       patch := patch || '{"status":"approved","admin_published":true}'::jsonb;
@@ -7076,7 +7085,7 @@ begin
   end loop;
   token := encode(sha256(convert_to(jsonb_build_array(course,p_topics,fingerprints)::text,'UTF8')),'hex');
   if p_action='preview' then
-    return jsonb_build_object('token',token,'changes',changes,'verified',false);
+    return jsonb_build_object('token',token,'changes',changes,'revision',public.curriculum_revision(),'verified',false);
   end if;
   -- Any failure, including a stale preview, aborts this entire transaction.
   if token is distinct from p_token then raise exception 'Stale preview. Preview these changes again.'; end if;

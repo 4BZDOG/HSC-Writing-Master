@@ -1,6 +1,8 @@
 name: Back up Studio publications to Git
 
 on:
+  schedule:
+    - cron: "23 17 * * 0"
   workflow_dispatch:
     inputs:
       course_file:
@@ -66,12 +68,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          branch="studio-backup/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
-          git switch -c "$branch"
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            existing=$(gh pr list --base main --state open --limit 100 --json headRefName,url --jq '.[] | select(.headRefName | startswith("studio-backup/")) | .url')
+            if [ -n "$existing" ]; then
+              echo "A backup pull request is already open." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
           git add -u -- public/courseData utils/storageUtils.ts
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Back up published Studio edits'
+          branch="studio-backup/$(git write-tree)"
           gh auth setup-git
-          git push origin "HEAD:refs/heads/$branch"
+          if [ -z "$(git ls-remote --heads origin "refs/heads/$branch")" ]; then
+            git switch -c "$branch"
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Back up published Studio edits'
+            git push origin "HEAD:refs/heads/$branch"
+          fi
           link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
           echo "[Review backup branch]($link)" >> "$GITHUB_STEP_SUMMARY"
           if url=$(gh pr create --head "$branch" --base main --title 'Back up published Studio edits' \

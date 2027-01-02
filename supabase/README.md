@@ -261,7 +261,7 @@ attaching children. Resolve any ambiguous existing IDs before trying again.
 
 Open **Publishing history → Back up publications to GitHub** or go to
 [Back up Studio publications to Git](https://github.com/4BZDOG/HSC-Writing-Master/actions/workflows/backup-publications.yml).
-A repository collaborator with Actions access can choose **Run workflow** on
+The workflow runs each Sunday at 17:23 UTC. A scheduled run skips creating a new proposal while a backup PR is open. A repository collaborator with Actions access can also choose **Run workflow** on
 `main`. Leave the filename blank for all courses, or enter an exact manifest
 filename such as `HSCAncientHistory.json`. Select **Dry run** to validate
 without saving a branch.

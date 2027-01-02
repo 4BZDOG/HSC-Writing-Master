@@ -93,9 +93,11 @@ function openStudio() {
   return { current: () => live, toast };
 }
 
-async function chooseFile() {
+async function chooseFile(studioRevision?: number) {
   fireEvent.click(moreItem('Import JSON…'));
-  const file = new File([JSON.stringify([edits])], 'edited.json', { type: 'application/json' });
+  const file = new File([JSON.stringify([{ ...edits, studioRevision }])], 'edited.json', {
+    type: 'application/json',
+  });
   await uploadStudioFile(file, 'Merge 1 topic');
 }
 
@@ -211,4 +213,30 @@ it('requires removing past papers from mixed files before previewing a shared pu
   expect(button.disabled).toBe(true);
   expect(screen.getByRole('alert').textContent).toMatch(/past HSC questions/);
   expect(publishing.previewPublication).not.toHaveBeenCalled();
+});
+
+it('shows original and proposed fields and requires review if the library revision changed', async () => {
+  vi.mocked(publishing.previewPublication).mockResolvedValue({
+    revision: 12,
+    token: 'token',
+    changes: [
+      {
+        ...changes[0],
+        fields: [{ field: 'question', before: 'Explain supply.', after: 'Explain demand.' }],
+      },
+    ],
+  });
+  openStudio();
+  await chooseFile(11);
+  fireEvent.click(screen.getByRole('button', { name: 'Preview shared changes' }));
+  const publish = (await screen.findByRole('button', {
+    name: 'Publish to everyone',
+  })) as HTMLButtonElement;
+  expect(publish.disabled).toBe(true);
+  expect(screen.getByText(/shared library has changed/i)).toBeTruthy();
+  fireEvent.click(screen.getByText('View changed fields'));
+  expect(screen.getByText('supply.').tagName).toBe('MARK');
+  expect(screen.getByText('demand.').tagName).toBe('MARK');
+  fireEvent.click(screen.getByRole('checkbox', { name: /reviewed the current values/i }));
+  expect(publish.disabled).toBe(false);
 });

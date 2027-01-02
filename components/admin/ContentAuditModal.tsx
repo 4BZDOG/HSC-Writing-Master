@@ -183,6 +183,7 @@ interface ContentAuditModalProps {
   isOpen: boolean;
   onClose: () => void;
   courses: Course[];
+  libraryRevision?: number | null;
   updateCourses: Updater<Course[]>;
   showToast: ShowToast;
   /**
@@ -208,6 +209,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   isOpen,
   onClose,
   courses,
+  libraryRevision,
   updateCourses,
   showToast,
   onReopen,
@@ -223,6 +225,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     courseId: string;
     courseName: string;
     topics?: Topic[];
+    exportRevision?: number;
   } | null>(null);
   // Set while the "Clear Questions" confirmation is open, so the destructive
   // action never fires without the shared ConfirmationModal in between.
@@ -551,7 +554,18 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         : `${courseName}${suffix}${dateStr}`;
 
     // Keep the review files compact for bulk editing in a model context.
-    const dataStr = JSON.stringify(dataToExport, null, mode === 'whole' ? 2 : undefined);
+    const dataStr = JSON.stringify(
+      dataToExport.map((course) =>
+        libraryRevision == null
+          ? course
+          : {
+              ...course,
+              studioRevision: libraryRevision,
+            }
+      ),
+      null,
+      mode === 'whole' ? 2 : undefined
+    );
     const dataBlob = new Blob([dataStr], { type: 'application/json' });
     const url = URL.createObjectURL(dataBlob);
     const link = document.createElement('a');
@@ -2185,11 +2199,12 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           courseId={importTargetCourse.id}
           onPreviewPublication={
             isCurriculumRemote()
-              ? (topics) =>
+              ? (topics, exportRevision) =>
                   setPublication({
                     courseId: importTargetCourse.id,
                     courseName: importTargetCourse.name,
                     topics,
+                    exportRevision,
                   })
               : undefined
           }

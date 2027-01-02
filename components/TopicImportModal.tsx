@@ -8,7 +8,7 @@ import {
 } from '../utils/dataManagerUtils';
 import { parseJsonWithRepair } from '../utils/jsonRepair';
 import { reviewQuestion } from '../utils/auditExportPayload';
-import { prepareAuditImport } from '../utils/auditImportPayload';
+import { prepareAuditImport, readStudioRevision } from '../utils/auditImportPayload';
 import FileDropzone from './dataManager/FileDropzone';
 import {
   X,
@@ -53,7 +53,7 @@ interface TopicImportModalProps {
   courseId?: string;
   onImportTopics?: (topics: Topic[]) => void;
   /** Offered exclusively by the remote, system-admin Studio. */
-  onPreviewPublication?: (topics: Topic[]) => void;
+  onPreviewPublication?: (topics: Topic[], exportRevision?: number) => void;
   /**
    * Topics already in the destination course. Used only to preview whether
    * the import will merge into one of them or create a new topic — the
@@ -107,6 +107,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
 }) => {
   const [step, setStep] = useState<'upload' | 'preview'>('upload');
   const [importedTopic, setImportedTopic] = useState<Topic | null>(null);
+  const [exportRevision, setExportRevision] = useState<number>();
   const [courseTopics, setCourseTopics] = useState<Topic[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [fileName, setFileName] = useState<string | null>(null);
@@ -130,6 +131,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
     setStep('upload');
     setImportedTopic(null);
     setCourseTopics([]);
+    setExportRevision(undefined);
     setError(null);
     setFileName(null);
     setValidationReport(null);
@@ -215,6 +217,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
           }
         }
         setCourseTopics(topics);
+        setExportRevision(readStudioRevision(parsed.data));
       } else {
         setImportedTopic(topics[0]);
         setExpandedSubTopics(new Set(topics[0].subTopics.map((_, i) => i)));
@@ -824,7 +827,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                 <button
                   type="button"
                   disabled={containsPapers}
-                  onClick={() => onPreviewPublication(courseTopics)}
+                  onClick={() => onPreviewPublication(courseTopics, exportRevision)}
                   className={CREATOR_PRIMARY_BUTTON}
                 >
                   Preview shared changes
