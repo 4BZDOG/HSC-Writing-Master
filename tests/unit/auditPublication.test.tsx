@@ -93,11 +93,18 @@ function openStudio() {
   return { current: () => live, toast };
 }
 
-async function chooseFile(studioRevision?: number) {
+async function chooseFile(
+  studioRevision?: number,
+  studioQuestionBaseline?: Record<string, string>
+) {
   fireEvent.click(moreItem('Import JSON…'));
-  const file = new File([JSON.stringify([{ ...edits, studioRevision }])], 'edited.json', {
-    type: 'application/json',
-  });
+  const file = new File(
+    [JSON.stringify([{ ...edits, studioRevision, studioQuestionBaseline }])],
+    'edited.json',
+    {
+      type: 'application/json',
+    }
+  );
   await uploadStudioFile(file, 'Merge 1 topic');
 }
 
@@ -114,6 +121,8 @@ it('publishes only on explicit confirmation, keeps IDs and removes just the publ
   await chooseFile();
   fireEvent.click(screen.getByRole('button', { name: 'Preview shared changes' }));
   expect(await screen.findByText('1 new · 1 updated')).toBeTruthy();
+  expect(screen.getByRole('region', { name: 'Additions' })).toBeTruthy();
+  expect(screen.getByRole('region', { name: 'Edits to existing items' })).toBeTruthy();
   expect(current()).toEqual(existing);
   expect(publishing.publishCourse).not.toHaveBeenCalled();
   const [id, topics] = vi.mocked(publishing.previewPublication).mock.calls[0];
@@ -240,3 +249,44 @@ it('shows original and proposed fields and requires review if the library revisi
   fireEvent.click(screen.getByRole('checkbox', { name: /reviewed the current values/i }));
   expect(publish.disabled).toBe(false);
 });
+
+it.each([true, false])(
+  'only requires baseline review if an included question changed (%s)',
+  async (changed) => {
+    const token = 'question-baseline';
+    const version = '2026-01-02T12:00:00.123456Z';
+    const baseline = { p: '2026-01-01T12:00:00.123456Z' };
+    vi.mocked(publishing.previewPublication).mockResolvedValue({
+      revision: 12,
+      token,
+      changes,
+      baselineConflicts: changed
+        ? [{ kind: 'prompt', id: 'p', label: 'Explain demand.', reason: 'changed' }]
+        : [],
+    });
+    vi.mocked(publishing.publishCourse).mockResolvedValue({
+      batchId: 'batch123',
+      verified: true,
+      rowVersions: { p: version, 'brand-new': version },
+    });
+    const { current } = openStudio();
+    await chooseFile(11, baseline);
+    fireEvent.click(screen.getByRole('button', { name: 'Preview shared changes' }));
+    const publish = (await screen.findByRole('button', {
+      name: 'Publish to everyone',
+    })) as HTMLButtonElement;
+    const [, topics] = vi.mocked(publishing.previewPublication).mock.calls[0];
+    expect(publishing.previewPublication).toHaveBeenCalledWith('c', topics, baseline);
+    expect(publish.disabled).toBe(changed);
+    if (changed) {
+      expect(screen.getByText(/original versions could not be verified/)).toBeTruthy();
+      fireEvent.click(screen.getByRole('checkbox', { name: /reviewed the current values/i }));
+    } else {
+      expect(screen.queryByRole('checkbox', { name: /reviewed the current values/i })).toBeNull();
+    }
+    fireEvent.click(publish);
+    await waitFor(() => expect(prompts(current())[0].sharedUpdatedAt).toBe(version));
+    expect(prompts(current()).find((p) => p.id === 'brand-new')?.sharedUpdatedAt).toBe(version);
+    expect(publishing.publishCourse).toHaveBeenCalledWith('c', topics, token, baseline);
+  }
+);

@@ -232,10 +232,30 @@ describe('ContentAuditModal — gap visibility and batch targeting', () => {
     fireEvent.click(screen.getByRole('button', { name: /no questions/i }));
     selectWholeCourse();
     expect(moreItem('Export No Questions JSON', 1).disabled).toBe(false);
-    expect(moreItem('Export Selected JSON').disabled).toBe(false);
+    expect(
+      screen.getByRole<HTMLButtonElement>('button', { name: 'Export Selected JSON' }).disabled
+    ).toBe(false);
     expect(moreItem('Export JSON').disabled).toBe(true);
     expect(moreItem('Clear Questions').disabled).toBe(true);
     expect(moreItem('Marking Guides', 0).disabled).toBe(true);
+  });
+
+  it('copies editing instructions for the selected course', async () => {
+    const writeText = vi.fn().mockResolvedValue(undefined);
+    const clipboard = Object.getOwnPropertyDescriptor(navigator, 'clipboard');
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText } });
+    try {
+      renderStudio();
+      selectWholeCourse();
+      fireEvent.click(moreItem('Copy AI instructions'));
+      expect(writeText).toHaveBeenCalledWith(
+        expect.stringContaining('Give each new item a unique, stable ID')
+      );
+      expect(writeText.mock.calls[0][0]).toContain('original practice questions');
+    } finally {
+      if (clipboard) Object.defineProperty(navigator, 'clipboard', clipboard);
+      else Reflect.deleteProperty(navigator, 'clipboard');
+    }
   });
 
   it('Clear Questions is present but disabled with nothing selected', () => {

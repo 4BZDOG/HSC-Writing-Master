@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { assembleCourses, type CurriculumRows } from '../../services/curriculumService';
+import { reviewQuestion } from '../../utils/auditExportPayload';
 
 const emptyRows = (): CurriculumRows => ({
   courses: [],
@@ -505,6 +506,15 @@ describe('withheld exemplars keep their place in the tree', () => {
     // reads `Boolean(sample.withheld)` and a stray `false` is one refactor
     // away from becoming a lock over readable text.
     expect(samples.find((s) => s.band === 3)).not.toHaveProperty('withheld');
+  });
+
+  it('keeps shared student rewrites out of Studio review exports', () => {
+    const rows = withOneOfEach();
+    rows.sampleAnswers[0].derived_from_student = true;
+    const [course] = assembleCourses(rows);
+    const [prompt] = course.topics[0].subTopics[0].dotPoints[0].prompts;
+    expect(prompt.sampleAnswers?.[0].derivedFromStudent).toBe(true);
+    expect(reviewQuestion(prompt).sampleAnswers).toEqual([]);
   });
 
   it('carries no prose on the withheld one', () => {

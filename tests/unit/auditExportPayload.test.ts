@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildAuditExportPayload } from '../../utils/auditExportPayload';
+import { auditQuestionBaseline, buildAuditExportPayload } from '../../utils/auditExportPayload';
 import { analyzeAndSanitizeImportData } from '../../utils/dataManagerUtils';
 import type { Course, Prompt, SampleAnswer } from '../../types';
 
@@ -142,4 +142,27 @@ describe('audit JSON export', () => {
     expect(prompt.sampleAnswers).toHaveLength(5);
     expect(prompt.sampleAnswers[0].contentFlag).toEqual(contentFlag);
   });
+});
+
+it('records the database versions of selected curriculum rows separately from editable content', () => {
+  const current = structuredClone(course);
+  const [selected, omitted] = current.topics[0].subTopics[0].dotPoints[1].prompts;
+  const revision = '2026-01-02T12:00:00.123456Z';
+  selected.sharedUpdatedAt = omitted.sharedUpdatedAt = revision;
+  selected.sampleAnswers = [
+    { id: 'a', source: 'AI', answer: 'An example', mark: 3, band: 3, sharedUpdatedAt: revision },
+    {
+      id: 'private',
+      source: 'USER',
+      answer: 'Private',
+      mark: 3,
+      band: 3,
+      sharedUpdatedAt: revision,
+    },
+  ];
+
+  const [file] = buildAuditExportPayload(current, new Set([selected.id]));
+  expect(auditQuestionBaseline(current, file)).toEqual({ [selected.id]: revision, a: revision });
+  expect(JSON.stringify(file)).not.toContain('sharedUpdatedAt');
+  expect(JSON.stringify(file)).not.toContain('Private');
 });

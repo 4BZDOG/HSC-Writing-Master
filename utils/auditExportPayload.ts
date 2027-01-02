@@ -8,6 +8,7 @@ export const reviewQuestion = (prompt: Prompt): Prompt => {
     userDraft,
     draftElapsedSeconds,
     sharedAt,
+    sharedUpdatedAt,
     pendingSampleAnswersId,
     contentFlag,
     sampleAnswers,
@@ -24,7 +25,7 @@ export const reviewQuestion = (prompt: Prompt): Prompt => {
           !sample.withheld &&
           !sample.derivedFromStudent
       )
-      .map(({ contentFlag, ...sample }) => sample),
+      .map(({ contentFlag, sharedUpdatedAt, ...sample }) => sample),
   };
 };
 
@@ -72,3 +73,25 @@ export const buildAuditExportPayload = (
   // unrelated course attachments, publication state or a full-course stamp.
   return [{ id: course.id, name: course.name, outcomes: course.outcomes ?? [], topics }];
 };
+
+// Capture versions only for the rows that actually made it into the file.
+// Keep them separate from editable curriculum and sample data.
+export function auditQuestionBaseline(source: Course, exported: Course): Record<string, string> {
+  const questions = (course: Course) =>
+    course.topics.flatMap((topic) =>
+      topic.subTopics.flatMap((subTopic) => subTopic.dotPoints.flatMap((point) => point.prompts))
+    );
+  const included = new Set(
+    questions(exported).flatMap((prompt) => [
+      prompt.id,
+      ...(prompt.sampleAnswers ?? []).map((sample) => sample.id),
+    ])
+  );
+  return Object.fromEntries(
+    questions(source).flatMap((prompt) =>
+      [prompt, ...(prompt.sampleAnswers ?? [])].flatMap(({ id, sharedUpdatedAt }) =>
+        sharedUpdatedAt && included.has(id) ? [[id, sharedUpdatedAt]] : []
+      )
+    )
+  );
+}

@@ -76,6 +76,7 @@ interface DotPointRow {
 }
 interface PromptRow {
   id: string;
+  updated_at?: string;
   dot_point_id: string;
   legacy_id: string | null;
   question: string;
@@ -102,12 +103,14 @@ interface PromptRow {
 }
 interface SampleAnswerRow {
   id: string;
+  updated_at?: string;
   prompt_id: string;
   legacy_id: string | null;
   band: number;
   mark: number;
   answer: string;
   source: SampleAnswer['source'] | null;
+  derived_from_student?: boolean;
   feedback: string | null;
   quick_tip: string | null;
   prescribed_text?: string | null;
@@ -169,10 +172,12 @@ const dedupeById = <T extends { id: string }>(items: T[]): T[] => {
 
 const mapSampleAnswer = (row: SampleAnswerRow): SampleAnswer => ({
   id: appId(row),
+  ...(row.updated_at ? { sharedUpdatedAt: row.updated_at } : {}),
   band: row.band,
   mark: row.mark,
   answer: row.answer,
   source: row.source ?? 'AI',
+  ...(row.derived_from_student ? { derivedFromStudent: true } : {}),
   feedback: row.feedback ?? undefined,
   quickTip: row.quick_tip ?? undefined,
   ...(row.prescribed_text ? { prescribedText: row.prescribed_text } : {}),
@@ -189,6 +194,7 @@ const mapSampleAnswers = (answers: SampleAnswerRow[]): SampleAnswer[] =>
 
 const mapPrompt = (row: PromptRow, answers: SampleAnswerRow[]): Prompt => ({
   id: appId(row),
+  ...(row.updated_at ? { sharedUpdatedAt: row.updated_at } : {}),
   question: row.question,
   // Prototype content always carries a verb; fall back to a neutral one rather
   // than emit an invalid empty value if a row somehow lacks it.

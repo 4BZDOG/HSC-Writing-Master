@@ -44,6 +44,7 @@ interface ActionBarProps {
   selectedQuestionCount: number;
   onExport: (mode: 'whole' | 'selected' | 'noQuestions' | 'noPracticeQuestions') => void;
   onImport: () => void;
+  onCopyInstructions: () => void;
   onHistory?: () => void;
   clearable: number | null;
   onClearQuestions: () => void;
@@ -158,11 +159,11 @@ const MoreMenu: React.FC<ActionBarProps> = (props) => {
               : 'Tick items in one course to export or import JSON.'}
           </p>
           {item(
-            'Export Selected JSON',
+            'Copy AI instructions',
             null,
-            !!props.courseName && props.hasExportRows,
-            'Save checked questions and empty dot points',
-            () => props.onExport('selected')
+            !!props.courseName,
+            'Copy instructions for editing this Studio JSON with an AI',
+            props.onCopyInstructions
           )}
           {item(
             'Export JSON',
@@ -266,6 +267,17 @@ const ActionBar: React.FC<ActionBarProps> = (props) => {
           <>
             <p className="flex flex-wrap items-center lg:justify-end gap-x-3 text-sm font-semibold text-white light:text-slate-900">
               {props.selectionSummary}
+              {props.courseName && props.hasExportRows && (
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => props.onExport('selected')}
+                  title={`Download ${count(props.selectedQuestionCount)} checked questions and any checked empty dot points`}
+                  className={STUDIO_SECONDARY}
+                >
+                  Export Selected JSON
+                </button>
+              )}
               <button
                 type="button"
                 onClick={props.onClearSelection}

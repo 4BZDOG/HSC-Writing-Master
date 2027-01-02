@@ -8,7 +8,12 @@ import {
 } from '../utils/dataManagerUtils';
 import { parseJsonWithRepair } from '../utils/jsonRepair';
 import { reviewQuestion } from '../utils/auditExportPayload';
-import { prepareAuditImport, readStudioRevision } from '../utils/auditImportPayload';
+import {
+  prepareAuditImport,
+  readStudioQuestionBaseline,
+  readStudioRevision,
+  type QuestionBaseline,
+} from '../utils/auditImportPayload';
 import FileDropzone from './dataManager/FileDropzone';
 import {
   X,
@@ -53,7 +58,11 @@ interface TopicImportModalProps {
   courseId?: string;
   onImportTopics?: (topics: Topic[]) => void;
   /** Offered exclusively by the remote, system-admin Studio. */
-  onPreviewPublication?: (topics: Topic[], exportRevision?: number) => void;
+  onPreviewPublication?: (
+    topics: Topic[],
+    exportRevision?: number,
+    questionBaseline?: QuestionBaseline
+  ) => void;
   /**
    * Topics already in the destination course. Used only to preview whether
    * the import will merge into one of them or create a new topic — the
@@ -108,6 +117,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
   const [step, setStep] = useState<'upload' | 'preview'>('upload');
   const [importedTopic, setImportedTopic] = useState<Topic | null>(null);
   const [exportRevision, setExportRevision] = useState<number>();
+  const [questionBaseline, setQuestionBaseline] = useState<QuestionBaseline>();
   const [courseTopics, setCourseTopics] = useState<Topic[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [fileName, setFileName] = useState<string | null>(null);
@@ -132,6 +142,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
     setImportedTopic(null);
     setCourseTopics([]);
     setExportRevision(undefined);
+    setQuestionBaseline(undefined);
     setError(null);
     setFileName(null);
     setValidationReport(null);
@@ -218,6 +229,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
         }
         setCourseTopics(topics);
         setExportRevision(readStudioRevision(parsed.data));
+        setQuestionBaseline(readStudioQuestionBaseline(parsed.data));
       } else {
         setImportedTopic(topics[0]);
         setExpandedSubTopics(new Set(topics[0].subTopics.map((_, i) => i)));
@@ -827,7 +839,9 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                 <button
                   type="button"
                   disabled={containsPapers}
-                  onClick={() => onPreviewPublication(courseTopics, exportRevision)}
+                  onClick={() =>
+                    onPreviewPublication(courseTopics, exportRevision, questionBaseline)
+                  }
                   className={CREATOR_PRIMARY_BUTTON}
                 >
                   Preview shared changes

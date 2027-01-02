@@ -18,16 +18,16 @@ insert into public.sub_topics (id, topic_id, legacy_id, name, status) values
 insert into public.dot_points (id, sub_topic_id, legacy_id, description, status) values
   ('00000000-0000-0000-0000-00000000ac13', '00000000-0000-0000-0000-00000000ac12', 'pub-d', 'Point', 'approved'),
   ('00000000-0000-0000-0000-00000000ac14', '00000000-0000-0000-0000-00000000ac12', 'pub-other', 'Other', 'approved');
-insert into public.prompts (id, dot_point_id, legacy_id, question, total_marks, verb, status, is_past_hsc, created_by) values
+insert into public.prompts (id, dot_point_id, legacy_id, question, total_marks, verb, status, is_past_hsc, created_by, updated_at) values
   ('00000000-0000-0000-0000-00000000ac15', '00000000-0000-0000-0000-00000000ac13',
-   'pub-q', 'Original text', 4, 'EXPLAIN', 'approved', false, null),
+   'pub-q', 'Original text', 4, 'EXPLAIN', 'approved', false, null, '2025-01-01 00:00:00Z'),
   ('00000000-0000-0000-0000-00000000ac16', '00000000-0000-0000-0000-00000000ac13',
-   'pub-paper', 'Past paper', 4, 'EXPLAIN', 'approved', true, null),
+   'pub-paper', 'Past paper', 4, 'EXPLAIN', 'approved', true, null, now()),
   ('00000000-0000-0000-0000-00000000ac17', '00000000-0000-0000-0000-00000000ac13',
-   'pub-private', 'Student draft', 4, 'EXPLAIN', 'private', false, '00000000-0000-0000-0000-00000000ac03');
-insert into public.sample_answers (id, prompt_id, legacy_id, answer, mark, band, status) values
+   'pub-private', 'Student draft', 4, 'EXPLAIN', 'private', false, '00000000-0000-0000-0000-00000000ac03', now());
+insert into public.sample_answers (id, prompt_id, legacy_id, answer, mark, band, status, updated_at) values
   ('00000000-0000-0000-0000-00000000ac18', '00000000-0000-0000-0000-00000000ac15',
-   'pub-a', 'Original example', 1, 1, 'approved');
+   'pub-a', 'Original example', 1, 1, 'approved', '2025-01-02 00:00:00Z');
 insert into public.responses (prompt_id, user_id, draft) values
   ('00000000-0000-0000-0000-00000000ac15', '00000000-0000-0000-0000-00000000ac03', 'My answer');
 
@@ -55,9 +55,9 @@ declare
     {"id":"pub-t","name":"Topic","subTopics":[
       {"id":"pub-s","name":"Subtopic","dotPoints":[
         {"id":"pub-d","description":"Point","prompts":[
-          {"id":"pub-q","question":"Explain it.","totalMarks":4,"verb":"EXPLAIN",
+          {"id":"pub-q","studioBaseline":"2025-01-01T10:00:00+10:00","question":"Explain it.","totalMarks":4,"verb":"EXPLAIN",
            "markingCriteria":"New guide","keywords":["one","two"],"sampleAnswers":[
-            {"id":"pub-a","answer":"New example","mark":1,"band":1,"source":"AI"}
+            {"id":"pub-a","studioBaseline":"2025-01-02T00:00:00.000000Z","answer":"New example","mark":1,"band":1,"source":"AI"}
           ]}
         ]}
       ]}
@@ -65,7 +65,7 @@ declare
     {"id":"pub-t2","name":"New topic","subTopics":[
       {"id":"pub-s2","name":"New subtopic","dotPoints":[
         {"id":"pub-d2","description":"New point","focusAreas":["Growth"],"prompts":[
-          {"id":"pub-q2","question":"Explain growth.","totalMarks":4,"verb":"EXPLAIN",
+          {"id":"pub-q2","studioBaseline":null,"question":"Explain growth.","totalMarks":4,"verb":"EXPLAIN",
            "markingCriteria":"Explain the link.","sampleAnswers":[
             {"id":"pub-a2","answer":"A link.","mark":1,"band":1,"source":"AI"}
           ]}
@@ -98,10 +98,13 @@ begin
   end loop;
 
   perform pg_temp.sign_in('01');
+  -- This unrelated edit advances the library revision without making the
+  -- exported question or sample stale.
+  update public.dot_points set description = 'Unrelated point edit' where legacy_id = 'pub-other';
   rev := public.curriculum_revision();
   result := public.admin_publish_course('preview','pub-course',payload);
   token := result->>'token';
-  if nullif(token,'') is null or jsonb_array_length(result->'changes') is distinct from 7
+  if result->'baselineConflicts' <> '[]'::jsonb or nullif(token,'') is null or jsonb_array_length(result->'changes') is distinct from 7
      or (result->>'revision')::bigint is distinct from rev
      or not (result->'changes' @> '[{"id":"pub-q","fields":[
        {"field":"question","before":"Original text","after":"Explain it."},
@@ -110,6 +113,12 @@ begin
      or public.curriculum_revision() <> rev
      or exists (select from public.topics where legacy_id = 'pub-t2') then
     raise exception 'Expected two edits and five insertions without writing anything: %', result;
+  end if;
+
+  result := public.admin_publish_course('preview','pub-course',
+    jsonb_set(payload,qpath || '{sampleAnswers,0,studioBaseline}','null'));
+  if result->'baselineConflicts' <> '[{"id":"pub-a","label":"New example","kind":"sampleAnswer","reason":"unverified"}]'::jsonb then
+    raise exception 'Existing sample with no baseline must require review';
   end if;
 
   perform pg_temp.reject_preview(payload || payload, 'Missing or duplicate item ID');
@@ -136,7 +145,8 @@ begin
   end if;
 
   result := public.admin_publish_course('preview','pub-course',payload);
-  if (result->>'revision')::bigint <= rev
+  if result->'baselineConflicts' <> '[{"id":"pub-q","label":"Explain it.","kind":"prompt","reason":"changed"}]'::jsonb
+     or (result->>'revision')::bigint <= rev
      or not (result->'changes' @> '[{"id":"pub-q","fields":[{"field":"question","before":"Concurrent edit","after":"Explain it."}]}]'::jsonb) then
     raise exception 'Preview after a library change did not report the current revision and wording';
   end if;
@@ -145,6 +155,7 @@ begin
   result := public.admin_publish_course('publish','pub-course',payload,token);
   batch := (result->>'batchId')::uuid;
   if batch is null or result->>'verified' is distinct from 'true' or public.curriculum_revision() <= rev
+     or not (result->'rowVersions' ?& array['pub-q','pub-a','pub-q2','pub-a2'])
      or public.admin_publish_course('history','pub-course')#>>'{batches,0,batchId}' is distinct from batch::text then
     raise exception 'Publication did not verify and record its batch: %',result;
   end if;
