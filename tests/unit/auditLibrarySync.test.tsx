@@ -4,7 +4,7 @@ import { render, screen, fireEvent, cleanup, waitFor } from '@testing-library/re
 import ContentAuditModal from '../../components/admin/ContentAuditModal';
 import * as contributionService from '../../services/contributionService';
 import type { Course } from '../../types';
-import { moreItem } from './support/auditStudio';
+import { moreItem, uploadStudioFile } from './support/auditStudio';
 
 /**
  * The audit studio's repairs land in local storage first; in remote mode the
@@ -206,8 +206,7 @@ it('queues imported practice for review without automatically sending it', async
   const edited = structuredClone(fixture);
   edited[0].topics[0].subTopics[0].dotPoints[0].prompts[0].question = 'Explain a change.';
   const file = new File([JSON.stringify(edited)], 'review.json', { type: 'application/json' });
-  fireEvent.change(document.querySelector('input[type="file"]')!, { target: { files: [file] } });
-  fireEvent.click(await screen.findByRole('button', { name: 'Merge 1 topic' }));
+  fireEvent.click(await uploadStudioFile(file, 'Merge 1 topic'));
   expect(screen.getByRole('button', { name: /sync to library \(1\)/i })).toBeTruthy();
   expect(contributionService.savePromptContribution).not.toHaveBeenCalled();
 });

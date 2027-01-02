@@ -26,3 +26,12 @@ export const moreItem = (label: string, count?: number): HTMLButtonElement => {
 /** The Fix button, whose count is how many of the ticked rows it would change. */
 export const fixButton = (): HTMLButtonElement =>
   screen.getByRole('button', { name: /^fix \(\d+\)$/i }) as HTMLButtonElement;
+
+// FileReader and the preview's paint yield are asynchronous. Restrict polling
+// to this dialog so a full curriculum tree doesn't starve the file callbacks.
+export function uploadStudioFile(file: File, name: string | RegExp) {
+  const input = document.querySelector<HTMLInputElement>('input[type="file"]')!;
+  const dialog = within(input.closest<HTMLElement>('[role="dialog"]')!);
+  fireEvent.change(input, { target: { files: [file] } });
+  return dialog.findByRole('button', { name }, { timeout: 5000 });
+}

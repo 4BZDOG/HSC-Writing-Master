@@ -241,6 +241,22 @@ edit your JSON and re-seed to refresh the built-in content.
 > seed, never in the frontend, and never commit it. Add it to your shell or a
 > local `.env` that is git-ignored.
 
+### Publishing a Studio export to the shared library
+
+Apply the current `supabase/schema.sql` before using the publisher or running the
+seed script. The **Supabase setup** workflow can apply just the schema. Leave
+seeding off and the account and access settings unchanged.
+
+1. Sign in as a system admin, select items in a published course and open **More → Import JSON**.
+2. Choose a Studio course export. Keep existing IDs and parent paths. Give new rows stable, unique IDs. Remove past paper questions before publishing. Course settings and outcomes stay unchanged.
+3. Choose **Preview shared changes**. Check the course and the list of additions and updates, then choose **Publish to everyone**. **Merge** still uses the separate local import and moderation workflow.
+4. The server checks the preview again, writes and verifies all changes in one transaction, and records the batch. If a request is interrupted, check **More → Publishing history** before retrying. Other users see approved changes on their next library load, subject to their existing access.
+5. To undo a batch, select the same course and open **More → Publishing history → Review rollback**. Check the affected items, then confirm. History shows the latest 20 active batches. Rollback restores prior values and archives new rows so student references survive. Conflicting later edits stop the rollback.
+
+Publishing updates Supabase only. It does not rewrite the JSON files in Git.
+The seed script skips Studio-protected rows and keeps their database IDs when
+attaching children. Resolve any ambiguous existing IDs before trying again.
+
 ### 5. Growing the example bank over time
 
 The seed pipeline is the curated, version-controlled half of "grow the project

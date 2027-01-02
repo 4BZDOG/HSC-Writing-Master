@@ -39,10 +39,15 @@ export async function upsertSeedRows(db, table, rows, owner = null) {
     const legacyIds = [...new Set(batch.map((row) => row.legacy_id).filter(Boolean))];
     const matches = new Map();
     if (legacyIds.length) {
-      const query = db.from(table).select('id, legacy_id, created_by').in('legacy_id', legacyIds);
-      const { data, error } = await (owner
-        ? query.or(`created_by.eq.${owner},created_by.is.null`)
-        : query.is('created_by', null));
+      // Retain the UUID even when the published row belongs to a
+      // different seed owner. Its children must attach to that same row.
+      const protect = table !== 'courses';
+      const columns = 'id, legacy_id, created_by' + (protect ? ', admin_published' : '');
+      const query = db.from(table).select(columns).in('legacy_id', legacyIds);
+      const filters = ['created_by.is.null'];
+      if (owner) filters.unshift(`created_by.eq.${owner}`);
+      if (protect) filters.push('admin_published.eq.true');
+      const { data, error } = await query.or(filters.join(','));
       if (error) throw new Error(`${table} lookup failed: ${error.message}`);
       for (const match of data) {
         if (!matches.has(match.legacy_id)) matches.set(match.legacy_id, []);
@@ -53,6 +58,12 @@ export async function upsertSeedRows(db, table, rows, owner = null) {
     const writes = new Map();
     for (const row of batch) {
       const candidates = matches.get(row.legacy_id) ?? [];
+      const published = candidates.filter((candidate) => candidate.admin_published);
+      if (published.length > 1) throw new Error(`${table} has ambiguous published ID ${row.legacy_id}`);
+      if (published.length) {
+        ids.push(published[0].id);
+        continue;
+      }
       const owned = candidates.filter((candidate) => candidate.created_by === owner);
       const available = owned.length ? owned : candidates;
       if (available.length > 1) {

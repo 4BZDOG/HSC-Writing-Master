@@ -43,6 +43,7 @@ interface ActionBarProps {
   hasExportRows: boolean;
   onExport: (mode: 'whole' | 'selected' | 'noQuestions' | 'noPracticeQuestions') => void;
   onImport: () => void;
+  onHistory?: () => void;
   clearable: number | null;
   onClearQuestions: () => void;
   engine: string;
@@ -198,6 +199,16 @@ const MoreMenu: React.FC<ActionBarProps> = (props) => {
             props.courseName ? `Import into ${props.courseName}` : 'Tick items in one course',
             props.onImport
           )}
+          {props.onHistory &&
+            item(
+              'Publishing history',
+              null,
+              props.courseName !== null,
+              props.courseName
+                ? 'Review or roll back shared changes for this course'
+                : 'Tick items in one course',
+              props.onHistory
+            )}
           <label htmlFor={engineId} className={`${MENU_HEADING} block`}>
             AI for these runs
           </label>

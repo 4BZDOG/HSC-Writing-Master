@@ -142,6 +142,7 @@ async function importCourse(course, subject) {
       sub_topic_id: subId,
       legacy_id: dot.id,
       description: dot.description,
+      ...(dot.focusAreas ? { focus_areas: dot.focusAreas } : {}),
       position,
       status: 'approved',
     }))
@@ -221,7 +222,8 @@ async function archiveRetired(files) {
   const ids = retired.filter((r) => files.includes(r.courseFile)).map((r) => r.id);
   if (!ids.length) return;
   // Library rows only: a user's own question with the same id is left alone.
-  const update = db.from('prompts').update({ status: 'archived' }).in('legacy_id', ids);
+  const update = db.from('prompts').update({ status: 'archived' })
+    .eq('admin_published', false).in('legacy_id', ids);
   const { data, error } = await (
     createdBy ? update.eq('created_by', createdBy) : update.is('created_by', null)
   ).select('id');

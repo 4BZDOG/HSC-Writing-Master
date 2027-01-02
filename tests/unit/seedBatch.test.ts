@@ -1,7 +1,14 @@
 import { describe, expect, it, vi } from 'vitest';
 import { upsertSeedRows } from '../../supabase/seedBatch.mjs';
 
-const store = (matches: { id: string; legacy_id: string; created_by: string | null }[] = []) => {
+const store = (
+  matches: {
+    id: string;
+    legacy_id: string;
+    created_by: string | null;
+    admin_published?: boolean;
+  }[] = []
+) => {
   const filter = {
     is: vi.fn().mockResolvedValue({ data: matches, error: null }),
     or: vi.fn().mockResolvedValue({ data: matches, error: null }),
@@ -28,10 +35,27 @@ describe('curriculum seed batches', () => {
       'owned-copy',
     ]);
     expect(lookup).toHaveBeenCalledWith('legacy_id', ['p1', 'p2']);
-    expect(filter.or).toHaveBeenCalledWith('created_by.eq.admin,created_by.is.null');
+    expect(filter.or).toHaveBeenCalledWith(
+      'created_by.eq.admin,created_by.is.null,admin_published.eq.true'
+    );
     expect(upsert.mock.calls[0][0]).toEqual([
       { ...rows[0], id: 'shared-only' },
       { ...rows[1], id: 'owned-copy' },
+    ]);
+  });
+
+  it('links children to the published row and leaves its edits intact across seed owners', async () => {
+    const { db, upsert, filter } = store([
+      { id: 'published', legacy_id: 'first', created_by: 'prior', admin_published: true },
+    ]);
+    const ids = await upsertSeedRows(db, 'prompts', [
+      { legacy_id: 'first', question: 'Old version' },
+      { legacy_id: 'second', question: 'Fresh content' },
+    ]);
+    expect(filter.or).toHaveBeenCalledWith('created_by.is.null,admin_published.eq.true');
+    expect(ids[0]).toBe('published');
+    expect(upsert.mock.calls[0][0]).toEqual([
+      { legacy_id: 'second', question: 'Fresh content', id: ids[1] },
     ]);
   });
 

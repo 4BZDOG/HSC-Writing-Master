@@ -281,7 +281,7 @@ import {
 // 2.182.0: Three History Extension questions completing Constructing History coverage.
 // 2.183.0: Three questions for the History Extension Athenian democracy case study.
 // 2.184.0: Nine History Extension questions for Cleopatra VII, Elizabeth I and early modern witch trials.
-export const DATA_VERSION = '2.184.0';
+export const DATA_VERSION = '2.185.0';
 
 /**
  * Built-in courses retired from the shared library in 2.11.0: the Biology and

@@ -6713,3 +6713,380 @@ language sql stable security definer set search_path = public as $$
 $$;
 revoke execute on function public.my_student_copies() from public, anon;
 grant execute on function public.my_student_copies() to authenticated;
+
+-- =============================================================================
+-- Content Audit Studio · atomic publication into an existing approved course
+--
+-- The existing contribution path creates an author's copy. Here an operator
+-- updates the approved row itself, preserving its UUID and all student links.
+-- History contains curriculum changes only. The RPC is the sole browser entry.
+-- =============================================================================
+alter table public.dot_points add column if not exists focus_areas text[];
+
+create table if not exists public.audit_publications (
+  id uuid primary key default gen_random_uuid(),
+  course_id uuid not null references public.courses(id) on delete cascade,
+  published_by uuid references public.profiles(id) on delete set null,
+  published_at timestamptz not null default clock_timestamp(),
+  changes jsonb not null,
+  undo jsonb not null,
+  reverted_at timestamptz,
+  reverted_by uuid references public.profiles(id) on delete set null
+);
+create index if not exists audit_publications_course
+  on public.audit_publications(course_id, published_at desc) where reverted_at is null;
+alter table public.audit_publications enable row level security;
+revoke all on public.audit_publications from public, anon, authenticated;
+
+-- A normal contribution cannot opt itself out of future seed updates or clear
+-- the marker on a row that the Studio published.
+create or replace function public.guard_admin_published()
+returns trigger language plpgsql set search_path = pg_catalog as $$
+declare protected boolean;
+begin
+  -- Seed checks the marker before each upsert. Recheck inside the write as
+  -- well, in case a Studio publication committed between lookup and upsert.
+  if current_user = 'service_role' and new.legacy_id is not null then
+    execute format('select exists(select from public.%I where coalesce(legacy_id,id::text)=$1 and admin_published)',
+                   tg_table_name) into protected using new.legacy_id;
+    if protected then raise exception 'Studio content changed during seed. Retry the seed.'; end if;
+  end if;
+  if current_user in ('anon','authenticated') and not public.is_admin() then
+    if (tg_op = 'INSERT' and new.admin_published)
+       or (tg_op = 'UPDATE' and new.admin_published is distinct from old.admin_published) then
+      raise exception 'Only admins can change publication protection';
+    end if;
+  end if;
+  return new;
+end $$;
+revoke all on function public.guard_admin_published() from public, anon, authenticated;
+
+do $$
+declare t text;
+begin
+  foreach t in array array['topics','sub_topics','dot_points','prompts','sample_answers'] loop
+    execute format('alter table public.%I add column if not exists admin_published boolean not null default false', t);
+    execute format('create index if not exists %I on public.%I ((coalesce(legacy_id, id::text)))',
+                   t || '_audit_app_id', t);
+    execute format('drop trigger if exists guard_admin_published on public.%I', t);
+    execute format('create trigger guard_admin_published before insert or update of admin_published,legacy_id
+                    on public.%I for each row execute function public.guard_admin_published()', t);
+  end loop;
+end $$;
+
+-- Translate *only* editable fields. Absent fields are omitted from the patch.
+-- In particular the client cannot provide ownership, score, visibility, UUID,
+-- storage object references or arbitrary SQL column names.
+create or replace function public.audit_course_patch(k text, item jsonb, prior jsonb)
+returns jsonb language plpgsql set search_path = pg_catalog as $$
+declare
+  fields jsonb;
+  patch jsonb;
+  image jsonb;
+  field text;
+begin
+  case k
+    when 'topic' then
+      fields := '{"name":"name","year":"year","performanceBandDescriptors":"band_descriptors"}';
+      if item ? 'performanceBandDescriptors' and jsonb_typeof(item->'performanceBandDescriptors') <> 'array' then
+        raise exception 'Invalid performance band descriptors';
+      end if;
+      if item ? 'year' and (item->>'year') not in ('year11','year12') then
+        raise exception 'Invalid syllabus year';
+      end if;
+    when 'subTopic' then
+      fields := '{"name":"name"}';
+    when 'dotPoint' then
+      fields := '{"description":"description","focusAreas":"focus_areas"}';
+    when 'prompt' then
+      if coalesce((item->>'isPastHSC')::boolean, false) or (prior->>'is_past_hsc')::boolean
+         or item ?| array['userDraft','draftElapsedSeconds'] then
+        raise exception 'Past papers and private drafts cannot be published';
+      end if;
+      fields := '{"question":"question","verb":"verb","totalMarks":"total_marks",
+        "scenario":"scenario","markingCriteria":"marking_criteria","linkedOutcomes":"linked_outcomes",
+        "relatedTopics":"related_topics","prerequisiteKnowledge":"prerequisite_knowledge",
+        "markerNotes":"marker_notes","commonStudentErrors":"common_student_errors","keywords":"keywords"}';
+      if coalesce((item->>'totalMarks')::int, 0) <= 0 then
+        raise exception 'A question needs positive total marks';
+      end if;
+    when 'sampleAnswer' then
+      if item->>'source' = 'USER' or prior->>'source' = 'USER'
+         or (prior->>'student_copy')::boolean or (prior->>'derived_from_student')::boolean
+         or item ? 'savedAt' or (item->>'derivedFromStudent')::boolean or (item->>'withheld')::boolean then
+        raise exception 'Student answers cannot be published';
+      end if;
+      if coalesce((item->>'band')::int,0) not between 1 and 6
+         or coalesce((item->>'mark')::int,-1) < 0
+         or coalesce(item->>'source','AI') not in ('AI','HSC_EXEMPLAR') then
+        raise exception 'Invalid sample mark, band or source';
+      end if;
+      fields := '{"answer":"answer","source":"source","band":"band","mark":"mark",
+        "prescribedText":"prescribed_text","feedback":"feedback","quickTip":"quick_tip"}';
+    else raise exception 'Unknown syllabus level';
+  end case;
+
+  select jsonb_object_agg(f.value, item->f.key) into patch
+    from jsonb_each_text(fields) f where item ? f.key;
+
+  foreach field in array array['focus_areas','linked_outcomes','related_topics','prerequisite_knowledge',
+                                'marker_notes','common_student_errors','keywords'] loop
+    if patch ? field and (jsonb_typeof(patch->field) <> 'array' or exists (
+      select from jsonb_array_elements(patch->field) e where jsonb_typeof(e) <> 'string'
+    )) then raise exception 'Invalid list for %', field; end if;
+  end loop;
+  -- The importer fills missing optional text with an empty string. Preserve
+  -- the stored NULL in that case, including on otherwise unchanged prompts.
+  foreach field in array array['scenario','marking_criteria','feedback','quick_tip','prescribed_text'] loop
+    if patch->>field = '' and prior->>field is null then patch := patch - field; end if;
+  end loop;
+  if k='topic' and patch->>'year'='year12' and prior->>'year' is null then
+    patch := patch - 'year';
+  end if;
+  if k = 'prompt' and item ? 'scenarioImage' then
+    image := item->'scenarioImage';
+    if image ? 'storagePath' and image->>'storagePath' is distinct from prior->>'scenario_image_path' then
+      raise exception 'Upload a new scenario image separately before publishing';
+    end if;
+    if image ? 'src' then
+      if image->>'src' !~ '^(https://|/[^/]|courseData/images/)' then raise exception 'Invalid scenario image URL'; end if;
+      patch := patch || jsonb_build_object('scenario_image_src',image->'src');
+    end if;
+    if image ? 'alt' then patch := patch || jsonb_build_object('scenario_image_alt',image->'alt'); end if;
+    -- Legacy images receive a synthetic Date.now() when read by the browser.
+    if image ? 'updatedAt' and (
+      (image ? 'src' and image->>'src' is distinct from prior->>'scenario_image_src')
+      or (image ? 'alt' and image->>'alt' is distinct from prior->>'scenario_image_alt')
+    ) then
+      patch := patch || jsonb_build_object('scenario_image_updated_at',to_timestamp((image->>'updatedAt')::numeric / 1000));
+    end if;
+  end if;
+  return patch;
+end $$;
+revoke all on function public.audit_course_patch(text,jsonb,jsonb) from public, anon, authenticated;
+
+-- Column names and tables come exclusively from the server's mapping above and
+-- the private undo log. Omitted columns retain their defaults or current value.
+create or replace function public.audit_course_write(t text, row_id uuid, patch jsonb, inserting boolean)
+returns jsonb language plpgsql set search_path = pg_catalog as $$
+declare
+  cols text;
+  saved jsonb;
+begin
+  select string_agg(quote_ident(key),',') into cols from jsonb_object_keys(patch) as f(key);
+  if inserting then
+    execute format('insert into public.%1$I (%2$s) select %2$s from jsonb_populate_record(null::public.%1$I,$1)',
+                   t,cols) using patch;
+  else
+    execute format('update public.%1$I set (%2$s) = (select %2$s from jsonb_populate_record(null::public.%1$I,$1))
+                    where id=$2',t,cols) using patch,row_id;
+  end if;
+  -- Read back the actual persisted fields after triggers; array order matters.
+  execute format('select to_jsonb(r) from public.%I r where id=$1',t) into saved using row_id;
+  if saved is null or exists (
+    select from jsonb_each(patch) f where saved->f.key is distinct from f.value
+  ) then raise exception 'Could not verify % after writing. Nothing was committed.', t; end if;
+  return saved;
+end $$;
+revoke all on function public.audit_course_write(text, uuid, jsonb, boolean) from public, anon, authenticated;
+
+create or replace function public.admin_publish_course(
+  p_action text, p_course_id text, p_topics jsonb default null, p_token text default null,
+  p_batch_id uuid default null
+) returns jsonb language plpgsql security definer set search_path = pg_catalog
+set timezone = 'UTC' set lock_timeout = '3s' as $$
+declare
+  course uuid;
+  batch public.audit_publications%rowtype;
+  levels constant text[] := array['topic','subTopic','dotPoint','prompt','sampleAnswer'];
+  tables constant text[] := array['topics','sub_topics','dot_points','prompts','sample_answers'];
+  parents constant text[] := array['course_id','topic_id','sub_topic_id','dot_point_id','prompt_id'];
+  labels constant text[] := array['name','name','description','question','answer'];
+  n record;
+  depth int;
+  app_id text;
+  db_id uuid;
+  parent uuid;
+  seen jsonb := '{}'::jsonb;
+  wording text;
+  wordings jsonb := '{}'::jsonb;
+  matches jsonb;
+  prior jsonb;
+  patch jsonb;
+  saved jsonb;
+  restore jsonb;
+  inserting boolean;
+  reviving boolean;
+  conflict boolean;
+  pos int;
+  fingerprints text[] := '{}';
+  changes jsonb[] := '{}';
+  snapshots jsonb[] := '{}';
+  entry jsonb;
+  token text;
+begin
+  if not public.is_admin() then raise exception 'Admin required' using errcode='42501'; end if;
+  if p_action is null or p_action not in ('preview','publish','history','rollback') then
+    raise exception 'Unknown publication action';
+  end if;
+  -- The library permits multiple authors to have the same legacy ID. Serialize
+  -- writers across lookup and insert, so a concurrent contribution/seed cannot
+  -- slip a duplicate into the gap. Readers continue to see the last commit.
+  if p_action in ('publish','rollback') then
+    lock table public.courses, public.topics, public.sub_topics, public.dot_points,
+               public.prompts, public.sample_answers in share row exclusive mode;
+  end if;
+
+  select id into course from public.courses where coalesce(legacy_id,id::text) = p_course_id
+    and status='approved';
+  if course is null or (select count(*) from public.courses where coalesce(legacy_id,id::text)=p_course_id) <> 1 then
+    raise exception 'An unambiguous approved course is required';
+  end if;
+  if p_action = 'history' then
+    return jsonb_build_object('batches',coalesce((
+      select jsonb_agg(jsonb_build_object('batchId',b.id,'createdAt',b.published_at,
+             'count',jsonb_array_length(b.changes),'changes',b.changes) order by b.published_at desc)
+      from (select id,published_at,pub.changes from public.audit_publications pub
+            where course_id=course and reverted_at is null order by published_at desc limit 20) b
+    ), '[]'::jsonb));
+  end if;
+
+  if p_action = 'rollback' then
+    select * into batch from public.audit_publications
+      where id=p_batch_id and course_id=course and reverted_at is null for update;
+    if not found then raise exception 'Publication is missing or already rolled back'; end if;
+    -- Children first. Never delete a row: prompts may already carry student
+    -- responses, drafts, or attempt history linked to their original UUID.
+    for entry in select value from jsonb_array_elements(batch.undo) with ordinality order by ordinality desc loop
+      depth := (entry->>'depth')::int;
+      db_id := (entry->>'uuid')::uuid;
+      execute format('select to_jsonb(r) from public.%I r where id=$1', tables[depth])
+        into prior using db_id;
+      if prior is null or (prior - 'updated_at') is distinct from entry->'after' then
+        raise exception 'Content has changed since publication. Rollback cancelled.';
+      end if;
+      restore := entry->'restore';
+      if restore->>'status' = 'archived' and depth < 5 then
+        execute format('select exists (select from public.%I where %I=$1 and status <> ''archived'')',
+                       tables[depth+1], parents[depth+1]) into conflict using db_id;
+        if conflict then raise exception 'A later child prevents rollback of this publication'; end if;
+      end if;
+      perform public.audit_course_write(tables[depth],db_id,restore,false);
+    end loop;
+    -- Also invalidate the cache for a sample-only rollback.
+    update public.curriculum_state set rev=rev+1 where id=1;
+    update public.audit_publications set reverted_at=clock_timestamp(),reverted_by=auth.uid() where id=p_batch_id;
+    return jsonb_build_object('batchId',p_batch_id,'verified',true);
+  end if;
+
+  if jsonb_typeof(p_topics) is distinct from 'array' or jsonb_array_length(p_topics)=0 then
+    raise exception 'Supply at least one topic';
+  end if;
+  if p_action = 'publish' and p_token is null then raise exception 'Preview before publishing'; end if;
+  seen := jsonb_build_object(p_course_id,course);
+  -- Traverse in syllabus order. A new parent's UUID exists only in this map
+  -- during preview; the preview token covers stable app IDs and existing rows.
+  for n in
+    with recursive tree(lvl,item,parent_key,total_marks,path) as (
+      select 1,j.value,p_course_id,null::int,array[j.ordinality]
+      from jsonb_array_elements(p_topics) with ordinality j
+      union all
+      select t.lvl+1,j.value,t.item->>'id',
+        case when t.lvl=4 then (t.item->>'totalMarks')::int end, t.path || j.ordinality
+      from tree t cross join lateral jsonb_array_elements(
+        t.item->(array['subTopics','dotPoints','prompts','sampleAnswers'])[t.lvl]
+      ) with ordinality j where t.lvl < 5
+    ) select * from tree order by path
+  loop
+    depth := n.lvl;
+    app_id := n.item->>'id';
+    wording := n.item->>labels[depth];
+    if jsonb_typeof(n.item->'id') is distinct from 'string' or btrim(app_id)='' or seen ? app_id then
+      raise exception 'Missing or duplicate item ID: %', app_id;
+    end if;
+    if jsonb_typeof(n.item->labels[depth]) is distinct from 'string' or btrim(wording)='' then
+      raise exception 'Missing % text for %',levels[depth],app_id;
+    end if;
+    parent := (seen->>n.parent_key)::uuid;
+    execute format('select jsonb_agg(to_jsonb(r)) from public.%I r where coalesce(legacy_id,id::text)=$1',
+                   tables[depth]) into matches using app_id;
+    if jsonb_array_length(matches)>1 then raise exception 'Ambiguous existing ID: %',app_id; end if;
+    prior := matches->0;
+    inserting := prior is null;
+    -- App IDs index a single shared tree, so an insertion cannot reuse a key
+    -- from another level, even if that key belongs to a different course.
+    if inserting and (
+      exists (select from public.courses where coalesce(legacy_id,id::text)=app_id)
+      or exists (select from public.topics where coalesce(legacy_id,id::text)=app_id)
+      or exists (select from public.sub_topics where coalesce(legacy_id,id::text)=app_id)
+      or exists (select from public.dot_points where coalesce(legacy_id,id::text)=app_id)
+      or exists (select from public.prompts where coalesce(legacy_id,id::text)=app_id)
+      or exists (select from public.sample_answers where coalesce(legacy_id,id::text)=app_id)
+    ) then raise exception 'Item ID already used elsewhere: %',app_id; end if;
+    reviving := coalesce(prior->>'status'='archived' and (prior->>'admin_published')::boolean
+                         and prior->>'created_by' is null, false);
+    if not inserting and (
+      (prior->>parents[depth])::uuid is distinct from parent
+      or (prior->>'status'<>'approved' and not reviving)
+      or (prior->>'created_by' is not null and not exists (
+        select from public.profiles where id=(prior->>'created_by')::uuid and role='admin'
+      ))
+    ) then raise exception 'Wrong parent, private or non-admin content: %', app_id; end if;
+
+    db_id := coalesce((prior->>'id')::uuid,gen_random_uuid());
+    seen := seen || jsonb_build_object(app_id,db_id);
+    fingerprints := array_append(fingerprints, encode(sha256(convert_to(coalesce(prior::text,''),'UTF8')),'hex'));
+    patch := public.audit_course_patch(levels[depth],n.item,prior);
+    if depth=5 and (n.item->>'mark')::int > n.total_marks then
+      raise exception 'Sample mark exceeds total marks';
+    end if;
+    if not inserting and not reviving and not exists (
+      select from jsonb_each(patch) f where prior->f.key is distinct from f.value
+    ) then continue; end if;
+    if depth >= 4 and (inserting or reviving or prior->>labels[depth] is distinct from wording) then
+      wording := lower(btrim(wording));
+      execute format('select exists(select from public.%I where %I=$1 and id<>$2
+                       and status<>''archived'' and lower(btrim(%I))=$3)',
+                     tables[depth],parents[depth],labels[depth])
+        into conflict using parent,db_id,wording;
+      wording := parent::text || ':' || wording;
+      if conflict or wordings ? wording then raise exception 'Duplicate % wording: %', levels[depth],app_id; end if;
+      wordings := wordings || jsonb_build_object(wording,true);
+    end if;
+    changes := array_append(changes,jsonb_build_object('id',app_id,'kind',levels[depth],
+      'label',left(n.item->>labels[depth],160),'action',case when inserting or reviving then 'insert' else 'update' end));
+
+    if p_action='publish' then
+      patch := patch || '{"status":"approved","admin_published":true}'::jsonb;
+      if inserting then
+        patch := patch || jsonb_build_object('id',db_id,'legacy_id',app_id,parents[depth],parent);
+        if depth<=3 then
+          execute format('select coalesce(max(position),-1)+1 from public.%I where %I=$1',
+                         tables[depth],parents[depth]) into pos using parent;
+          patch := patch || jsonb_build_object('position',pos);
+        end if;
+        restore := '{"status":"archived"}';
+      else
+        select jsonb_object_agg(key,prior->key) into restore from jsonb_object_keys(patch) f(key);
+      end if;
+      saved := public.audit_course_write(tables[depth],db_id,patch,inserting);
+      snapshots := array_append(snapshots,jsonb_build_object('depth',depth,'uuid',db_id,
+                                'restore',restore,'after',saved - 'updated_at'));
+    end if;
+  end loop;
+  token := encode(sha256(convert_to(jsonb_build_array(course,p_topics,fingerprints)::text,'UTF8')),'hex');
+  if p_action='preview' then
+    return jsonb_build_object('token',token,'changes',changes,'verified',false);
+  end if;
+  -- Any failure, including a stale preview, aborts this entire transaction.
+  if token is distinct from p_token then raise exception 'Stale preview. Preview these changes again.'; end if;
+  if cardinality(changes)=0 then raise exception 'No changes to publish'; end if;
+  -- Samples alone do not fire the ordinary curriculum revision trigger.
+  update public.curriculum_state set rev=rev+1 where id=1;
+  insert into public.audit_publications(course_id,published_by,changes,undo)
+    values(course,auth.uid(),to_jsonb(changes),to_jsonb(snapshots)) returning id into batch.id;
+  return jsonb_build_object('token',token,'changes',changes,'batchId',batch.id,'verified',true);
+end $$;
+
+revoke all on function public.admin_publish_course(text,text,jsonb,text,uuid) from public, anon;
+grant execute on function public.admin_publish_course(text,text,jsonb,text,uuid) to authenticated;

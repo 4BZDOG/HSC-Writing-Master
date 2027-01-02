@@ -4,7 +4,7 @@ import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { useImmer } from 'use-immer';
 import ContentAuditModal from '../../components/admin/ContentAuditModal';
 import type { Course, Prompt } from '../../types';
-import { moreItem } from './support/auditStudio';
+import { moreItem, uploadStudioFile } from './support/auditStudio';
 
 const question = (id: string, text: string): Prompt => ({
   id,
@@ -112,8 +112,7 @@ it('round-trips selected rows across topics, editing in place and filling a gap 
 
   fireEvent.click(moreItem('Import JSON…'));
   const file = new File([JSON.stringify(payload)], 'review.json', { type: 'application/json' });
-  fireEvent.change(document.querySelector('input[type="file"]')!, { target: { files: [file] } });
-  const confirm = await screen.findByRole('button', { name: /merge 2 topics/i });
+  const confirm = await uploadStudioFile(file, /merge 2 topics/i);
   expect(current()).toEqual([course]);
   fireEvent.click(confirm);
 
@@ -153,8 +152,7 @@ it('exports distinct gap sets and imports practice without replacing hidden pape
   partial[0].topics[0].subTopics[0].dotPoints[0].prompts.push(added);
   fireEvent.click(moreItem('Import JSON…'));
   const file = new File([JSON.stringify(partial)], 'gaps.json', { type: 'application/json' });
-  fireEvent.change(document.querySelector('input[type="file"]')!, { target: { files: [file] } });
-  fireEvent.click(await screen.findByRole('button', { name: /merge 1 topic/i }));
+  fireEvent.click(await uploadStudioFile(file, /merge 1 topic/i));
   expect(current()[0].topics[1].subTopics[0].dotPoints[0].prompts).toMatchObject([
     paper,
     { question: added.question },

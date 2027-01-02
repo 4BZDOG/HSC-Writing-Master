@@ -69,6 +69,7 @@ interface SubTopicRow {
 interface DotPointRow {
   id: string;
   sub_topic_id: string;
+  focus_areas?: string[] | null;
   legacy_id: string | null;
   description: string;
   position: number;
@@ -238,6 +239,7 @@ export const assembleCourses = (rows: CurriculumRows, deferSamples = false): Cou
   const buildDotPoint = (row: DotPointRow): DotPoint => ({
     id: appId(row),
     description: row.description,
+    ...(row.focus_areas ? { focusAreas: row.focus_areas } : {}),
     // The prompts table has no position column; sort by id for a stable order.
     prompts: dedupeById(
       (promptsByDot.get(row.id) ?? [])
@@ -438,7 +440,8 @@ export const fetchRemoteCourses = async (deferSamples = false): Promise<Course[]
   };
 
   /**
-   * A table read with its `year`, on a database that may not have one yet.
+   * Read year and focus areas on deployments that support them. Structural rows
+   * use the same visibility filter as prompts so archived rows stay out of the tree.
    *
    * `year` arrived with the Year 11 / Year 12 split (supabase/schema.sql §22 for
    * topics, §23 for outcomes). Naming a column PostgREST does not know about
@@ -448,15 +451,21 @@ export const fetchRemoteCourses = async (deferSamples = false): Promise<Course[]
    * without it. Same fallback shape as `fetchMyClasses` uses for its own newer
    * RPC.
    */
-  const withYear = <T>(table: string, columns: string, label: string): Promise<T[]> =>
+  const withOptionalColumn = <T>(table: string, columns: string, extra: string): Promise<T[]> =>
     fetchAllRows<T>(
-      () => client.from(table).select(`${columns}, year`),
+      () =>
+        table === 'course_outcomes'
+          ? client.from(table).select(`${columns}, ${extra}`)
+          : visible(table, `${columns}, ${extra}`),
       label,
       PAGE_SIZE,
       CURRICULUM_READ_CONCURRENCY
     ).catch(() =>
       fetchAllRows<T>(
-        () => client.from(table).select(columns),
+        () =>
+          table === 'course_outcomes'
+            ? client.from(table).select(columns)
+            : visible(table, columns),
         label,
         PAGE_SIZE,
         CURRICULUM_READ_CONCURRENCY
@@ -471,20 +480,24 @@ export const fetchRemoteCourses = async (deferSamples = false): Promise<Course[]
   const [courses, outcomes, topics, subTopics, dotPoints, prompts, sampleAnswers, withheld] =
     await Promise.all([
       pageRead<CourseRow>(() => visible('courses', 'id, legacy_id, name, subject, status'), label),
-      withYear<OutcomeRow>('course_outcomes', 'course_id, code, description, position', label),
-      withYear<TopicRow>(
+      withOptionalColumn<OutcomeRow>(
+        'course_outcomes',
+        'course_id, code, description, position',
+        'year'
+      ),
+      withOptionalColumn<TopicRow>(
         'topics',
         'id, course_id, legacy_id, name, position, band_descriptors',
-        label
+        'year'
       ),
       pageRead<SubTopicRow>(
-        () => client.from('sub_topics').select('id, topic_id, legacy_id, name, position'),
+        () => visible('sub_topics', 'id, topic_id, legacy_id, name, position'),
         label
       ),
-      pageRead<DotPointRow>(
-        () =>
-          client.from('dot_points').select('id, sub_topic_id, legacy_id, description, position'),
-        label
+      withOptionalColumn<DotPointRow>(
+        'dot_points',
+        'id, sub_topic_id, legacy_id, description, position',
+        'focus_areas'
       ),
       pageRead<PromptRow>(() => visible('prompts', '*'), label),
       deferSamples
