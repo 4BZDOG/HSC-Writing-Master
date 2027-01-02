@@ -1,0 +1,82 @@
+name: Back up Studio publications to Git
+
+on:
+  workflow_dispatch:
+    inputs:
+      course_file:
+        description: Exact course filename from the manifest (blank for all)
+        required: false
+        type: string
+      dry_run:
+        description: Check and report changes without creating a branch
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: supabase-live
+  cancel-in-progress: false
+
+jobs:
+  backup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --legacy-peer-deps --ignore-scripts
+      - name: Read approved Studio changes in one database snapshot
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          set -euo pipefail
+          test -n "$SUPABASE_DB_URL" || { echo "::error::Missing SUPABASE_DB_URL"; exit 1; }
+          umask 077
+          psql "$SUPABASE_DB_URL" -XqAt -v ON_ERROR_STOP=1 -f supabase/backupPublications.sql > "$RUNNER_TEMP/published.json"
+      - name: Merge by permanent ID
+        id: merge
+        env:
+          COURSE_FILE: ${{ inputs.course_file }}
+        run: |
+          set -euo pipefail
+          node supabase/backupPublications.mjs < "$RUNNER_TEMP/published.json"
+          if ! git diff --quiet -- public/courseData; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Validate shipped content
+        if: steps.merge.outputs.changed == 'true'
+        run: |
+          npm run content:canonicalise
+          npm run content:check
+          npx vitest run tests/unit/shippedUniqueIds.test.ts tests/unit/seedSampleBands.test.ts tests/unit/seedAnswerBandAndGuides.test.ts tests/unit/shippedSyllabusTerms.test.ts
+          git diff --check
+          git diff --stat >> "$GITHUB_STEP_SUMMARY"
+      - name: Open review branch and pull request
+        if: steps.merge.outputs.changed == 'true' && !inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch="studio-backup/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
+          git add -u -- public/courseData utils/storageUtils.ts
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Back up published Studio edits'
+          gh auth setup-git
+          git push origin "HEAD:refs/heads/$branch"
+          link="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
+          echo "[Review backup branch]($link)" >> "$GITHUB_STEP_SUMMARY"
+          if url=$(gh pr create --head "$branch" --base main --title 'Back up published Studio edits' \
+            --body "Review the approved Studio changes and check the [backup report]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID) for exclusions and rollbacks. The database was read only. Run Build & Test on this branch if checks do not start automatically."); then
+            echo "[Review pull request]($url)" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::warning::Branch saved. Open the comparison link in the summary to create the PR manually."
+          fi

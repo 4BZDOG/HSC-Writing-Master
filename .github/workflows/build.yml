@@ -295,6 +295,7 @@ jobs:
           psql -v ON_ERROR_STOP=1 -f supabase/tests/no_account_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/past_hsc_tests.sql
           psql -v ON_ERROR_STOP=1 -f supabase/tests/admin_publish_tests.sql
+          psql -v ON_ERROR_STOP=1 -f supabase/tests/backup_publications_tests.sql
 
   # The E2E suite used to be ONE job: every browser, one after another, on one
   # runner, two tests at a time — about twenty minutes on a pull request and

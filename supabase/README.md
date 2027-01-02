@@ -257,6 +257,35 @@ Publishing updates Supabase only. It does not rewrite the JSON files in Git.
 The seed script skips Studio-protected rows and keeps their database IDs when
 attaching children. Resolve any ambiguous existing IDs before trying again.
 
+### Back up published Studio edits to Git
+
+Open **Publishing history → Back up publications to GitHub** or go to
+[Back up Studio publications to Git](https://github.com/4BZDOG/HSC-Writing-Master/actions/workflows/backup-publications.yml).
+A repository collaborator with Actions access can choose **Run workflow** on
+`main`. Leave the filename blank for all courses, or enter an exact manifest
+filename such as `HSCAncientHistory.json`. Select **Dry run** to validate
+without saving a branch.
+
+The workflow uses the existing `SUPABASE_DB_URL` secret in a read-only SQL
+transaction. It copies current approved Studio publications by ID into the
+tracked course files. It preserves omitted material, including any paper
+questions already in Git. It excludes student work, official exemplars,
+hidden paper questions, moderation history and unpublished rows from the
+snapshot. Images must already exist under `public/courseData/images`. Missing
+ancestors, colliding IDs or non-portable images stop the backup.
+
+When content changes, the workflow updates the cache version, validates the
+course files and pushes a new review branch. Check the run summary for its
+pull request or, if automatic PR creation is disabled, the comparison link.
+Run **Build & Test** on the branch if GitHub suppresses checks on a bot-created
+PR. Review the diff before merging. A rerun against identical files creates
+no new branch. Merge or close outstanding backup PRs before repeating a run.
+
+The workflow never deletes Git items automatically. A rollback in Supabase
+may need a corresponding revert in Git if the original publication was
+already merged. The summary flags rolled-back items for review. This backs
+up curriculum edits only. Database backups are still needed for full recovery.
+
 ### 5. Growing the example bank over time
 
 The seed pipeline is the curated, version-controlled half of "grow the project

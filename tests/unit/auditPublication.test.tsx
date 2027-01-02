@@ -162,7 +162,11 @@ it.each([true, false])(
     else vi.mocked(publishing.prepareRollbackRefresh).mockRejectedValue(new Error('Offline'));
     const { current, toast } = openStudio();
     fireEvent.click(moreItem('Publishing history'));
-    fireEvent.click(await screen.findByRole('button', { name: 'Review rollback' }));
+    const review = await screen.findByRole('button', { name: 'Review rollback' });
+    expect(
+      screen.getByRole('link', { name: /back up publications/i }).getAttribute('href')
+    ).toMatch(/backup-publications.yml$/);
+    fireEvent.click(review);
     expect(publishing.publicationHistory).toHaveBeenCalledWith('c');
     expect(publishing.rollbackPublication).not.toHaveBeenCalled();
     fireEvent.click(screen.getByRole('button', { name: 'Confirm rollback' }));
