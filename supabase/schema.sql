@@ -6890,6 +6890,12 @@ begin
 end $$;
 revoke all on function public.audit_course_write(text, uuid, jsonb, boolean) from public, anon, authenticated;
 
+-- Question edits already carry a version. Record the equivalent version for exemplars.
+alter table public.sample_answers add column if not exists updated_at timestamptz not null default now();
+drop trigger if exists trg_sample_answers_updated on public.sample_answers;
+create trigger trg_sample_answers_updated before update on public.sample_answers
+for each row execute function public.set_updated_at();
+
 create or replace function public.admin_publish_course(
   p_action text, p_course_id text, p_topics jsonb default null, p_token text default null,
   p_batch_id uuid default null
@@ -6922,6 +6928,10 @@ declare
   fingerprints text[] := '{}';
   changes jsonb[] := '{}';
   field_changes jsonb;
+  baseline_conflicts jsonb[] := '{}';
+  baseline_version text;
+  saved_versions jsonb := '{}'::jsonb;
+  baseline_reason text;
   snapshots jsonb[] := '{}';
   entry jsonb;
   token text;
@@ -7038,6 +7048,23 @@ begin
     seen := seen || jsonb_build_object(app_id,db_id);
     fingerprints := array_append(fingerprints, encode(sha256(convert_to(coalesce(prior::text,''),'UTF8')),'hex'));
     patch := public.audit_course_patch(levels[depth],n.item,prior);
+    -- Check versions only for exported questions and samples in this payload.
+    -- A null baseline on an existing row means its original version is unknown.
+    if p_action = 'preview' and depth >= 4 and n.item ? 'studioBaseline' then
+      baseline_version := n.item->>'studioBaseline';
+      baseline_reason := case
+        when baseline_version is null and prior is not null then 'unverified'
+        when baseline_version is not null and
+          (baseline_version::timestamptz is distinct from (prior->>'updated_at')::timestamptz)
+          then 'changed'
+        else null
+      end;
+      if baseline_reason is not null then
+        baseline_conflicts := array_append(baseline_conflicts, jsonb_build_object(
+          'id',app_id,'label',left(wording,160),'kind',levels[depth],'reason',baseline_reason
+        ));
+      end if;
+    end if;
     if depth=5 and (n.item->>'mark')::int > n.total_marks then
       raise exception 'Sample mark exceeds total marks';
     end if;
@@ -7079,13 +7106,17 @@ begin
         select jsonb_object_agg(key,prior->key) into restore from jsonb_object_keys(patch) f(key);
       end if;
       saved := public.audit_course_write(tables[depth],db_id,patch,inserting);
+      if depth >= 4 then
+        saved_versions := saved_versions || jsonb_build_object(app_id, saved->'updated_at');
+      end if;
       snapshots := array_append(snapshots,jsonb_build_object('depth',depth,'uuid',db_id,
                                 'restore',restore,'after',saved - 'updated_at'));
     end if;
   end loop;
   token := encode(sha256(convert_to(jsonb_build_array(course,p_topics,fingerprints)::text,'UTF8')),'hex');
   if p_action='preview' then
-    return jsonb_build_object('token',token,'changes',changes,'revision',public.curriculum_revision(),'verified',false);
+    return jsonb_build_object('token',token,'changes',changes,'revision',public.curriculum_revision(),
+      'baselineConflicts',baseline_conflicts,'verified',false);
   end if;
   -- Any failure, including a stale preview, aborts this entire transaction.
   if token is distinct from p_token then raise exception 'Stale preview. Preview these changes again.'; end if;
@@ -7094,7 +7125,7 @@ begin
   update public.curriculum_state set rev=rev+1 where id=1;
   insert into public.audit_publications(course_id,published_by,changes,undo)
     values(course,auth.uid(),to_jsonb(changes),to_jsonb(snapshots)) returning id into batch.id;
-  return jsonb_build_object('token',token,'changes',changes,'batchId',batch.id,'verified',true);
+  return jsonb_build_object('token',token,'changes',changes,'batchId',batch.id,'verified',true,'rowVersions',saved_versions);
 end $$;
 
 revoke all on function public.admin_publish_course(text,text,jsonb,text,uuid) from public, anon;

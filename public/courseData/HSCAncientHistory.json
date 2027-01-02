@@ -62944,6 +62944,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-1-2-practice",
+                    "question": "Explain why the attack on Sardis widened a conflict that had begun in Ionia.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains how the attack on a Persian administrative centre and the participation of mainland Greek forces widened the conflict, using specific evidence\n3 marks: Explains how one of these factors widened the conflict and identifies the other\n2 marks: Describes aspects of the attack or mainland support with a limited link to the wider conflict\n1 mark: Identifies a relevant person, place or event",
+                    "keywords": [
+                      "satrapy",
+                      "Ionian Revolt",
+                      "imperialism",
+                      "Sardis",
+                      "Darius I",
+                      "Athens",
+                      "Eretria"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Use Herodotus, Histories 5.97–103, for mainland support and the expedition to Sardis. The citadel held and the attackers withdrew.",
+                      "Herodotus frames the ships as consequential and narrates Darius remembering Athens at 5.105. Credit an explanation grounded in changed imperial interests without relying on the anecdote as proof of motive."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the raid as a successful conquest of Sardis, or putting the Battle of Marathon before the revolt."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-1-2-practice-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Ionian Revolt challenged Persian rule in the cities of Asia Minor. Athens and Eretria widened it by sending ships to help. The allied force marched on Sardis, a centre of Persian administration. Much of the lower city burned, although the citadel held. The operation therefore took the revolt beyond resistance in the Ionian cities and drew mainland forces into an attack on imperial territory. Darius now had a reason to consider the outside supporters as well as the rebels when reasserting Persian control.",
+                        "feedback": "Explains both the geographical and political widening of the conflict.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-1-2-practice-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Athens and Eretria helped the Ionians attack Sardis, and the lower city caught fire. This meant people outside Ionia got involved.",
+                        "feedback": "Identifies mainland participation and the fire. Explain why Sardis mattered to Persian control.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-1-2-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Sardis was attacked during the Ionian Revolt.",
+                        "feedback": "Identifies the event. Add the mainland participants and a consequence.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -63022,6 +63076,59 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-1-practice",
+                    "question": "Explain how Miltiades helped turn disagreement among the Athenian commanders at Marathon into a decision to fight.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains Miltiades’ intervention, Callimachus’ role and how their decision overcame the division over fighting\n3 marks: Explains the intervention and decision with some specific detail\n2 marks: Describes the disagreement or identifies Callimachus with little explanation of the decision\n1 mark: Identifies a relevant feature of the Athenian command",
+                    "keywords": [
+                      "Marathon",
+                      "Miltiades",
+                      "Callimachus",
+                      "polemarch",
+                      "strategoi",
+                      "Plataea"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Herodotus, Histories 6.109–110, is the basis for the divided generals and Miltiades’ appeal to Callimachus.",
+                      "Credit students who distinguish the decision to fight from the subsequent timing and tactics. Herodotus presents speeches whose exact wording is uncertain."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating Miltiades as a sole commander who could order the army to attack without consultation."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-1-practice-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The Athenian generals were divided over whether to engage the Persian landing force. In Herodotus’ account Miltiades appealed to Callimachus, the polemarch, who held a vote alongside them. He argued that delay risked division within Athens and submission to Persia. Callimachus voted with the generals who favoured fighting, breaking the deadlock. Miltiades helped secure agreement by winning the institutional support he needed to act.",
+                        "feedback": "Gives the opposing positions, Miltiades’ argument, and how the vote resolved the dispute.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-1-practice-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Some commanders wanted to wait. Miltiades spoke to Callimachus because he wanted the Athenians to fight the Persians.",
+                        "feedback": "Identifies the disagreement and the appeal. Explain Callimachus’ power to break the deadlock.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-1-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Miltiades was one of the Athenian commanders.",
+                        "feedback": "Identifies his position. Connect it to the divided vote.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63093,6 +63200,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-2-practice",
+                    "question": "Compare the problems addressed by the Athenian fleet programme and Xerxes’ preparations at the Hellespont before the invasion of 480 BCE.",
+                    "verb": "COMPARE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Compares both preparations explicitly, explaining the different problems each addressed and a significant similarity in the use of resources\n5 marks: Explains both preparations and the different problems they solved, with some direct comparison but limited detail on the similar use of resources\n4 marks: Gives a relevant comparison with specific detail on both preparations or a developed explanation of one\n3 marks: Identifies specific features of both preparations and states one relevant difference in their immediate purposes\n2 marks: Identifies a relevant feature of each preparation with limited comparison\n1 mark: Identifies one relevant interwar preparation",
+                    "keywords": [
+                      "Laurion",
+                      "trireme",
+                      "Themistocles",
+                      "Aegina",
+                      "Hellespont",
+                      "pontoon bridge",
+                      "Xerxes"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Herodotus, Histories 7.144, links the ships to the war with Aegina. Avoid treating the construction decision as simply a response to Xerxes.",
+                      "Herodotus, Histories 7.33–36 and 7.55–56, describes the Hellespont bridging and the passage into Europe. Compare a naval capability with a crossing for an invading army."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the Athenian triremes were built to destroy the Hellespont bridge, or confusing the bridge with the Athos canal."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-2-practice-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Both states committed resources in advance to overcome problems involving the sea. In Athens, Themistocles persuaded the citizens to use revenue from Laurion silver to build triremes. The immediate problem in Herodotus’ account was Aegina’s naval strength. The ships gave Athens military capacity it could subsequently use against Xerxes. Xerxes faced a geographical bottleneck. Pontoon bridges across the Hellespont allowed his army and its baggage to pass from Asia into Europe on a planned route. The silver programme created a mobile fighting fleet for conflict at sea, while the bridges made possible the movement of a land army during an offensive. In each case collective resources were spent on a capability that individual contingents could not easily provide at short notice.",
+                        "feedback": "Sustains comparison, explains purpose in each case and recognises the earlier conflict with Aegina.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-2-practice-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Themistocles used silver from Laurion to build warships. Xerxes made a bridge across the Hellespont so his army could cross into Europe. One built ships to fight at sea and the other used ships to help an army cross.",
+                        "feedback": "Makes a relevant comparison. Develop the immediate Aeginetan context and the larger logistical purpose of the bridge.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-2-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Xerxes had a bridge built across the Hellespont.",
+                        "feedback": "Identifies the bridge. Compare its purpose with that of the Athenian fleet programme.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63289,6 +63450,59 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-3-practice",
+                    "question": "Explain why news from Thermopylae changed the position of the allied fleet at Artemisium.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the connection between the original positions and how the fall of the land pass prompted withdrawal of the fleet\n3 marks: Explains the withdrawal with some account of the connection to the land defence\n2 marks: Describes the fall of the pass or the withdrawal with limited explanation of their relationship\n1 mark: Identifies a relevant location or event",
+                    "keywords": [
+                      "Thermopylae",
+                      "Artemisium",
+                      "Euboea",
+                      "straits",
+                      "Persian fleet",
+                      "Salamis"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Herodotus, Histories 8.15–23, sets the withdrawal in the context of naval losses and news that Thermopylae had fallen.",
+                      "Artemisium was off northern Euboea. Explain the strategic link with defence against an advance into central Greece rather than implying the fleet could physically block the land pass."
+                    ],
+                    "commonStudentErrors": [
+                      "Attributing the withdrawal to the outcome of Salamis, which was later."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-3-practice-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The fleet at Artemisium guarded waters off northern Euboea while the land force tried to hold the Persian army at Thermopylae. The positions addressed different routes in the same defence. Once news came that Thermopylae had fallen, the Persian army could advance south and there was no longer a northern land position for the fleet to support. The allied fleet had suffered damage in the fighting and withdrew rather than maintaining a forward position whose strategic purpose had changed.",
+                        "feedback": "Connects the two positions, the changed land situation and the fleet’s response.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-3-practice-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The Persians got through Thermopylae. When the Greeks at Artemisium heard, their ships withdrew.",
+                        "feedback": "Gives the sequence. Explain why the fleet had been stationed there in the first place.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-3-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Artemisium was a naval battle.",
+                        "feedback": "Identifies a relevant feature. Add what the fleet did after news from Thermopylae.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63357,6 +63571,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-4-practice",
+                    "question": "Compare the ways Eurybiades and Pausanias exercised Spartan leadership in allied operations against Persia.",
+                    "verb": "COMPARE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Compares the commanders’ contributions with specific evidence, explaining how fleet and land command posed different problems for allied leadership\n5 marks: Compares the two commanders with accurate evidence and explains at least one distinct problem of allied leadership\n4 marks: Describes both leaders with evidence and makes a relevant comparison or develops one commander’s contribution\n3 marks: Identifies each commander’s role and makes a general comparison about their authority over other states\n2 marks: Identifies both leaders’ roles or gives limited detail on one\n1 mark: Identifies a relevant commander or battle",
+                    "keywords": [
+                      "Eurybiades",
+                      "Pausanias",
+                      "Sparta",
+                      "Salamis",
+                      "Plataea",
+                      "coalition",
+                      "regent"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Herodotus, Histories 8.2–3 and 8.56–64, discusses allied fleet command and debate about where to fight.",
+                      "Herodotus, Histories 9.10–11 and 9.50–63, treats Pausanias’ command and the movements before battle. Credit awareness that he was a Spartan regent, not the king."
+                    ],
+                    "commonStudentErrors": [
+                      "Assigning Pausanias command at Salamis or describing Eurybiades as commander of the Athenian fleet alone."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-4-practice-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Both Spartans exercised authority over allies whose contingents retained their own commanders and interests. Eurybiades commanded the allied fleet although Athens supplied more ships than Sparta. At Salamis he had to manage disagreement over whether to fight in the strait or pull back towards the Isthmus. He ultimately kept the force at Salamis after debate in which Themistocles pressed the case for doing so. Pausanias led the allied land army at Plataea. Shortages of water and disruption of supply forced the Greeks to plan a change of position. The movement broke up part of the formation, and Pausanias led the Spartan and Tegean force that resisted the Persian attack. Eurybiades’ contribution was most visible in keeping a contested naval decision collective. Pausanias had to cope with the immediate demands of moving and fighting a coalition army whose units had become separated.",
+                        "feedback": "Compares authority, constraints and effects through specific examples from both operations.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-4-practice-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Eurybiades was in charge of the Greek ships at Salamis and had to listen to other commanders. Pausanias led the Greek army at Plataea and fought the Persians after problems with the Greek position. Both were Spartans leading troops from other states.",
+                        "feedback": "Identifies the common feature of allied command. Explain the different decisions each faced.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-4-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Pausanias was the Greek commander at Plataea.",
+                        "feedback": "Identifies one role. Compare how he led with how Eurybiades led.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63424,6 +63692,59 @@
                     "hscQuestionNumber": "27(a)",
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC"
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-5-practice",
+                    "question": "Assess how far the Persian losses at Plataea can be explained by the battle moving away from conditions favourable to cavalry.",
+                    "verb": "ASSESS",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a supported judgement about the cavalry explanation, weighing it against at least one other factor in the Persian defeat\n5 marks: Makes a supported judgement on why cavalry mattered less and explains an additional cause, with some uneven weighing of their importance\n4 marks: Explains the cavalry factor and identifies another relevant factor with some judgement\n3 marks: Explains one change in fighting conditions and identifies a second cause of the defeat\n2 marks: Describes a feature of the battle with limited explanation of the defeat\n1 mark: Identifies a relevant fact about the battle",
+                    "keywords": [
+                      "Plataea",
+                      "cavalry",
+                      "hoplites",
+                      "Mardonius",
+                      "Spartans",
+                      "Tegeans"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-03"
+                    ],
+                    "markerNotes": [
+                      "Herodotus, Histories 9.49–63, reports cavalry pressure on the Greeks’ water and supply, allied withdrawal, and the Persian advance.",
+                      "Do not claim cavalry disappeared completely. Credit links between timing, close fighting, equipment and Mardonius’ death. The ancient account is richer on sequence than on how to rank causes."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming that cavalry was useless throughout the action, or treating the Greek withdrawal as a perfectly executed trap."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-5-practice-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "The change in how the armies fought mattered substantially, because Persian cavalry had put pressure on Greek supplies and fouled the spring they used for water. This made staying in position difficult for the Greeks. The disrupted allied withdrawal seemed to offer Mardonius an opportunity, but pressing the pursuit turned the contest into close fighting against the Spartans and Tegeans. Persian cavalry had been effective when it could harass and manoeuvre. Infantry equipment and formation became more important once the Persian infantry had to meet armoured hoplites at close quarters. Herodotus also makes the death of Mardonius a turning point that helped turn defeat into flight. The changing conditions removed an earlier Persian advantage, but the decision to press the attack and the outcome of the infantry fight were more immediate reasons for the losses.",
+                        "feedback": "Weighs the diminishing advantage of cavalry against pursuit, infantry fighting and the loss of command.",
+                        "band": 5
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-5-practice-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Persian cavalry had made it hard for the Greeks to get water. Then there was close fighting, where Greek hoplites had strong armour. Mardonius died and the Persians lost.",
+                        "feedback": "Explains the change of conditions and gives another cause. Rank the causes and connect them to the attack.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-5-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The Persians used cavalry at Plataea.",
+                        "feedback": "Identifies the relevant force. Explain when its advantage mattered and when it declined.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63492,6 +63813,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-6-practice",
+                    "question": "Explain why the transfer of allied naval leadership after the Persian invasions changed the relationship between Athens and Sparta.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains both the circumstances of the leadership transfer and its effect on the balance of influence between the two allies\n3 marks: Explains the transfer or its effect with some relevant detail on the other\n2 marks: Describes a change of leadership with little explanation of its effect on relations\n1 mark: Identifies a relevant state, commander or alliance",
+                    "keywords": [
+                      "hegemony",
+                      "Pausanias",
+                      "Byzantium",
+                      "Ionian Greeks",
+                      "Delian League",
+                      "Athens",
+                      "Sparta"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01",
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Thucydides 1.94–96 distinguishes the allies’ complaints about Pausanias, acceptance of Athenian leadership and Spartan withdrawal from the overseas command.",
+                      "Credit a change from common command to more distinct spheres of influence. Avoid treating later war between Athens and Sparta as immediate or inevitable."
+                    ],
+                    "commonStudentErrors": [
+                      "Dating the formation of the Delian League before the Persian Wars ended, or saying Sparta joined it."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-6-practice-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "During the invasions, Athens had contributed substantial naval strength to an alliance still led by Sparta. After the campaign at Byzantium, allied complaints about the Spartan commander Pausanias helped turn the maritime allies towards Athens. Sparta did not maintain the overseas command, and Athens organised the new alliance centred on Delos. Athens therefore gained a continuing source of influence in the Aegean that did not depend on Spartan command. The two states could still cooperate, but they no longer led a single effort on the same terms.",
+                        "feedback": "Explains both the circumstances of the transfer and the new political balance.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-6-practice-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The allies complained about Pausanias and Athens became the leader of the Delian League. Sparta did not lead the new alliance.",
+                        "feedback": "Identifies the transfer. Explain how separate leadership changed the balance between Athens and Sparta.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-2-6-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Athens led the Delian League.",
+                        "feedback": "Identifies the new leader. Explain what changed after the wars.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -63568,6 +63943,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-1-practice",
+                    "question": "Explain how the Delian League’s system of contributions made a campaign such as Eurymedon possible.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the roles of ships, payments and their administration, linking them to the ability to maintain a campaign away from member cities\n3 marks: Explains how one type of contribution enabled campaigning and identifies the other\n2 marks: Describes the contribution system with a limited link to military activity\n1 mark: Identifies a relevant feature of the League",
+                    "keywords": [
+                      "Delian League",
+                      "Delos",
+                      "tribute",
+                      "phoros",
+                      "hellenotamiai",
+                      "Eurymedon",
+                      "Cimon"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Thucydides 1.96 outlines the original assessments, treasurers and Delian treasury. Thucydides 1.100 is a brief account of the Eurymedon victory.",
+                      "Do not require exact dates or any reconstruction of the fleet totals. Explain how collective financing and ships maintained a force for offensive operations against Persia."
+                    ],
+                    "commonStudentErrors": [
+                      "Treating the early League as a voluntary collection for one battle, or assuming all cities paid cash from the start."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-1-practice-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "The League assessed members for ships or payments, and Athenian treasurers administered the receipts at Delos. Ship contributors gave the alliance hulls and crews, while the pooled money helped sustain forces beyond the limits of any one city’s campaign. Athens could lead these combined resources on operations away from the member cities. At Eurymedon Cimon’s allied force could engage Persian forces by sea and on land, showing what regular cooperation made possible on the Anatolian coast.",
+                        "feedback": "Links regular assessment and combined resources to an operation against Persia.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-1-practice-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "The members gave ships or paid money. The treasury was at Delos, and the League fought Persia at Eurymedon.",
+                        "feedback": "Identifies the system and an operation. Explain how both kinds of contribution enabled campaigning.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-1-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "The League kept its treasury on Delos.",
+                        "feedback": "Identifies the administrative centre. Explain what its resources made possible.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63636,6 +64065,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-2-practice",
+                    "question": "Compare the way Aristides helped organise the Delian League with the way Cimon put its resources to use.",
+                    "verb": "COMPARE",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Makes a clear comparison between the leaders’ roles using specific evidence and explains how their contributions complemented one another\n3 marks: Compares both roles with relevant detail and some explanation of their effects\n2 marks: Identifies both roles or describes one with little comparison\n1 mark: Identifies a relevant role or leader",
+                    "keywords": [
+                      "Aristides",
+                      "Cimon",
+                      "tribute",
+                      "assessment",
+                      "Delian League",
+                      "Eion",
+                      "Eurymedon"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-03",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Thucydides 1.96 describes the initial assessments without naming Aristides. Plutarch, Aristides 24, explicitly credits him, writing centuries later.",
+                      "Thucydides 1.98 and 1.100 associates Cimon with League operations. Credit either Eion or Eurymedon, or another specific and supportable example."
+                    ],
+                    "commonStudentErrors": [
+                      "Interchanging the two roles or implying Aristides was the commander at Eurymedon."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-2-practice-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "Aristides’ contribution was administrative and diplomatic. Plutarch associates him with assessing the original payments of allies, which gave the League a regular basis for raising resources. Cimon used allied resources in the field. For example, he commanded the expedition against Persian-held Eion on the Strymon. Aristides helped establish how members would contribute, while Cimon gave those arrangements military effect by directing operations against Persian positions.",
+                        "feedback": "Explains both roles through specific examples and relates organisation to military operations.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-2-practice-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Aristides worked out tribute and Cimon led battles. Cimon fought against the Persians.",
+                        "feedback": "Identifies both roles. Develop an example showing how each contributed to the League.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-2-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Aristides helped assess the tribute.",
+                        "feedback": "Identifies one contribution. Add Cimon’s role and compare the two.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63889,6 +64372,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-4-practice",
+                    "question": "Explain how Athens’ growing dependence on naval power affected the position of poorer male citizens in its democracy by the mid-fifth century BCE.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Explains the link between naval service and civic standing, with specific historical context and a limit to the change\n5 marks: Explains the military and civic roles of poorer citizens with specific details but gives a limited qualification\n4 marks: Explains a relevant connection between naval service and democracy, using some specific detail\n3 marks: Explains that poorer rowers mattered to the fleet and relates this in general terms to their influence in politics\n2 marks: Describes naval service or the position of poorer citizens with little causal explanation\n1 mark: Identifies a relevant feature of Athenian naval power or democracy",
+                    "keywords": [
+                      "thetes",
+                      "trireme",
+                      "naval power",
+                      "citizenship",
+                      "Assembly",
+                      "democracy",
+                      "Athenian empire"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01",
+                      "AH-12-02"
+                    ],
+                    "markerNotes": [
+                      "Describe rowers’ military importance and its possible political effect. Do not claim that naval service invented the Assembly or automatically changed citizens’ legal rights.",
+                      "The later fifth-century Constitution of the Athenians attributed to Pseudo-Xenophon (1.2) links poorer Athenians’ political position to naval service. Treat it as a hostile retrospective interpretation, not a contemporary record of a policy decision before 440 BCE."
+                    ],
+                    "commonStudentErrors": [
+                      "Equating all rowers with Athenian citizens, or saying naval service gave women, metics or enslaved people the vote."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-4-practice-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Athenian leadership in the Delian League required fleets for repeated campaigns. A trireme fleet depended on many rowers, and poorer citizens could serve in crews even when they could not afford hoplite equipment. This made their military contribution important to the city’s power and helped strengthen their claims to political influence. The later writer known as Pseudo-Xenophon regarded rule by ordinary Athenians as a consequence of dependence on the people who powered the fleet. His hostile view is evidence for the perceived connection, although it is not proof that naval growth caused every reform. Poorer male citizens already had a place in the Assembly, and citizenship remained restricted. Sea power increased the importance of an existing citizen group rather than automatically enfranchising everyone who rowed.",
+                        "feedback": "Explains military importance and political standing, and distinguishes this effect from a grant of citizenship.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-4-practice-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Poorer citizens could row in Athenian fleets and Athens needed them to stay powerful at sea. This gave poorer men more influence in politics. They could participate in the Assembly.",
+                        "feedback": "Makes a causal link. Explain what made poorer citizens especially important in a fleet and qualify the claim about political change.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-4-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Some poorer Athenian citizens rowed in warships.",
+                        "feedback": "Identifies naval participation. Explain why it mattered within the democracy.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -63960,6 +64497,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-5-practice",
+                    "question": "Compare what happened to allied autonomy after the revolts of Naxos and Thasos.",
+                    "verb": "COMPARE",
+                    "totalMarks": 6,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "6 marks: Makes a direct comparison supported by case-specific evidence, distinguishing common loss of autonomy from the particular settlement that followed Thasos’ surrender\n5 marks: Compares the loss of autonomy in both cases and gives specific evidence of the Thasian settlement, with limited attention to differences in the evidence\n4 marks: Describes the fate of both allies and makes a relevant comparison with some evidence\n3 marks: Identifies the shared loss of autonomy and gives one specific consequence of the Thasian defeat\n2 marks: Gives a limited account of one or both revolts without a developed comparison\n1 mark: Identifies a relevant allied revolt or consequence",
+                    "keywords": [
+                      "Naxos",
+                      "Thasos",
+                      "autonomy",
+                      "tribute",
+                      "Delian League",
+                      "Athenian empire",
+                      "siege"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-01",
+                      "AH-12-04"
+                    ],
+                    "markerNotes": [
+                      "Thucydides 1.98–99 names Naxos as an early precedent for the reduction of allied autonomy but gives sparse settlement details.",
+                      "Thucydides 1.100–101 describes the dispute over mainland markets and mines, siege, and settlement with Thasos. Do not require a motive for Naxos’ revolt, which is uncertain."
+                    ],
+                    "commonStudentErrors": [
+                      "Assuming the two settlements were identical, or inventing detailed surrender terms for Naxos."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-5-practice-s1",
+                        "source": "AI",
+                        "mark": 6,
+                        "answer": "Both revolts showed how far Athens could restrict the autonomy of League members. Thucydides describes Naxos as a precedent for reducing a previously autonomous allied city by force after it tried to leave. He does not give a detailed account of its surrender terms. With Thasos, the immediate dispute concerned mainland markets and mines, and Thucydides specifies the settlement. After a siege the Thasians surrendered their ships, dismantled their wall, gave up mainland interests and undertook payment obligations. Both cities lost freedom to set their own relationship with the League. In Thasos’ case the evidence lets us see more precisely how Athens curtailed military capacity and access to revenue. That difference in detail reflects the surviving account as well as differences between the disputes.",
+                        "feedback": "Compares the shared political outcome and uses the specific Thasian terms without inventing equivalent Naxian terms.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-5-practice-s2",
+                        "source": "AI",
+                        "mark": 3,
+                        "answer": "Naxos and Thasos both revolted against Athens and lost independence when they were defeated. Thasos had to give up its ships and pay money, so it could not resist as easily again.",
+                        "feedback": "Compares the broad result and includes Thasian evidence. Explain Naxos as a precedent and note that its detailed terms are uncertain.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-5-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "Thasos revolted against Athens.",
+                        "feedback": "Identifies one revolt. Explain the effect of its defeat and compare it with Naxos.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               },
@@ -64032,6 +64623,60 @@
                     "hscSection": "Section IV — Historical Periods",
                     "hscText": "Option F: The Greek World 500−440 BC",
                     "bandCeiling": 6
+                  },
+                  {
+                    "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-6-practice",
+                    "question": "Explain why Sparta’s proposed intervention during the revolt of Thasos did not take place.",
+                    "verb": "EXPLAIN",
+                    "totalMarks": 4,
+                    "scenario": "_AI-written practice question in HSC exam style. Not a NESA question and not endorsed by NESA._",
+                    "markingCriteria": "4 marks: Explains the planned intervention and links the earthquake and uprising to Sparta’s inability to carry it out\n3 marks: Explains the failure to intervene with some specific detail about the proposal and disruption\n2 marks: Identifies the proposal or describes the disruption with limited causal explanation\n1 mark: Identifies a relevant event or state",
+                    "keywords": [
+                      "Thasos",
+                      "Sparta",
+                      "Attica",
+                      "earthquake",
+                      "helots",
+                      "Ithome",
+                      "Athenian empire"
+                    ],
+                    "linkedOutcomes": [
+                      "AH-12-02",
+                      "AH-12-07"
+                    ],
+                    "markerNotes": [
+                      "Thucydides 1.101 reports that Sparta secretly promised an invasion of Attica to relieve pressure on Thasos, but an earthquake intervened and helots and others revolted.",
+                      "The episode supports a distinction between Spartan willingness to intervene and its ability to do so. Avoid confusing it with the later dismissal of Cimon’s men after Athens sent help to Sparta."
+                    ],
+                    "commonStudentErrors": [
+                      "Saying the Spartans sent an army to Thasos or that the promised invasion of Attica took place."
+                    ],
+                    "sampleAnswers": [
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-6-practice-s1",
+                        "source": "AI",
+                        "mark": 4,
+                        "answer": "During the Thasian revolt, Sparta secretly promised to invade Attica. This could have diverted Athens from the siege without requiring Sparta to send a fleet to Thasos. Thucydides says an earthquake prevented the operation, and Sparta then faced an uprising by helots and others who took refuge at Ithome. The emergency forced Sparta to direct its forces towards restoring control at home, so its willingness to check Athens did not lead to the promised invasion.",
+                        "feedback": "Explains the indirect intervention and why a domestic crisis took priority.",
+                        "band": 3
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-6-practice-s2",
+                        "source": "AI",
+                        "mark": 2,
+                        "answer": "Sparta was going to invade Attica to help Thasos, but there was an earthquake and the helots revolted.",
+                        "feedback": "Identifies the plan and the disruption. Explain how the uprising redirected Spartan forces.",
+                        "band": 2
+                      },
+                      {
+                        "id": "prompt-ah-12-historical-periods-the-greek-world-500-440-bce-3-6-practice-s3",
+                        "source": "AI",
+                        "mark": 1,
+                        "answer": "There was an earthquake in Sparta.",
+                        "feedback": "Identifies a relevant event. Link it to the uprising and abandonment of the plan.",
+                        "band": 1
+                      }
+                    ]
                   }
                 ]
               }

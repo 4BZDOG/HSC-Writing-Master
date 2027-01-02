@@ -80,6 +80,8 @@ export type SampleAuthorship = 'human' | 'ai-human' | 'ai';
 
 export interface SampleAnswer {
   id: string;
+  /** Version of this exemplar when read from the shared database. */
+  sharedUpdatedAt?: string;
   band: number;
   answer: string;
   mark: number;
@@ -144,6 +146,8 @@ export interface ScenarioImageRef {
 
 export interface Prompt {
   id: string;
+  /** Version of this question when read from the shared database. */
+  sharedUpdatedAt?: string;
   question: string;
   totalMarks: number;
   verb: PromptVerb;

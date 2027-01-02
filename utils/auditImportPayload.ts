@@ -5,10 +5,29 @@ type Row = Record<string, unknown>;
 const isRow = (value: unknown): value is Row =>
   !!value && typeof value === 'object' && !Array.isArray(value);
 
-export function readStudioRevision(input: unknown): number | undefined {
+function firstCourse(input: unknown) {
   const wrapped = isRow(input) ? (input.courses ?? input.data ?? [input]) : input;
   const row = Array.isArray(wrapped) ? wrapped[0] : undefined;
-  const revision = isRow(row) ? row.studioRevision : undefined;
+  return isRow(row) ? row : undefined;
+}
+
+export type QuestionBaseline = Record<string, string>;
+
+export function readStudioQuestionBaseline(input: unknown): QuestionBaseline | undefined {
+  const baseline = firstCourse(input)?.studioQuestionBaseline;
+  if (!isRow(baseline)) return undefined;
+  return Object.fromEntries(
+    Object.entries(baseline).filter(
+      ([, value]) =>
+        typeof value === 'string' &&
+        /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{1,6})?(?:Z|[+-]\d\d:\d\d)$/.test(value) &&
+        Number.isFinite(Date.parse(value))
+    )
+  ) as QuestionBaseline;
+}
+
+export function readStudioRevision(input: unknown): number | undefined {
+  const revision = firstCourse(input)?.studioRevision;
   return typeof revision === 'number' && Number.isSafeInteger(revision) && revision > 0
     ? revision
     : undefined;

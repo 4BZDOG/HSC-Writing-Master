@@ -18,7 +18,12 @@ import {
   mergeOrAddTopic,
   reconcileImportedTopicIds,
 } from '../../utils/dataManagerUtils';
-import { buildAuditExportPayload, reviewQuestion } from '../../utils/auditExportPayload';
+import type { QuestionBaseline } from '../../utils/auditImportPayload';
+import {
+  auditQuestionBaseline,
+  buildAuditExportPayload,
+  reviewQuestion,
+} from '../../utils/auditExportPayload';
 import { mergeAuditTopics } from './contentAudit/mergeAuditTopics';
 import { clearQuestionsInScopeDraft } from '../../utils/stateUtils';
 import {
@@ -226,6 +231,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     courseName: string;
     topics?: Topic[];
     exportRevision?: number;
+    questionBaseline?: QuestionBaseline;
   } | null>(null);
   // Set while the "Clear Questions" confirmation is open, so the destructive
   // action never fires without the shared ConfirmationModal in between.
@@ -573,6 +579,14 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         {
           ...exportedCourse,
           ...(libraryRevision == null ? {} : { studioRevision: libraryRevision }),
+          ...(isCurriculumRemote()
+            ? {
+                studioQuestionBaseline: auditQuestionBaseline(
+                  selectedCourse.dataRef as Course,
+                  exportedCourse
+                ),
+              }
+            : {}),
           studioExport: {
             scope,
             dotPointsInFile: points.length,
@@ -655,11 +669,25 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 
   // A verified publication already has permanent IDs in the shared library.
   // Reassigning IDs or sending the rows through moderation creates duplicates.
-  const handlePublished = (topics: Topic[]) => {
+  const handlePublished = (topics: Topic[], rowVersions?: QuestionBaseline) => {
     if (!publication) return;
     updateCourses((draft) => {
       const course = draft.find((c) => c.id === publication.courseId);
-      if (course) mergeAuditTopics(course.topics, topics);
+      if (!course) return;
+      mergeAuditTopics(course.topics, topics);
+      if (rowVersions) {
+        for (const topic of course.topics) {
+          for (const sub of topic.subTopics) {
+            for (const point of sub.dotPoints) {
+              for (const prompt of point.prompts) {
+                for (const row of [prompt, ...(prompt.sampleAnswers ?? [])]) {
+                  if (Object.hasOwn(rowVersions, row.id)) row.sharedUpdatedAt = rowVersions[row.id];
+                }
+              }
+            }
+          }
+        }
+      }
     });
     for (const topic of topics) {
       for (const sub of topic.subTopics) {
@@ -2186,6 +2214,27 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             hasExportRows={hasExportRows}
             selectedQuestionCount={selectedQuestionCount}
             onExport={handleExportJson}
+            onCopyInstructions={async () => {
+              try {
+                await navigator.clipboard.writeText(
+                  [
+                    'Edit the attached Content Audit Studio JSON within the scope I specify.',
+                    'Return valid JSON in the same Course array format.',
+                    'Retain course, topic, sub-topic, dot-point, question and sample IDs. Keep existing paths and export metadata, including any baseline.',
+                    'Preserve existing questions, guides and samples except where I ask for edits. Give each new item a unique, stable ID.',
+                    'For a gap-filling task, add original practice questions only to the requested dot points with empty question lists. Treat the file scope as a selection, since other questions may exist in the course.',
+                    'Align each question with its syllabus point, command verb and mark value. Include a marking guide and original sample answers where requested. Use only outcome codes from the file.',
+                    'Do not copy past HSC questions or introduce student work.',
+                  ].join('\n')
+                );
+                showToast('Copied instructions for editing a Studio export.', 'success');
+              } catch {
+                showToast(
+                  'Clipboard unavailable. Check your browser permissions and try again.',
+                  'error'
+                );
+              }
+            }}
             onImport={() => setImportCourseId(selectedCourse?.id ?? null)}
             onHistory={
               isCurriculumRemote()
@@ -2222,12 +2271,13 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           courseId={importTargetCourse.id}
           onPreviewPublication={
             isCurriculumRemote()
-              ? (topics, exportRevision) =>
+              ? (topics, exportRevision, questionBaseline) =>
                   setPublication({
                     courseId: importTargetCourse.id,
                     courseName: importTargetCourse.name,
                     topics,
                     exportRevision,
+                    questionBaseline,
                   })
               : undefined
           }

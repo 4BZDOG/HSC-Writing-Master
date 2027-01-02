@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import type { Course, Topic } from '../types';
+import type { QuestionBaseline } from '../utils/auditImportPayload';
 import { reviewQuestion } from '../utils/auditExportPayload';
 import { fetchRemoteCourses } from './curriculumService';
 import { getSupabase } from './supabaseClient';
@@ -17,8 +18,22 @@ const preview = z.object({
   token: z.string().min(1),
   changes,
   revision: z.number().int().optional(),
+  baselineConflicts: z
+    .array(
+      z.object({
+        id: z.string(),
+        label: z.string(),
+        kind: z.enum(['prompt', 'sampleAnswer']),
+        reason: z.enum(['changed', 'unverified']),
+      })
+    )
+    .optional(),
 });
-const receipt = z.object({ batchId: z.string().min(1), verified: z.literal(true) });
+const receipt = z.object({
+  batchId: z.string().min(1),
+  verified: z.literal(true),
+  rowVersions: z.record(z.string(), z.string()).optional(),
+});
 const history = z.object({
   batches: z.array(
     z.object({
@@ -62,23 +77,47 @@ async function request<T>(
 
 // Even when called outside the file preview, omit private responses, drafts,
 // flags and sync state. The server separately checks every target and field.
-const publicationTopics = (topics: Topic[]) =>
-  topics.map((topic) => ({
+const publicationTopics = (topics: Topic[], baseline?: QuestionBaseline) => {
+  const version = (id: string) => (baseline && Object.hasOwn(baseline, id) ? baseline[id] : null);
+  return topics.map((topic) => ({
     ...topic,
     subTopics: topic.subTopics.map((sub) => ({
       ...sub,
       dotPoints: sub.dotPoints.map((dot) => ({
         ...dot,
-        prompts: dot.prompts.map(reviewQuestion),
+        prompts: dot.prompts.map((item) => {
+          const prompt = reviewQuestion(item);
+          if (!baseline) return prompt;
+          return {
+            ...prompt,
+            studioBaseline: version(prompt.id),
+            sampleAnswers: prompt.sampleAnswers?.map((sample) => ({
+              ...sample,
+              studioBaseline: version(sample.id),
+            })),
+          };
+        }),
       })),
     })),
   }));
+};
 
-export const previewPublication = (courseId: string, topics: Topic[]) =>
-  request('preview', courseId, preview, { p_topics: publicationTopics(topics) });
+export const previewPublication = (
+  courseId: string,
+  topics: Topic[],
+  baseline?: QuestionBaseline
+) => request('preview', courseId, preview, { p_topics: publicationTopics(topics, baseline) });
 
-export const publishCourse = (courseId: string, topics: Topic[], token: string) =>
-  request('publish', courseId, receipt, { p_topics: publicationTopics(topics), p_token: token });
+export const publishCourse = (
+  courseId: string,
+  topics: Topic[],
+  token: string,
+  baseline?: QuestionBaseline
+) =>
+  request('publish', courseId, receipt, {
+    p_topics: publicationTopics(topics, baseline),
+    p_token: token,
+  });
 
 export const publicationHistory = async (courseId: string) =>
   (await request('history', courseId, history)).batches;

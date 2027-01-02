@@ -94,7 +94,7 @@ it('round-trips selected rows across topics, editing in place and filling a gap 
   fireEvent.click(screen.getByRole('button', { name: /expand all/i }));
   fireEvent.click(screen.getByLabelText(`Select ${selected.question}`));
   fireEvent.click(screen.getByLabelText('Select Labour demand'));
-  fireEvent.click(moreItem('Export Selected JSON'));
+  fireEvent.click(screen.getByRole('button', { name: 'Export Selected JSON' }));
 
   const json = await read(0);
   expect(json).not.toContain('Private');
@@ -174,8 +174,8 @@ it('exports a checked partially completed dot point with its existing questions 
   fireEvent.click(screen.getByRole('button', { name: /expand all/i }));
   fireEvent.click(screen.getByLabelText('Select Interest rates'));
   fireEvent.click(screen.getByLabelText('Select Labour demand'));
-  const button = moreItem('Export Selected JSON');
-  expect(screen.getByText(/2 checked questions will be included/)).toBeTruthy();
+  const button = screen.getByRole('button', { name: 'Export Selected JSON' });
+  expect(button.title).toMatch(/2 checked questions/);
   fireEvent.click(button);
   const [file] = JSON.parse(await read(0));
   const points = file.topics.flatMap((topic: Course['topics'][number]) =>
