@@ -52,6 +52,8 @@ interface TopicImportModalProps {
   /** Studio only. Course exports are merged into their original course in one update. */
   courseId?: string;
   onImportTopics?: (topics: Topic[]) => void;
+  /** Offered exclusively by the remote, system-admin Studio. */
+  onPreviewPublication?: (topics: Topic[]) => void;
   /**
    * Topics already in the destination course. Used only to preview whether
    * the import will merge into one of them or create a new topic — the
@@ -98,6 +100,7 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
   onClose,
   onImport,
   onImportTopics,
+  onPreviewPublication,
   courseId,
   courseName,
   existingTopics = [],
@@ -392,6 +395,14 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
       handleClose();
     }
   };
+  const canPublish = !!onPreviewPublication && courseTopics.length > 0;
+  const containsPapers =
+    canPublish &&
+    courseTopics.some((topic) =>
+      topic.subTopics.some((sub) =>
+        sub.dotPoints.some((point) => point.prompts.some((prompt) => prompt.isPastHSC))
+      )
+    );
   const dialogRef = useFocusTrap<HTMLDivElement>(isOpen);
 
   if (!isOpen) return null;
@@ -427,7 +438,9 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
             <>
               <p className="text-sm text-[rgb(var(--color-text-secondary))]">
                 {onImportTopics
-                  ? 'Choose a JSON export from this course or a single topic file.'
+                  ? onPreviewPublication
+                    ? 'Choose a JSON export from this course to publish shared changes. Keep existing IDs and give new items unique, stable IDs. Bare topic files import locally.'
+                    : 'Choose a JSON export from this course or a single topic file.'
                   : 'Choose one topic JSON file to add to this course.'}
               </p>
               <FileDropzone onFileDrop={handleFileDrop} />
@@ -459,6 +472,20 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                 matching items. Omitted rows and existing questions in empty lists are kept. Course
                 settings and outcomes stay unchanged.
               </p>
+              {containsPapers ? (
+                <p role="alert" className="rounded-xl bg-surface-light p-3 text-sm">
+                  This file includes past HSC questions. Remove those questions from the JSON file
+                  before publishing and upload it again. Existing papers stay in the database.
+                </p>
+              ) : (
+                canPublish && (
+                  <p className="rounded-xl bg-surface-light p-3 text-sm">
+                    Choose <strong>Preview shared changes</strong> to compare this file with the
+                    shared database before publishing. <strong>Merge</strong> saves locally and
+                    queues eligible questions for the usual review process.
+                  </p>
+                )
+              )}
               {jsonRepaired && (
                 <p role="status" className="text-sm text-amber-400 light:text-amber-700">
                   JSON formatting was repaired automatically. Check the preview carefully.
@@ -776,7 +803,11 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                 disabled={
                   !courseTopics.length && (!importedTopic || importedTopic.subTopics.length === 0)
                 }
-                className={CREATOR_PRIMARY_BUTTON}
+                className={
+                  canPublish
+                    ? `${CREATOR_SECONDARY_BUTTON} inline-flex items-center justify-center gap-2`
+                    : CREATOR_PRIMARY_BUTTON
+                }
               >
                 {courseTopics.length || mergePlan?.matchedTopic ? (
                   <GitMerge className="w-4 h-4" aria-hidden="true" />
@@ -789,6 +820,16 @@ const TopicImportModal: React.FC<TopicImportModalProps> = ({
                     ? `Merge into "${mergePlan.matchedTopic.name}"`
                     : 'Import topic'}
               </button>
+              {canPublish && (
+                <button
+                  type="button"
+                  disabled={containsPapers}
+                  onClick={() => onPreviewPublication(courseTopics)}
+                  className={CREATOR_PRIMARY_BUTTON}
+                >
+                  Preview shared changes
+                </button>
+              )}
             </>
           ) : (
             <button type="button" onClick={handleClose} className={CREATOR_SECONDARY_BUTTON}>

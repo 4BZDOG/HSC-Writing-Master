@@ -49,6 +49,7 @@ describe('assembleCourses (Supabase relational rows -> Course[])', () => {
           sub_topic_id: 's-uuid',
           legacy_id: 'dp-1',
           description: 'Dot',
+          focus_areas: ['One'],
           position: 0,
         },
       ],
@@ -104,6 +105,7 @@ describe('assembleCourses (Supabase relational rows -> Course[])', () => {
     expect(topic.id).toBe('topic-1');
     expect(topic.performanceBandDescriptors?.[0].band).toBe(6);
 
+    expect(topic.subTopics[0].dotPoints[0].focusAreas).toEqual(['One']);
     const prompt = topic.subTopics[0].dotPoints[0].prompts[0];
     expect(prompt.id).toBe('prompt-1');
     expect(prompt.totalMarks).toBe(5);

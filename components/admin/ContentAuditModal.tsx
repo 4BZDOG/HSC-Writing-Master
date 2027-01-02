@@ -52,6 +52,8 @@ import {
   writeSuggestions,
 } from './contentAudit/suggestions';
 import ActionBar from './contentAudit/ActionBar';
+import PublicationDialog from './contentAudit/PublicationDialog';
+import { prepareRollbackRefresh, type PublicationBatch } from '../../services/adminPublishService';
 import QuestionPanel from './contentAudit/QuestionPanel';
 import { STUDIO_SECONDARY } from './contentAudit/studioButtons';
 import { FilterRow } from './contentAudit/AuditPieces';
@@ -217,6 +219,11 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   // Course id an "Import JSON…" click will import a topic into — set only
   // while that nested TopicImportModal is open.
   const [importCourseId, setImportCourseId] = useState<string | null>(null);
+  const [publication, setPublication] = useState<{
+    courseId: string;
+    courseName: string;
+    topics?: Topic[];
+  } | null>(null);
   // Set while the "Clear Questions" confirmation is open, so the destructive
   // action never fires without the shared ConfirmationModal in between.
   const [isClearConfirmOpen, setIsClearConfirmOpen] = useState(false);
@@ -234,7 +241,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
   // Prompts changed by batch runs but not yet pushed to the shared Supabase
   // library. Repairs land in local IndexedDB first (updateCourses); in remote
   // mode the admin then syncs them through contributionService as `pending`
-  // contributions, keeping the moderation loop as the single publish path.
+  // contributions. A directly published import bypasses this queue.
   // Keyed by prompt app-id so repeated repairs to one prompt dedupe.
   const touchedRef = useRef<Map<string, TouchedPrompt>>(new Map());
   const [pendingSyncCount, setPendingSyncCount] = useState(0);
@@ -608,6 +615,47 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
       'success'
     );
     setIsClearConfirmOpen(false);
+  };
+
+  // A verified publication already has permanent IDs in the shared library.
+  // Reassigning IDs or sending the rows through moderation creates duplicates.
+  const handlePublished = (topics: Topic[]) => {
+    if (!publication) return;
+    updateCourses((draft) => {
+      const course = draft.find((c) => c.id === publication.courseId);
+      if (course) mergeAuditTopics(course.topics, topics);
+    });
+    for (const topic of topics) {
+      for (const sub of topic.subTopics) {
+        for (const point of sub.dotPoints) {
+          for (const prompt of point.prompts) touchedRef.current.delete(prompt.id);
+        }
+      }
+    }
+    persistOutbox();
+    setPublication(null);
+    setImportCourseId(null);
+    showToast(
+      `Published and verified changes to ${publication.courseName}. See Publishing history to roll back.`,
+      'success'
+    );
+  };
+
+  const handleRolledBack = async (batch: PublicationBatch) => {
+    if (!publication) return;
+    for (const change of batch.changes) {
+      if (change.kind === 'prompt') touchedRef.current.delete(change.id);
+    }
+    persistOutbox();
+    try {
+      const refresh = await prepareRollbackRefresh(publication.courseId, batch.changes);
+      updateCourses(refresh);
+      showToast(`Rolled back changes to ${publication.courseName} for everyone.`, 'success');
+    } catch {
+      // The write committed. Do not offer to roll back the same batch again.
+      showToast('The shared rollback succeeded. Reload to refresh the local course.', 'warning');
+    }
+    setPublication(null);
   };
 
   const handleImportTopicsConfirm = (topics: Topic[]) => {
@@ -2102,6 +2150,17 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             hasExportRows={hasExportRows}
             onExport={handleExportJson}
             onImport={() => setImportCourseId(selectedCourse?.id ?? null)}
+            onHistory={
+              isCurriculumRemote()
+                ? () => {
+                    if (selectedCourse)
+                      setPublication({
+                        courseId: selectedCourse.id,
+                        courseName: selectedCourse.label,
+                      });
+                  }
+                : undefined
+            }
             clearable={clearTargets.length > 0 ? clearQuestionsCount : null}
             onClearQuestions={() => setIsClearConfirmOpen(true)}
             engine={batchEngine}
@@ -2124,8 +2183,28 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
           courseName={importTargetCourse.name}
           existingTopics={importTargetCourse.topics}
           courseId={importTargetCourse.id}
+          onPreviewPublication={
+            isCurriculumRemote()
+              ? (topics) =>
+                  setPublication({
+                    courseId: importTargetCourse.id,
+                    courseName: importTargetCourse.name,
+                    topics,
+                  })
+              : undefined
+          }
           onImportTopics={handleImportTopicsConfirm}
           onImport={handleImportTopicConfirm}
+        />
+      )}
+
+      {publication && (
+        <PublicationDialog
+          {...publication}
+          localCourse={courses.find((course) => course.id === publication.courseId)}
+          onClose={() => setPublication(null)}
+          onPublished={handlePublished}
+          onRolledBack={handleRolledBack}
         />
       )}
 
