@@ -6,7 +6,7 @@ import ContentAuditModal from '../../components/admin/ContentAuditModal';
 import type { Course, Prompt } from '../../types';
 import * as publishing from '../../services/adminPublishService';
 import { isCurriculumRemote } from '../../services/curriculumService';
-import { moreItem } from './support/auditStudio';
+import { moreItem, uploadStudioFile } from './support/auditStudio';
 
 vi.mock('../../services/curriculumService', async (original) => ({
   ...(await original<object>()),
@@ -96,8 +96,7 @@ function openStudio() {
 async function chooseFile() {
   fireEvent.click(moreItem('Import JSON…'));
   const file = new File([JSON.stringify([edits])], 'edited.json', { type: 'application/json' });
-  fireEvent.change(document.querySelector('input[type="file"]')!, { target: { files: [file] } });
-  await screen.findByRole('button', { name: 'Merge 1 topic' }, { timeout: 5000 });
+  await uploadStudioFile(file, 'Merge 1 topic');
 }
 
 it('publishes only on explicit confirmation, keeps IDs and removes just the published items from sync', async () => {
@@ -204,10 +203,7 @@ it('requires removing past papers from mixed files before previewing a shared pu
   const mixed = structuredClone(edits);
   prompts(mixed)[0].isPastHSC = true;
   const file = new File([JSON.stringify([mixed])], 'mixed.json', { type: 'application/json' });
-  fireEvent.change(document.querySelector('input[type="file"]')!, { target: { files: [file] } });
-  const button = (await screen.findByRole('button', {
-    name: 'Preview shared changes',
-  })) as HTMLButtonElement;
+  const button = (await uploadStudioFile(file, 'Preview shared changes')) as HTMLButtonElement;
   expect(button.disabled).toBe(true);
   expect(screen.getByRole('alert').textContent).toMatch(/past HSC questions/);
   expect(publishing.previewPublication).not.toHaveBeenCalled();
