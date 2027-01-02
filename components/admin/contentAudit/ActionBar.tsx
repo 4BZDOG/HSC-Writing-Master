@@ -41,6 +41,7 @@ interface ActionBarProps {
   gapCount: number;
   practiceGapCount: number;
   hasExportRows: boolean;
+  selectedQuestionCount: number;
   onExport: (mode: 'whole' | 'selected' | 'noQuestions' | 'noPracticeQuestions') => void;
   onImport: () => void;
   onHistory?: () => void;
@@ -150,18 +151,32 @@ const MoreMenu: React.FC<ActionBarProps> = (props) => {
             'Mark every sample answer again, and set its band from its mark',
             props.onRemark
           )}
-          <p className={MENU_HEADING}>Files</p>
+          <p className={MENU_HEADING}>Selection exports</p>
           <p className="px-3 pb-1 text-xs text-slate-400 light:text-slate-600">
             {props.courseName
-              ? `No Questions covers all of ${props.courseName}. Selected includes only ticked items.`
+              ? `${count(props.selectedQuestionCount)} checked ${props.selectedQuestionCount === 1 ? 'question' : 'questions'} will be included, along with checked empty dot points.`
               : 'Tick items in one course to export or import JSON.'}
           </p>
           {item(
             'Export Selected JSON',
             null,
             !!props.courseName && props.hasExportRows,
-            'Save just the ticked items and their syllabus paths',
+            'Save checked questions and empty dot points',
             () => props.onExport('selected')
+          )}
+          {item(
+            'Export JSON',
+            null,
+            props.fileTarget !== null,
+            props.fileTarget ? `Save "${props.fileTarget}" as a file` : 'Tick one topic or course',
+            () => props.onExport('whole')
+          )}
+          <p className={MENU_HEADING}>Course-wide gaps only</p>
+          {props.courseName && (
+            <p className="px-3 pb-1 text-xs text-slate-400 light:text-slate-600">
+              These exports scan all of {props.courseName} and contain only dot points with empty
+              question lists.
+            </p>
           )}
           {item(
             'Export No Questions JSON',
@@ -185,13 +200,7 @@ const MoreMenu: React.FC<ActionBarProps> = (props) => {
               </p>
             </>
           )}
-          {item(
-            'Export JSON',
-            null,
-            props.fileTarget !== null,
-            props.fileTarget ? `Save "${props.fileTarget}" as a file` : 'Tick one topic or course',
-            () => props.onExport('whole')
-          )}
+          <p className={MENU_HEADING}>Import and publishing</p>
           {item(
             'Import JSON…',
             null,
