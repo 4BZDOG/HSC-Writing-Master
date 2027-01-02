@@ -102,6 +102,11 @@ begin
   result := public.admin_publish_course('preview','pub-course',payload);
   token := result->>'token';
   if nullif(token,'') is null or jsonb_array_length(result->'changes') is distinct from 7
+     or (result->>'revision')::bigint is distinct from rev
+     or not (result->'changes' @> '[{"id":"pub-q","fields":[
+       {"field":"question","before":"Original text","after":"Explain it."},
+       {"field":"marking_criteria","before":null,"after":"New guide"}
+     ]}]'::jsonb)
      or public.curriculum_revision() <> rev
      or exists (select from public.topics where legacy_id = 'pub-t2') then
     raise exception 'Expected two edits and five insertions without writing anything: %', result;
@@ -130,7 +135,12 @@ begin
     raise exception 'Failed publish changed the library or history';
   end if;
 
-  token := public.admin_publish_course('preview','pub-course',payload)->>'token';
+  result := public.admin_publish_course('preview','pub-course',payload);
+  if (result->>'revision')::bigint <= rev
+     or not (result->'changes' @> '[{"id":"pub-q","fields":[{"field":"question","before":"Concurrent edit","after":"Explain it."}]}]'::jsonb) then
+    raise exception 'Preview after a library change did not report the current revision and wording';
+  end if;
+  token := result->>'token';
   rev := public.curriculum_revision();
   result := public.admin_publish_course('publish','pub-course',payload,token);
   batch := (result->>'batchId')::uuid;
@@ -156,7 +166,7 @@ begin
     where p.legacy_id = 'pub-q2' and a.answer = 'A link.' and d.focus_areas = array['Growth']
       and t.course_id = '00000000-0000-0000-0000-00000000ac10';
   if exists (select from public.prompts where legacy_id = 'pub-paper')
-     or not exists (select from public.prompts where legacy_id = 'pub-q' and question = 'Explain it.') then
+     or (select count(*) from public.prompts where legacy_id = 'pub-q' and question = 'Explain it.') <> 1 then
     raise exception 'Student cannot see shared edits or can see a hidden paper';
   end if;
 

@@ -178,6 +178,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
     cacheScope,
     updateCourses,
     storageStatus,
+    libraryRevision,
     discoveredDocs,
     isReady,
     isDiscoveryInProgress,
@@ -1840,6 +1841,7 @@ const AuthenticatedApp: React.FC<AuthenticatedAppProps> = ({
               onClose={() => setIsAuditModalOpen(false)}
               onReopen={() => setIsAuditModalOpen(true)}
               onRunStateChange={setIsAuditRunning}
+              libraryRevision={libraryRevision}
               courses={courses}
               updateCourses={updateCourses}
               showToast={showToast}

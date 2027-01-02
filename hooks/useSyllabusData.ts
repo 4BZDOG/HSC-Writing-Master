@@ -485,6 +485,7 @@ export const useSyllabusData = ({
     ? (accountId ?? (isGuest ? 'guest' : undefined))
     : undefined;
   const [courses, updateCourses] = useImmer<Course[]>([]);
+  const [libraryRevision, setLibraryRevision] = useState<number | null>(null);
   const [storageStatus, setStorageStatus] = useState<StorageStatus>('Loading');
   const [libraryItems, setLibraryItems] = useState<LibraryItem[]>([]);
   const [discoveredDocs, setDiscoveredDocs] = useState<DiscoveredDoc[]>([]);
@@ -647,6 +648,7 @@ export const useSyllabusData = ({
 
   useEffect(() => {
     const loadInitialData = async () => {
+      setLibraryRevision(null);
       if (initAttempted.current) return;
       initAttempted.current = true;
       setIsDiscoveryInProgress(true);
@@ -660,8 +662,10 @@ export const useSyllabusData = ({
           // copy built at that revision (schema.sql §38, services/curriculumRevision.ts) is
           // used as it is, so repeat loads skip the download and the rewrite. Only the
           // deferred-sample load does this; a curator's copy holds the sample answers.
-          const revision = deferSamples ? await fetchCurriculumRevision() : null;
-          const copyKey = revision === null ? null : savedCopyKey(revision, DATA_VERSION);
+          const revision =
+            deferSamples || libraryRole === 'admin' ? await fetchCurriculumRevision() : null;
+          const copyKey =
+            !deferSamples || revision === null ? null : savedCopyKey(revision, DATA_VERSION);
           const copyKeyStorage = `${STORAGE_KEYS.CURRICULUM_COPY}:${cacheScope ?? 'anon'}`;
           if (copyKey !== null && safeGetItem<string | null>(copyKeyStorage, null) === copyKey) {
             const revAtLoad = await readCoursesRev(cacheScope);
@@ -701,6 +705,7 @@ export const useSyllabusData = ({
             const restored = restorePendingDraft(cached.merged, cached.merged, cacheScope);
             updateCourses(() => restored);
             remoteLibraryLoaded.current = true;
+            setLibraryRevision(revision);
             setStorageStatus(cached.status === 'Error' ? 'Error' : 'Supabase');
             setIsDiscoveryInProgress(false);
             setIsReady(true);
@@ -876,7 +881,7 @@ export const useSyllabusData = ({
     };
 
     loadInitialData();
-  }, [updateCourses, cacheScope, rememberSavedDrafts, deferSamples]);
+  }, [updateCourses, cacheScope, rememberSavedDrafts, deferSamples, libraryRole]);
 
   const importDiscoveredDocs = useCallback(
     async (docsToImport: DiscoveredDoc[]): Promise<boolean> => {
@@ -1724,6 +1729,7 @@ export const useSyllabusData = ({
     announceDraftChanges,
     savedDrafts,
     storageStatus,
+    libraryRevision,
     libraryItems,
     discoveredDocs,
     isReady,

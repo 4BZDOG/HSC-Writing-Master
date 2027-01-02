@@ -10,9 +10,14 @@ const changes = z.array(
     id: z.string().min(1),
     action: z.enum(['insert', 'update']),
     label: z.string(),
+    fields: z.array(z.object({ field: z.string(), before: z.json(), after: z.json() })).optional(),
   })
 );
-const preview = z.object({ token: z.string().min(1), changes });
+const preview = z.object({
+  token: z.string().min(1),
+  changes,
+  revision: z.number().int().optional(),
+});
 const receipt = z.object({ batchId: z.string().min(1), verified: z.literal(true) });
 const history = z.object({
   batches: z.array(

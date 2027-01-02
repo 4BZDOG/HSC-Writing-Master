@@ -32,6 +32,7 @@ interface Props {
   localCourse?: Course;
   /** Absent when opened from Publishing history. */
   topics?: Topic[];
+  exportRevision?: number;
   onClose: () => void;
   onPublished: (topics: Topic[]) => void;
   onRolledBack: (batch: PublicationBatch) => Promise<void>;
@@ -47,6 +48,37 @@ const names = {
 
 const batchDate = (batch: PublicationBatch) => new Date(batch.createdAt).toLocaleString('en-AU');
 
+function FieldValue({ label, value, other }: { label: string; value: unknown; other: unknown }) {
+  const display = (input: unknown) =>
+    input == null || input === ''
+      ? '(empty)'
+      : typeof input === 'string'
+        ? input
+        : JSON.stringify(input, null, 2);
+  const words = display(value).split(/(\s+)/);
+  const comparison = display(other).split(/(\s+)/);
+  const max = Math.min(words.length, comparison.length);
+  let start = 0;
+  while (start < max && words[start] === comparison[start]) start++;
+  let end = 0;
+  while (
+    end < max - start &&
+    words[words.length - 1 - end] === comparison[comparison.length - 1 - end]
+  )
+    end++;
+
+  return (
+    <div className="min-w-0 rounded-lg bg-surface-light p-2">
+      <span className="block text-xs font-semibold">{label}</span>
+      <div className="whitespace-pre-wrap break-words">
+        {words.slice(0, start).join('')}
+        <mark>{words.slice(start, words.length - end).join('')}</mark>
+        {words.slice(words.length - end).join('')}
+      </div>
+    </div>
+  );
+}
+
 const ChangeList = ({ changes }: Pick<PublicationPreview, 'changes'>) => {
   const added = changes.filter((change) => change.action === 'insert').length;
   return (
@@ -61,6 +93,22 @@ const ChangeList = ({ changes }: Pick<PublicationPreview, 'changes'>) => {
               {change.action === 'insert' ? 'New' : 'Updated'} · {names[change.kind]}
             </span>
             {change.label || change.id}
+            {!!change.fields?.length && (
+              <details className="mt-2">
+                <summary className="cursor-pointer underline">View changed fields</summary>
+                <dl className="mt-2 space-y-2">
+                  {change.fields.map(({ field, before, after }) => (
+                    <div key={field}>
+                      <dt className="font-medium capitalize">{field.replaceAll('_', ' ')}</dt>
+                      <dd className="grid gap-2 sm:grid-cols-2">
+                        <FieldValue label="Before" value={before} other={after} />
+                        <FieldValue label="After" value={after} other={before} />
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </details>
+            )}
           </li>
         ))}
       </ul>
@@ -111,6 +159,7 @@ export default function PublicationDialog({
   courseName,
   localCourse,
   topics,
+  exportRevision,
   onClose,
   onPublished,
   onRolledBack,
@@ -121,6 +170,9 @@ export default function PublicationDialog({
   const blocked = batch && wouldLoseLocalWork(batch, localCourse);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+  const [reviewed, setReviewed] = useState(false);
+  const stale =
+    preview?.revision != null && exportRevision != null && preview.revision !== exportRevision;
   const close = () => {
     if (!busy) onClose();
   };
@@ -151,7 +203,7 @@ export default function PublicationDialog({
   }, [courseId, topics]);
 
   async function confirm() {
-    if (busy || error || blocked) return;
+    if (busy || error || blocked || (stale && !reviewed)) return;
     setBusy(true);
     try {
       if (batch) {
@@ -229,6 +281,28 @@ export default function PublicationDialog({
                   Publishing makes these changes available to everyone who can access this course,
                   without a separate approval. You can undo this batch in Publishing history.
                 </p>
+                {stale && (
+                  <div className={CREATOR_ALERT}>
+                    <p>
+                      The shared library has changed since the version used by this export. Check
+                      the current values before publishing.
+                    </p>
+                    <label className="mt-2 flex items-center gap-2">
+                      <input
+                        type="checkbox"
+                        checked={reviewed}
+                        onChange={(event) => setReviewed(event.target.checked)}
+                      />
+                      I’ve reviewed the current values
+                    </label>
+                  </div>
+                )}
+                {exportRevision == null && (
+                  <p className="text-muted">
+                    This file has no library revision. Compare its edits with the current values
+                    below.
+                  </p>
+                )}
                 <ChangeList changes={preview.changes} />
               </>
             ) : (
@@ -292,7 +366,7 @@ export default function PublicationDialog({
           {!error && (batch || !!preview?.changes.length) && (
             <button
               type="button"
-              disabled={busy || !!blocked}
+              disabled={busy || !!blocked || (stale && !reviewed)}
               className={CREATOR_PRIMARY_BUTTON}
               onClick={() => void confirm()}
             >

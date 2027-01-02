@@ -5,6 +5,15 @@ type Row = Record<string, unknown>;
 const isRow = (value: unknown): value is Row =>
   !!value && typeof value === 'object' && !Array.isArray(value);
 
+export function readStudioRevision(input: unknown): number | undefined {
+  const wrapped = isRow(input) ? (input.courses ?? input.data ?? [input]) : input;
+  const row = Array.isArray(wrapped) ? wrapped[0] : undefined;
+  const revision = isRow(row) ? row.studioRevision : undefined;
+  return typeof revision === 'number' && Number.isSafeInteger(revision) && revision > 0
+    ? revision
+    : undefined;
+}
+
 /**
  * Before the shared importer applies defaults, fill in omitted editable fields
  * from their matching IDs. Only walk rows in the file. Copying entire existing
