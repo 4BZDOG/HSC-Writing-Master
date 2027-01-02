@@ -98,6 +98,11 @@ it('round-trips selected rows across topics, editing in place and filling a gap 
 
   const json = await read(0);
   expect(json).not.toContain('Private');
+  expect(JSON.parse(json)[0].studioExport).toMatchObject({
+    scope: 'Checked rows and questions',
+    dotPointsInFile: 2,
+    questionsInFile: 1,
+  });
   const payload: Course[] = JSON.parse(json);
   const [first, second] = payload[0].topics;
   const exported = first.subTopics[0].dotPoints[0].prompts;
@@ -147,6 +152,11 @@ it('exports distinct gap sets and imports practice without replacing hidden pape
   expect(await read(0)).not.toContain('Labour demand');
   const json = await read(1);
   expect(json).not.toContain('Hidden paper text');
+  expect(JSON.parse(json)[0].studioExport).toMatchObject({
+    scope: 'Course-wide gap list of empty and past-paper-only dot points',
+    dotPointsInFile: 2,
+    questionsInFile: 0,
+  });
   const partial: Course[] = JSON.parse(json);
   const added = question('draft', 'Explain one influence on labour demand.');
   partial[0].topics[0].subTopics[0].dotPoints[0].prompts.push(added);
@@ -156,5 +166,28 @@ it('exports distinct gap sets and imports practice without replacing hidden pape
   expect(current()[0].topics[1].subTopics[0].dotPoints[0].prompts).toMatchObject([
     paper,
     { question: added.question },
+  ]);
+});
+
+it('exports a checked partially completed dot point with its existing questions and a checked gap', async () => {
+  const { read } = renderStudio(course);
+  fireEvent.click(screen.getByRole('button', { name: /expand all/i }));
+  fireEvent.click(screen.getByLabelText('Select Interest rates'));
+  fireEvent.click(screen.getByLabelText('Select Labour demand'));
+  const button = moreItem('Export Selected JSON');
+  expect(screen.getByText(/2 checked questions will be included/)).toBeTruthy();
+  fireEvent.click(button);
+  const [file] = JSON.parse(await read(0));
+  const points = file.topics.flatMap((topic: Course['topics'][number]) =>
+    topic.subTopics.flatMap((sub) => sub.dotPoints)
+  );
+  expect(
+    points.map((point: { id: string; prompts: Prompt[] }) => [
+      point.id,
+      point.prompts.map((p) => p.id),
+    ])
+  ).toEqual([
+    ['rates', ['edit', 'keep']],
+    ['gap', []],
   ]);
 });

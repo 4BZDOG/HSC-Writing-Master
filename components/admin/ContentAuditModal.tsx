@@ -481,7 +481,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
 
   // A filtered selection can contain a parent without all of its children.
   // Whole-branch actions must never silently include those unchecked rows.
-  const { selectedCourse, wholeRoots, hasExportRows } = useMemo(() => {
+  const { selectedCourse, wholeRoots, hasExportRows, selectedQuestionCount } = useMemo(() => {
     const nodes = [...selectedIds].map((id) => flatMap.get(id)).filter((n): n is TreeNode => !!n);
     const ids = new Set(nodes.map((n) => n.path.courseId));
     const courseId = nodes[0]?.path.courseId;
@@ -492,6 +492,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     return {
       selectedCourse,
       wholeRoots: roots.every(complete) ? roots : [],
+      selectedQuestionCount: nodes.filter((node) => node.type === 'prompt').length,
       hasExportRows: nodes.some((n) => n.type !== 'course' && !n.children?.length),
     };
   }, [selectedIds, flatMap]);
@@ -553,16 +554,34 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
         ? `${courseName}${sanitize(exportedCourse.topics[0].name)}${suffix}${dateStr}`
         : `${courseName}${suffix}${dateStr}`;
 
-    // Keep the review files compact for bulk editing in a model context.
+    const points = exportedCourse.topics.flatMap((topic) =>
+      topic.subTopics.flatMap((subTopic) => subTopic.dotPoints)
+    );
+    const questionCount = points.reduce((count, point) => count + point.prompts.length, 0);
+    const scope =
+      mode === 'noQuestions'
+        ? 'Course-wide gap list of empty dot points'
+        : mode === 'noPracticeQuestions'
+          ? 'Course-wide gap list of empty and past-paper-only dot points'
+          : mode === 'selected'
+            ? 'Checked rows and questions'
+            : 'Complete course or topic selection';
+
+    // Keep metadata on the course so existing Course[] consumers still work.
     const dataStr = JSON.stringify(
-      dataToExport.map((course) =>
-        libraryRevision == null
-          ? course
-          : {
-              ...course,
-              studioRevision: libraryRevision,
-            }
-      ),
+      [
+        {
+          ...exportedCourse,
+          ...(libraryRevision == null ? {} : { studioRevision: libraryRevision }),
+          studioExport: {
+            scope,
+            dotPointsInFile: points.length,
+            questionsInFile: questionCount,
+            scopeNote:
+              'Counts describe the original download. Other questions may exist in the course.',
+          },
+        },
+      ],
       null,
       mode === 'whole' ? 2 : undefined
     );
@@ -575,7 +594,10 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
     link.click();
     document.body.removeChild(link);
     URL.revokeObjectURL(url);
-    showToast(`Exported ${filename}.json`, 'success');
+    showToast(
+      `Exported ${questionCount} ${questionCount === 1 ? 'question' : 'questions'} across ${points.length} ${points.length === 1 ? 'dot point' : 'dot points'} to ${filename}.json`,
+      'success'
+    );
   };
 
   const importTargetCourse = useMemo(
@@ -2162,6 +2184,7 @@ const ContentAuditStudio: React.FC<ContentAuditModalProps> = ({
             gapCount={gapCount}
             practiceGapCount={practiceGapCount}
             hasExportRows={hasExportRows}
+            selectedQuestionCount={selectedQuestionCount}
             onExport={handleExportJson}
             onImport={() => setImportCourseId(selectedCourse?.id ?? null)}
             onHistory={
