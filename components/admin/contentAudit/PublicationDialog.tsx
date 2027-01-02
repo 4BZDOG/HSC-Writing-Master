@@ -68,7 +68,7 @@ function FieldValue({ label, value, other }: { label: string; value: unknown; ot
     end++;
 
   return (
-    <div className="min-w-0 rounded bg-surface-light p-2">
+    <div className="min-w-0 rounded-lg bg-surface-light p-2">
       <span className="block text-xs font-semibold">{label}</span>
       <div className="whitespace-pre-wrap break-words">
         {words.slice(0, start).join('')}
